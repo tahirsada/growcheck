@@ -15,6 +15,13 @@ Future<void> main() async {
 const kTeal = Color(0xFF2A8C82);
 const kSplashBg = Color(0xFFF3F8F7);
 
+/// On wide screens (tablets) the app is shown in a centred column of this width,
+/// with slightly larger text, so lines stay short and easy to read.
+const kWideBreakpoint = 700.0;
+const kMaxContentWidth = 720.0;
+const kWideTextBoost = 1.15;
+const kWideBackdrop = Color(0xFFE3EEEC);
+
 ThemeData buildTheme(AppLanguage lang) {
   final scheme = ColorScheme.fromSeed(seedColor: kTeal, surface: const Color(0xFFF8FBFB), secondary: const Color(0xFF5B8DB8));
   final base0 = ThemeData(useMaterial3: true, colorScheme: scheme, fontFamily: lang.font, fontFamilyFallback: const ['NotoSans']);
@@ -109,9 +116,25 @@ class GrowCheckApp extends StatelessWidget {
             builder: (context, child) {
               final mq = MediaQuery.of(context);
               final reduce = state.reduceMotion || mq.disableAnimations;
-              return MediaQuery(
-                data: mq.copyWith(textScaler: TextScaler.linear(state.textScale), disableAnimations: reduce),
+              final wide = mq.size.width >= kWideBreakpoint;
+              final width = wide ? kMaxContentWidth : mq.size.width;
+              final content = MediaQuery(
+                data: mq.copyWith(
+                  size: Size(width, mq.size.height),
+                  textScaler: TextScaler.linear(state.textScale * (wide ? kWideTextBoost : 1)),
+                  disableAnimations: reduce,
+                ),
                 child: Directionality(textDirection: lang.rtl ? TextDirection.rtl : TextDirection.ltr, child: child!),
+              );
+              if (!wide) return content;
+              return ColoredBox(
+                color: kWideBackdrop,
+                child: Center(
+                  child: DecoratedBox(
+                    decoration: const BoxDecoration(boxShadow: [BoxShadow(color: Color(0x1A1E4F4A), blurRadius: 24)]),
+                    child: SizedBox(width: width, child: ClipRect(child: content)),
+                  ),
+                ),
               );
             },
             home: home ?? const SplashScreen(),
