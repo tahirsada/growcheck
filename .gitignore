@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Golden-test failure output
+app/screenshot_test/failures/
+# Sample PDF reports written by `flutter test`
+sample-reports/

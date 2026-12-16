@@ -1,0 +1,1052 @@
+[
+ {
+  "header": "Age Group: 12–18 Months",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Does your child babble frequently (ba-ba, da-da, etc.)?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Does your child use at least 3–5 meaningful words (not just sounds)?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Does your child point to objects they want or find interesting?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Does your child wave bye-bye or clap hands?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Does your child imitate simple actions (clapping, facial expressions)?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Does your child look at you and then an object to share attention?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Does your child respond when their name is called?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during feeding or play?"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child show interest in people more than objects?"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers (Scaled)?"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child try to communicate needs using sounds, gestures, or pointing?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Does your child understand simple words like “come”, “no”, or “give”?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Does your child use different sounds for different needs?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction(Scaled)?"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child inspect objects unusually closely (spinning wheels, staring)?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child show little interest in interactive games like peek-a-boo?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world” (Scaled)?"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–7 points",
+   "⚪ Grey Zone: 8–12 points",
+   "Orange Zone: 13–18 points",
+   "Red Zone: 19+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ },
+ {
+  "header": "Age 2–3 years (24–36 months) Developmental & Autism Risk Screening",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Does your child speak in simple two-word phrases (e.g., “want cookie”)?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Does your child understand simple questions or commands (e.g., “Where’s your shoe?”)?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Does your child point to objects to show interest or ask for them?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Can your child walk up steps holding onto a railing?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Does your child use a spoon or fork to feed themselves?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Does your child engage in pretend play (e.g., feeding a doll, talking on a toy phone)?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Does your child follow a familiar adult around the room (showing interest)?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during feeding or play?Yes / No"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?Yes / No"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?Yes / No"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child show interest in people more than objects?Yes / No"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers?(Scaled)"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child use 2–3 word phrases regularly (e.g., “want cookie” or “no go”)?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Does your child follow simple directions (e.g., “sit down” or “come here”)?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Does your child point to pictures in a book when named?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction?(Scaled)"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes (moving toys or furniture)?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child show little interest in interactive games like hide-and-seek or peek-a-boo?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child line up toys or objects repeatedly?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world”?(Scaled)"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–8 points",
+   "⚪ Grey Zone: 9–14 points",
+   "Orange Zone: 15–20 points",
+   "Red Zone: 21+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ },
+ {
+  "header": "Age 3–4 years Developmental & Autism Risk Screening",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Does your child speak in 3–4 word sentences regularly?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Can your child identify familiar objects and pictures?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Does your child play with other children (turn-taking, sharing)?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Can your child walk up stairs without help, alternating feet?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Does your child use a fork or spoon independently for most meals?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Does your child pretend play (e.g., pretend cooking or role-playing)?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Can your child follow two-step instructions (e.g., “Pick up the toy and give it to me”)?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during feeding or play?Yes / No"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?Yes / No"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?Yes / No"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child show interest in people more than objects?Yes / No"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers? (Scaled)"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child use simple sentences (e.g., “I want cookie”)?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Can your child answer simple questions (e.g., “What’s this?” or “Where’s your toy?”)?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Does your child understand basic stories or books?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction?(Scaled)"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes (moving toys or furniture)?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child show little interest in interactive games like hide-and-seek or peek-a-boo?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child line up toys or objects repeatedly?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world”?(Scaled)"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–8 points",
+   "⚪ Grey Zone: 9–14 points",
+   "Orange Zone: 15–20 points",
+   "Red Zone: 21+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ },
+ {
+  "header": "Age 4–5 years Developmental & Autism Risk Screening",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Can your child use 4-5 word sentences consistently?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Can your child recite a familiar nursery rhyme or song?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Does your child count objects (1–3) with help?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Can your child stand on one foot for a few seconds?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Does your child participate in group play (with other children)?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Can your child follow three-step instructions (e.g., “Go to the door, pick up your toy, and come back”)?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Does your child show an interest in new activities or hobbies?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during feeding or play?Yes / No"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?Yes / No"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?Yes / No"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child show interest in people more than objects?Yes / No"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers?(Scaled)"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child use full sentences in conversation?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Can your child name common objects or animals?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Does your child understand more complex questions (e.g., “Why is the sky blue?”)?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction?(Scaled)"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes (moving toys or furniture)?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child show little interest in interactive games like hide-and-seek or peek-a-boo?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child line up toys or objects repeatedly?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world”?(Scaled)"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–8 points",
+   "⚪ Grey Zone: 9–14 points",
+   "Orange Zone: 15–20 points",
+   "Red Zone: 21+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ },
+ {
+  "header": "Age 5–6 years Developmental & Autism Risk Screening",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Can your child use full sentences (5–6 words)?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Can your child speak clearly enough to be understood by people outside the family?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Can your child identify letters and recognize numbers?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Can your child dress and undress themselves without help?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Does your child show interest in group play and cooperative games?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Can your child draw simple shapes (circle, square, triangle)?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Does your child understand and follow more complex instructions (e.g., “Please pick up the toys and put them in the basket”)?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during feeding or play?Yes / No"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?Yes / No"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?Yes / No"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child show interest in people more than objects?Yes / No"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers?(Scaled)"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child use full sentences in conversation?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Can your child name common objects, animals, or family members?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Does your child ask questions (e.g., “What’s that?” “Why is it like that?”)?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction?(Scaled)"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes (moving toys or furniture)?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child show little interest in interactive games like hide-and-seek or peek-a-boo?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child line up toys or objects repeatedly?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world”?(Scaled)"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–8 points",
+   "⚪ Grey Zone: 9–14 points",
+   "Orange Zone: 15–20 points",
+   "Red Zone: 21+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ },
+ {
+  "header": "Age 6–7 years Developmental & Autism Risk Screening",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Does your child use 6+ word sentences in regular conversation?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Can your child read simple words or recognize letters of the alphabet?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Does your child show interest in group play and teamwork?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Can your child dress and undress without help?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Can your child tie shoes or manage basic personal hygiene?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Does your child understand the concept of time (yesterday, today, tomorrow)?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Can your child count up to 10 or more with help?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during feeding or play?Yes / No"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?Yes / No"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?Yes / No"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child show interest in people more than objects?Yes / No"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers?(Scaled)"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child use full sentences in conversation, and can they explain simple ideas?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Can your child name familiar objects, animals, or things around the house?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Does your child ask questions or engage in simple back-and-forth conversations?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction?(Scaled)"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes (moving toys or furniture)?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child show little interest in interactive games like hide-and-seek or peek-a-boo?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child line up toys or objects repeatedly?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world”?(Scaled)"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–8 points",
+   "⚪ Grey Zone: 9–14 points",
+   "Orange Zone: 15–20 points",
+   "Red Zone: 21+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ },
+ {
+  "header": "Age 7+ years Developmental & Autism Risk Screening",
+  "sections": {
+   "A": [
+    {
+     "orig_num": 1,
+     "raw": "Has your child ever been diagnosed with iron deficiency?"
+    },
+    {
+     "orig_num": 2,
+     "raw": "Has your child been diagnosed with Vitamin B12 deficiency?"
+    },
+    {
+     "orig_num": 3,
+     "raw": "Has your child been diagnosed with Vitamin D deficiency?"
+    },
+    {
+     "orig_num": 4,
+     "raw": "Was your child born prematurely (before 37 weeks)?"
+    },
+    {
+     "orig_num": 5,
+     "raw": "Did your child need NICU admission after birth?"
+    },
+    {
+     "orig_num": 6,
+     "raw": "Has your child had seizures or unexplained fits?"
+    },
+    {
+     "orig_num": 7,
+     "raw": "Does your child not respond to loud sounds or familiar voices?"
+    },
+    {
+     "orig_num": 8,
+     "raw": "Do you suspect vision problems (not fixing gaze, not tracking)?"
+    },
+    {
+     "orig_num": 9,
+     "raw": "Does your child have very poor sleep patterns (frequent night waking, difficulty settling)?"
+    },
+    {
+     "orig_num": 10,
+     "raw": "Does your child appear unusually inactive or lethargic most days?"
+    }
+   ],
+   "B": [
+    {
+     "orig_num": 11,
+     "raw": "Does your child use full sentences with complex ideas in conversation?"
+    },
+    {
+     "orig_num": 12,
+     "raw": "Can your child tell stories or explain events with clear structure?"
+    },
+    {
+     "orig_num": 13,
+     "raw": "Does your child read fluently at grade level or slightly above?"
+    },
+    {
+     "orig_num": 14,
+     "raw": "Does your child understand and follow multi-step instructions (e.g., “Please clean your room, put the toys away, and then wash your hands”)?"
+    },
+    {
+     "orig_num": 15,
+     "raw": "Does your child participate in cooperative group play (team sports, games that require turn-taking)?"
+    },
+    {
+     "orig_num": 16,
+     "raw": "Can your child maintain attention on one task for at least 15–20 minutes?"
+    },
+    {
+     "orig_num": 17,
+     "raw": "Does your child show understanding of social cues (taking turns in conversation, recognizing others’ feelings)?"
+    }
+   ],
+   "C": [
+    {
+     "orig_num": 18,
+     "raw": "Does your child make eye contact during conversations or play?Yes / No"
+    },
+    {
+     "orig_num": 19,
+     "raw": "Does your child smile back when smiled at?Yes / No"
+    },
+    {
+     "orig_num": 20,
+     "raw": "Does your child try to gain your attention (sounds, gestures, eye contact)?Yes / No"
+    },
+    {
+     "orig_num": 21,
+     "raw": "Does your child engage in conversations with others (with peers and adults)?Yes / No"
+    },
+    {
+     "orig_num": 22,
+     "raw": "How often does your child engage socially with caregivers or peers?(Scaled)"
+    }
+   ],
+   "D": [
+    {
+     "orig_num": 23,
+     "raw": "Does your child use full sentences and understand complex instructions (e.g., “Can you get your shoes and put them by the door”)?"
+    },
+    {
+     "orig_num": 24,
+     "raw": "Does your child show interest in writing or reading (storybooks, letters, signs)?"
+    },
+    {
+     "orig_num": 25,
+     "raw": "Can your child express their feelings and thoughts verbally or through writing?"
+    },
+    {
+     "orig_num": 26,
+     "raw": "How often does your child attempt two-way vocal interaction?(Scaled)"
+    }
+   ],
+   "E": [
+    {
+     "orig_num": 27,
+     "raw": "Does your child flap hands, rock, or spin repeatedly when excited or stressed?"
+    },
+    {
+     "orig_num": 28,
+     "raw": "Does your child get very upset by small changes in routine (e.g., change in schedule, new teacher)?"
+    },
+    {
+     "orig_num": 29,
+     "raw": "Does your child react strongly to sounds, textures, or lights (e.g., covering ears, avoiding certain fabrics)?"
+    },
+    {
+     "orig_num": 30,
+     "raw": "Does your child show little interest in social games that involve cooperation (e.g., group games)?"
+    },
+    {
+     "orig_num": 31,
+     "raw": "Does your child repeat certain actions or phrases (e.g., checking things repeatedly, saying phrases over and over)?"
+    },
+    {
+     "orig_num": 32,
+     "raw": "How often does your child appear “in their own world” (detached from social interactions)?"
+    }
+   ]
+  },
+  "zones": [
+   "Green Zone: 0–8 points",
+   "⚪ Grey Zone: 9–14 points",
+   "Orange Zone: 15–20 points",
+   "Red Zone: 21+ points OR milestone auto-flag",
+   "3. If in Orange or Red Zone:"
+  ]
+ }
+]

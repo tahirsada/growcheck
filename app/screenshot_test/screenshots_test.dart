@@ -1,0 +1,76 @@
+// ignore_for_file: invalid_use_of_visible_for_testing_member
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+import 'package:child_dev_screening/main.dart';
+import 'package:child_dev_screening/src/app_state.dart';
+import 'package:child_dev_screening/src/screens_main.dart';
+import 'package:child_dev_screening/src/screens_flow.dart';
+import '../test/helpers.dart';
+import '../test/sample_data.dart';
+
+/// Renders key screens to PNG (run: flutter test --update-goldens screenshot_test/).
+void main() {
+  TestWidgetsFlutterBinding.ensureInitialized();
+  setUpAll(loadAppFonts);
+
+  Future<AppState> state(String lang, {bool still = false}) async {
+    SharedPreferences.setMockInitialValues({'lang': lang, 'reduceMotion': still});
+    final s = await AppState.load();
+    final q = s.questionnaire;
+    await s.repo.save(sampleRecord(q, id: 'a', at: DateTime(2026, 6, 10, 10), extraSigns: 0));
+    await s.repo.save(sampleRecord(q, id: 'b', at: DateTime(2026, 9, 12, 11), extraSigns: 2));
+    await s.repo.save(sampleRecord(q, id: 'c', at: DateTime(2026, 12, 13, 22, 30), extraSigns: 4));
+    return s;
+  }
+
+  final screens = <String, Widget Function(AppState)>{
+    '1_splash': (s) => const SplashScreen(),
+    '2_language': (s) => const LanguageScreen(firstRun: true),
+    '3_home': (s) => const HomeScreen(),
+    '4_questions': (s) {
+      final r = sampleRecord(s.questionnaire, id: 'q');
+      r.completed = false;
+      for (final x in s.questionnaire.groupById('g2')!.sections[2].questions.skip(2)) {
+        r.answers.remove(x.key);
+      }
+      return QuestionnaireScreen(record: r);
+    },
+    '5_result': (s) => ResultScreen(record: s.repo.history().first),
+    '6_history': (s) => const HistoryScreen(),
+    '7_about': (s) => const AboutScreen(),
+    '7_about_credits': (s) => const AboutScreen(),
+  };
+
+  for (final lang in const String.fromEnvironment('SHOT_LANGS', defaultValue: 'en,ur').split(',')) {
+    for (final e in screens.entries) {
+      testWidgets('screenshot ${e.key} $lang', (tester) async {
+        tester.view.physicalSize = phoneSize;
+        tester.view.devicePixelRatio = 2.75;
+        addTearDown(tester.view.reset);
+        final s = (await tester.runAsync(() => state(lang, still: e.key == '1_splash')))!;
+        await tester.runAsync(() async {
+          await tester.pumpWidget(GrowCheckApp(state: s, home: e.value(s)));
+          for (final el in find.byType(Image).evaluate()) {
+            final img = el.widget as Image;
+            await precacheImage(img.image, el);
+          }
+          await Future<void>.delayed(const Duration(milliseconds: 300));
+        });
+        await tester.pump(const Duration(milliseconds: 1200));
+        await tester.pump(const Duration(milliseconds: 100));
+        if (e.key.endsWith('_credits')) {
+          // Scroll to the very bottom so the credits footer is visible.
+          await tester.scrollUntilVisible(find.byKey(const Key('credits')), 300, scrollable: find.byType(Scrollable).first);
+          for (var i = 0; i < 4; i++) {
+            final st = tester.state<ScrollableState>(find.byType(Scrollable).first);
+            st.position.jumpTo(st.position.maxScrollExtent);
+            await tester.pump(const Duration(milliseconds: 200));
+          }
+          expect(find.text('App is Created By: Muhammad Jawad (ECE Specialist/ Educationalist)'), findsOneWidget);
+        }
+        await expectLater(find.byType(GrowCheckApp), matchesGoldenFile('goldens/${lang}_${e.key}.png'));
+      });
+    }
+  }
+}
