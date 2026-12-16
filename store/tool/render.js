@@ -43,18 +43,33 @@ body{font-family:NotoSans,sans-serif;overflow:hidden}
 .notch{position:absolute;top:44px;left:50%;width:26px;height:26px;margin-left:-13px;border-radius:50%;background:#10302d}
 `;
 
-function shotHtml(lang, [screen, title, sub]) {
+// Each device is laid out on a logical canvas (w x h) and scaled by `zoom` to the
+// store's exact pixel size. `src` is the golden folder, `ratio` the screen's height/width.
+const devices = {
+  play: { w: 1080, h: 1920, zoom: 1, src: '', ratio: 2340 / 1080, out: 'screenshots',
+    title: [74, 70], sub: [40, 38], textTop: [110, 70], phone: { w: 780, top: [480, 400], pad: 22, r: 84 } },
+  iphone: { w: 1080, h: 2868 / (1320 / 1080), zoom: 1320 / 1080, src: '', ratio: 2340 / 1080, out: 'app-store/iphone-6.9',
+    title: [74, 70], sub: [40, 38], textTop: [110, 70], phone: { w: 840, top: [480, 400], pad: 22, r: 84 } },
+  ipad: { w: 1032, h: 1376, zoom: 2, src: 'tablet/', ratio: 2752 / 2064, out: 'app-store/ipad-13',
+    title: [56, 52], sub: [28, 27], textTop: [70, 40], phone: { w: 800, top: [290, 250], pad: 18, r: 44 } },
+};
+
+function shotHtml(lang, [screen, title, sub], d) {
   const rtl = lang === 'ur';
+  const i = rtl ? 1 : 0;
   const tf = rtl ? 'Nastaliq' : 'NotoSans';
+  const ph = d.phone;
   return `<html><head><style>${fonts}
-  .txt{position:absolute;top:${rtl ? 70 : 110}px;left:70px;right:70px;text-align:center;color:#fff;direction:${rtl ? 'rtl' : 'ltr'}}
-  h1{font-family:${tf};font-weight:700;font-size:${rtl ? 70 : 74}px;line-height:${rtl ? 2.0 : 1.15};letter-spacing:${rtl ? 0 : -1}px}
-  p{font-family:${tf};font-size:${rtl ? 38 : 40}px;line-height:${rtl ? 2.1 : 1.35};margin-top:${rtl ? 0 : 22}px;opacity:.95}
-  </style></head><body style="width:1080px;height:1920px">
-  <div class="bg"></div><div class="blob" style="width:700px;height:700px;left:-260px;top:900px"></div>
-  <div class="blob" style="width:520px;height:520px;right:-200px;top:-140px"></div>
+  html{zoom:${d.zoom}}
+  .txt{position:absolute;top:${d.textTop[i]}px;left:60px;right:60px;text-align:center;color:#fff;direction:${rtl ? 'rtl' : 'ltr'}}
+  h1{font-family:${tf};font-weight:700;font-size:${d.title[i]}px;line-height:${rtl ? 2.0 : 1.15};letter-spacing:${rtl ? 0 : -1}px}
+  p{font-family:${tf};font-size:${d.sub[i]}px;line-height:${rtl ? 2.1 : 1.35};margin-top:${rtl ? 0 : 22}px;opacity:.95}
+  .phone{padding:${ph.pad}px;border-radius:${ph.r}px}.phone img{border-radius:${ph.r - ph.pad}px}
+  </style></head><body style="width:${d.w}px;height:${d.h}px;position:relative">
+  <div class="bg"></div><div class="blob" style="width:${d.w * 0.65}px;height:${d.w * 0.65}px;left:${-d.w * 0.24}px;top:${d.h * 0.47}px"></div>
+  <div class="blob" style="width:${d.w * 0.48}px;height:${d.w * 0.48}px;right:${-d.w * 0.18}px;top:${-d.w * 0.13}px"></div>
   <div class="txt"><h1>${title}</h1><p>${sub}</p></div>
-  <div class="phone" style="left:150px;top:${rtl ? 400 : 480}px;width:780px"><img src="${url(`screenshot_test/goldens/${lang}_${screen}.png`)}"></div>
+  <div class="phone" style="left:${(d.w - ph.w) / 2}px;top:${ph.top[i]}px;width:${ph.w}px"><img src="${url(`screenshot_test/goldens/${d.src}${lang}_${screen}.png`)}"></div>
   </body></html>`;
 }
 
@@ -91,9 +106,12 @@ const featureHtml = `<html><head><style>${fonts}
     await page.screenshot({ path: file, clip: { x: 0, y: 0, width: w, height: h } });
     console.log(path.relative(root, file));
   };
-  for (const lang of Object.keys(captions)) {
-    for (const [i, c] of captions[lang].entries()) {
-      await render(shotHtml(lang, c), 1080, 1920, path.join(out, 'screenshots', lang, `${i + 1}_${c[0].replace(/^\d_/, '')}.png`));
+  const sizes = { play: [1080, 1920], iphone: [1320, 2868], ipad: [2064, 2752] };
+  for (const [name, d] of Object.entries(devices)) {
+    for (const lang of Object.keys(captions)) {
+      for (const [i, c] of captions[lang].entries()) {
+        await render(shotHtml(lang, c, d), ...sizes[name], path.join(out, d.out, lang, `${i + 1}_${c[0].replace(/^\d_/, '')}.png`));
+      }
     }
   }
   await render(featureHtml, 1024, 500, path.join(out, 'feature-graphic-1024x500.png'));

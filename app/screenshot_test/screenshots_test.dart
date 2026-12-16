@@ -42,11 +42,14 @@ void main() {
     '7_about_credits': (s) => const AboutScreen(),
   };
 
+  // --dart-define=SHOT_DEVICE=tablet renders at 13" iPad size into goldens/tablet/.
+  const tablet = String.fromEnvironment('SHOT_DEVICE') == 'tablet';
+
   for (final lang in const String.fromEnvironment('SHOT_LANGS', defaultValue: 'en,ur').split(',')) {
     for (final e in screens.entries) {
       testWidgets('screenshot ${e.key} $lang', (tester) async {
-        tester.view.physicalSize = phoneSize;
-        tester.view.devicePixelRatio = 2.75;
+        tester.view.physicalSize = tablet ? const Size(2064, 2752) : phoneSize;
+        tester.view.devicePixelRatio = tablet ? 2.0 : 2.75;
         addTearDown(tester.view.reset);
         final s = (await tester.runAsync(() => state(lang, still: e.key == '1_splash')))!;
         await tester.runAsync(() async {
@@ -69,7 +72,7 @@ void main() {
           }
           expect(find.text('App is Created By: Muhammad Jawad (ECE Specialist/ Educationalist)'), findsOneWidget);
         }
-        await expectLater(find.byType(GrowCheckApp), matchesGoldenFile('goldens/${lang}_${e.key}.png'));
+        await expectLater(find.byType(GrowCheckApp), matchesGoldenFile('goldens/${tablet ? 'tablet/' : ''}${lang}_${e.key}.png'));
       });
     }
   }

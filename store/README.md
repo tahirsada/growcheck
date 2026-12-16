@@ -1,4 +1,6 @@
-# Google Play store listing assets
+# Store listing assets (Google Play and App Store)
+
+## Google Play
 
 | File | Where it goes in Play Console | Size |
 |---|---|---|
@@ -9,12 +11,24 @@
 
 Upload the screenshots in file-name order (1 to 6). Play needs at least 2 phone screenshots and allows up to 8.
 
+## Apple App Store
+
+| Folder | Where it goes in App Store Connect | Size |
+|---|---|---|
+| `app-store/iphone-6.9/en`, `/ur` | iPhone → 6.9" Display | 1320 × 2868 |
+| `app-store/ipad-13/en`, `/ur` | iPad → 13" Display (required: the app supports iPad) | 2064 × 2752 |
+
+App Store Connect scales these down for smaller iPhones and iPads. It takes the app icon from the build, and it has no feature graphic. Put the Urdu set in the Urdu localization of the listing.
+
 ## Regenerating
 
 The screenshots are built from the app's golden screenshots, so refresh those first, then render:
 
 ```bash
-cd app && flutter test --update-goldens screenshot_test/ && cd ..
+cd app
+flutter test --update-goldens screenshot_test/
+flutter test --update-goldens screenshot_test/ --dart-define=SHOT_DEVICE=tablet   # iPad screens
+cd ..
 node store/tool/render.js
 ```
 
