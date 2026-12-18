@@ -27,6 +27,9 @@ void main() {
   final screens = <String, Widget Function(AppState)>{
     '1_splash': (s) => const SplashScreen(),
     '2_language': (s) => const LanguageScreen(firstRun: true),
+    '2b_onboarding_1': (s) => const OnboardingScreen(),
+    '2c_onboarding_2': (s) => const OnboardingScreen(initialPage: 1),
+    '2d_onboarding_3': (s) => const OnboardingScreen(initialPage: 2),
     '3_home': (s) => const HomeScreen(),
     '4_questions': (s) {
       final r = sampleRecord(s.questionnaire, id: 'q');
@@ -37,9 +40,13 @@ void main() {
       return QuestionnaireScreen(record: r);
     },
     '5_result': (s) => ResultScreen(record: s.repo.history().first),
-    '6_history': (s) => const HistoryScreen(),
+    '6_history': (s) => const HomeScreen(initialTab: 1),
     '7_about': (s) => const AboutScreen(),
     '7_about_credits': (s) => const AboutScreen(),
+    '8_child_info': (s) => const ChildInfoScreen(),
+    '9_settings': (s) => const HomeScreen(initialTab: 3),
+    '11_learn_tab': (s) => const HomeScreen(initialTab: 2),
+    '10_progress': (s) => ProgressScreen(records: s.repo.byChild().values.first),
   };
 
   // --dart-define=SHOT_DEVICE=tablet renders at 13" iPad size into goldens/tablet/.
@@ -60,7 +67,9 @@ void main() {
           }
           await Future<void>.delayed(const Duration(milliseconds: 300));
         });
-        await tester.pump(const Duration(milliseconds: 1200));
+        // The splash leaves after a short moment, so capture it early.
+        final splash = e.key == '1_splash';
+        await tester.pump(Duration(milliseconds: splash ? 100 : 1200));
         await tester.pump(const Duration(milliseconds: 100));
         if (e.key.endsWith('_credits')) {
           // Scroll to the very bottom so the credits footer is visible.

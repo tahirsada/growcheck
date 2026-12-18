@@ -4,6 +4,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter_localizations/flutter_localizations.dart';
 import 'l10n/gen/app_localizations.dart';
 import 'src/app_state.dart';
+import 'src/design/theme.dart';
 import 'src/screens_main.dart';
 
 Future<void> main() async {
@@ -12,38 +13,12 @@ Future<void> main() async {
   runApp(GrowCheckApp(state: state));
 }
 
-const kTeal = Color(0xFF2A8C82);
-const kSplashBg = Color(0xFFF3F8F7);
-
 /// On wide screens (tablets) the app is shown in a centred column of this width,
 /// with slightly larger text, so lines stay short and easy to read.
 const kWideBreakpoint = 700.0;
 const kMaxContentWidth = 720.0;
 const kWideTextBoost = 1.15;
-const kWideBackdrop = Color(0xFFE3EEEC);
-
-ThemeData buildTheme(AppLanguage lang) {
-  final scheme = ColorScheme.fromSeed(seedColor: kTeal, surface: const Color(0xFFF8FBFB), secondary: const Color(0xFF5B8DB8));
-  final base0 = ThemeData(useMaterial3: true, colorScheme: scheme, fontFamily: lang.font, fontFamilyFallback: const ['NotoSans']);
-  TextStyle? fix(TextStyle? s) => s?.copyWith(height: lang.lineHeight, leadingDistribution: TextLeadingDistribution.even);
-  final tt = base0.textTheme;
-  final textTheme = TextTheme(
-    displayLarge: fix(tt.displayLarge), displayMedium: fix(tt.displayMedium), displaySmall: fix(tt.displaySmall),
-    headlineLarge: fix(tt.headlineLarge), headlineMedium: fix(tt.headlineMedium), headlineSmall: fix(tt.headlineSmall),
-    titleLarge: fix(tt.titleLarge), titleMedium: fix(tt.titleMedium), titleSmall: fix(tt.titleSmall),
-    bodyLarge: fix(tt.bodyLarge), bodyMedium: fix(tt.bodyMedium), bodySmall: fix(tt.bodySmall),
-    labelLarge: fix(tt.labelLarge), labelMedium: fix(tt.labelMedium), labelSmall: fix(tt.labelSmall),
-  );
-  final base = base0.copyWith(textTheme: textTheme, primaryTextTheme: base0.primaryTextTheme.merge(textTheme));
-  return base.copyWith(
-    scaffoldBackgroundColor: const Color(0xFFF6FAF9),
-    appBarTheme: const AppBarTheme(backgroundColor: Color(0xFFF6FAF9), foregroundColor: Color(0xFF1E4F4A), elevation: 0, centerTitle: false),
-    cardTheme: CardThemeData(elevation: 0, color: Colors.white, shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(18), side: const BorderSide(color: Color(0xFFE1ECEA)))),
-    filledButtonTheme: FilledButtonThemeData(style: FilledButton.styleFrom(minimumSize: const Size(64, 52), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)))),
-    outlinedButtonTheme: OutlinedButtonThemeData(style: OutlinedButton.styleFrom(minimumSize: const Size(64, 52), shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)))),
-    inputDecorationTheme: InputDecorationTheme(filled: true, fillColor: Colors.white, border: OutlineInputBorder(borderRadius: BorderRadius.circular(14))),
-  );
-}
+const kWideBackdrop = Color(0xFFE4EEEA);
 
 /// Material/Cupertino strings: use the language when Flutter supports it, otherwise Urdu (same script).
 class _FallbackMaterial extends LocalizationsDelegate<MaterialLocalizations> {
@@ -131,7 +106,7 @@ class GrowCheckApp extends StatelessWidget {
                 color: kWideBackdrop,
                 child: Center(
                   child: DecoratedBox(
-                    decoration: const BoxDecoration(boxShadow: [BoxShadow(color: Color(0x1A1E4F4A), blurRadius: 24)]),
+                    decoration: const BoxDecoration(boxShadow: [BoxShadow(color: Color(0x1A174E48), blurRadius: 24)]),
                     child: SizedBox(width: width, child: ClipRect(child: content)),
                   ),
                 ),

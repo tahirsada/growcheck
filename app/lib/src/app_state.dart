@@ -79,6 +79,12 @@ class AppState extends ChangeNotifier {
     notifyListeners();
   }
 
+  /// Onboarding shows once, for people who start fresh. Choosing a language on first run
+  /// stores `false`; finishing or skipping onboarding stores `true`. Older installs have no
+  /// key and never see it.
+  bool get needsOnboarding => prefs.getBool('onboarded') == false;
+  Future<void> markOnboarding({required bool done}) => prefs.setBool('onboarded', done);
+
   double get textScale => prefs.getDouble('textScale') ?? 1.0;
   set textScale(double v) {
     prefs.setDouble('textScale', v);

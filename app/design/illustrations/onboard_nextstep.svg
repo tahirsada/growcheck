@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 800 600">
+  <defs>
+    <!-- Shared, faceless figures. Palette: brand teal, sage, mint, warm amber, warm skin tones. -->
+    <g id="parentKneel">
+      <path d="M232 502 C226 452 262 424 318 422 L404 422 C430 422 444 444 432 468 L414 502 Z" fill="#174E48"/>
+      <path d="M276 302 C252 336 246 406 254 446 L376 446 C386 404 380 334 352 302 Z" fill="#176D60"/>
+      <rect x="306" y="276" width="26" height="34" rx="10" fill="#B9805A"/>
+      <path d="M268 300 C300 284 346 286 366 304 C344 342 300 360 262 354 C256 334 258 314 268 300 Z" fill="#82B69A"/>
+      <circle cx="320" cy="246" r="40" fill="#B9805A"/>
+      <path d="M282 250 C274 202 322 188 350 200 C368 210 372 230 366 244 C348 232 326 232 314 246 C306 264 304 290 300 304 C286 300 278 280 282 250 Z" fill="#3B2A25"/>
+      <path d="M352 322 C376 342 398 360 424 372" stroke="#176D60" stroke-width="28" stroke-linecap="round" fill="none"/>
+      <path d="M424 372 L454 382" stroke="#B9805A" stroke-width="20" stroke-linecap="round"/>
+    </g>
+    <g id="child">
+      <rect x="-24" y="66" width="18" height="74" rx="9" fill="#2F5D57"/>
+      <rect x="6" y="66" width="18" height="74" rx="9" fill="#2F5D57"/>
+      <ellipse cx="-17" cy="140" rx="14" ry="7" fill="#174E48"/>
+      <ellipse cx="17" cy="140" rx="14" ry="7" fill="#174E48"/>
+      <rect x="-32" y="0" width="64" height="84" rx="26" fill="#E3AD64"/>
+      <rect x="-8" y="-18" width="16" height="22" rx="7" fill="#D29A72"/>
+      <circle cx="0" cy="-42" r="32" fill="#D29A72"/>
+      <path d="M-32 -46 C-34 -78 10 -90 28 -64 C32 -58 33 -50 32 -44 C18 -60 -6 -62 -20 -48 C-24 -44 -28 -44 -32 -46 Z" fill="#4A3229"/>
+    </g>
+    <g id="sprout">
+      <path d="M0 0 C0 -40 -2 -70 0 -100" stroke="#176D60" stroke-width="8" stroke-linecap="round" fill="none"/>
+      <path d="M-1 -70 C-30 -70 -58 -92 -60 -130 C-22 -132 0 -104 -1 -70 Z" fill="#176D60"/>
+      <path d="M1 -88 C2 -122 30 -146 66 -142 C66 -104 38 -86 1 -88 Z" fill="#82B69A"/>
+    </g>
+  </defs>
+  <path d="M70 512 L70 330 A330 250 0 0 1 730 330 L730 512 Z" fill="#DCEFE8" transform="translate(400 0) translate(-400 0)"/>
+  <circle cx="560" cy="250" r="96" fill="#F6E3C4"/>
+  <path d="M70 506 Q400 460 740 506 L740 528 Q400 552 70 528 Z" fill="#BFDCCB"/>
+  <path d="M250 520 C330 470 470 470 520 420 C560 380 600 360 640 352" stroke="#FFFFFF" stroke-width="34" stroke-linecap="round" fill="none"/>
+  <g transform="translate(560 250)">
+    <circle r="62" fill="#FFFFFF"/>
+    <path d="M-8 -34 H8 V-8 H34 V8 H8 V34 H-8 V8 H-34 V-8 H-8 Z" fill="#176D60"/>
+  </g>
+  <g transform="translate(300 330)">
+    <rect x="-26" y="70" width="20" height="104" rx="10" fill="#174E48"/>
+    <rect x="6" y="70" width="20" height="104" rx="10" fill="#174E48"/>
+    <path d="M-40 6 C-46 40 -42 70 -38 96 L38 96 C44 66 46 36 36 6 C20 -6 -26 -6 -40 6 Z" fill="#176D60"/>
+    <path d="M-44 8 C-20 -6 22 -6 40 8 C26 34 -10 48 -46 40 Z" fill="#82B69A"/>
+    <rect x="-10" y="-22" width="20" height="28" rx="8" fill="#B9805A"/>
+    <circle cx="0" cy="-50" r="36" fill="#B9805A"/>
+    <path d="M-34 -48 C-42 -96 8 -102 28 -84 C38 -74 38 -62 34 -54 C16 -66 -4 -66 -14 -52 C-20 -36 -22 -14 -24 -4 C-38 -10 -40 -30 -34 -48 Z" fill="#3B2A25"/>
+    <path d="M34 20 C52 44 64 64 80 76" stroke="#176D60" stroke-width="24" stroke-linecap="round" fill="none"/>
+    <path d="M80 76 L94 84" stroke="#B9805A" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(424 370) scale(0.9)">
+    <use href="#child"/>
+    <path d="M-26 22 C-40 34 -48 44 -52 50" stroke="#E3AD64" stroke-width="18" stroke-linecap="round" fill="none"/>
+    <path d="M26 22 C36 40 40 54 40 66" stroke="#E3AD64" stroke-width="18" stroke-linecap="round" fill="none"/>
+  </g>
+  <circle cx="170" cy="230" r="9" fill="#82B69A" opacity="0.7"/>
+  <circle cx="700" cy="390" r="7" fill="#E3AD64" opacity="0.8"/>
+  <g transform="translate(160 506) scale(0.7)"><use href="#sprout"/></g>
+</svg>

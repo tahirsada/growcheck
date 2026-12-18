@@ -9,6 +9,7 @@ Future<void> loadAppFonts() async {
     'NotoNaskhArabic': ['NotoNaskhArabic-Regular.ttf', 'NotoNaskhArabic-Bold.ttf'],
     'NotoSansDevanagari': ['NotoSansDevanagari-Regular.ttf', 'NotoSansDevanagari-Bold.ttf'],
     'Amiri': ['Amiri-Regular.ttf'],
+    'DMSerifDisplay': ['DMSerifDisplay-Regular.ttf'],
   };
   for (final e in fams.entries) {
     final loader = FontLoader(e.key);

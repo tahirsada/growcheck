@@ -917,6 +917,192 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Section {letter}: {name}'**
   String sectionHeading(String letter, String name);
+
+  /// No description provided for @onbTitle1.
+  ///
+  /// In en, this message translates to:
+  /// **'Every milestone matters'**
+  String get onbTitle1;
+
+  /// No description provided for @onbBody1.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand your child\'s development with greater confidence.'**
+  String get onbBody1;
+
+  /// No description provided for @onbTitle2.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand your child better'**
+  String get onbTitle2;
+
+  /// No description provided for @onbBody2.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore age-appropriate developmental questions through a simple guided experience.'**
+  String get onbBody2;
+
+  /// No description provided for @onbTitle3.
+  ///
+  /// In en, this message translates to:
+  /// **'Take the next step with confidence'**
+  String get onbTitle3;
+
+  /// No description provided for @onbBody3.
+  ///
+  /// In en, this message translates to:
+  /// **'Receive understandable screening results and guidance on seeking professional support when needed.'**
+  String get onbBody3;
+
+  /// No description provided for @skip.
+  ///
+  /// In en, this message translates to:
+  /// **'Skip'**
+  String get skip;
+
+  /// No description provided for @getStarted.
+  ///
+  /// In en, this message translates to:
+  /// **'Get started'**
+  String get getStarted;
+
+  /// No description provided for @onbDisclaimer.
+  ///
+  /// In en, this message translates to:
+  /// **'Grow Awareness is a screening aid for parents. It does not give a diagnosis.'**
+  String get onbDisclaimer;
+
+  /// No description provided for @guidedBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Developed under expert supervision'**
+  String get guidedBy;
+
+  /// No description provided for @homeHeadline.
+  ///
+  /// In en, this message translates to:
+  /// **'Every milestone matters.'**
+  String get homeHeadline;
+
+  /// No description provided for @homeSubline.
+  ///
+  /// In en, this message translates to:
+  /// **'Understand your child\'s development, one step at a time.'**
+  String get homeSubline;
+
+  /// No description provided for @startDevScreening.
+  ///
+  /// In en, this message translates to:
+  /// **'Start developmental screening'**
+  String get startDevScreening;
+
+  /// No description provided for @ageRangeChip.
+  ///
+  /// In en, this message translates to:
+  /// **'12 months – 7+ years'**
+  String get ageRangeChip;
+
+  /// No description provided for @durationChip.
+  ///
+  /// In en, this message translates to:
+  /// **'About 10 minutes'**
+  String get durationChip;
+
+  /// No description provided for @privateChip.
+  ///
+  /// In en, this message translates to:
+  /// **'Stays on your phone'**
+  String get privateChip;
+
+  /// No description provided for @latestCheck.
+  ///
+  /// In en, this message translates to:
+  /// **'Latest screening'**
+  String get latestCheck;
+
+  /// No description provided for @viewAll.
+  ///
+  /// In en, this message translates to:
+  /// **'View all'**
+  String get viewAll;
+
+  /// No description provided for @learn.
+  ///
+  /// In en, this message translates to:
+  /// **'Learn'**
+  String get learn;
+
+  /// No description provided for @learnTeaserBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear, kind information about autism, development and when to seek support.'**
+  String get learnTeaserBody;
+
+  /// No description provided for @read.
+  ///
+  /// In en, this message translates to:
+  /// **'Read'**
+  String get read;
+
+  /// No description provided for @continueWhereLeft.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue where you left off'**
+  String get continueWhereLeft;
+
+  /// No description provided for @childInfoIntro.
+  ///
+  /// In en, this message translates to:
+  /// **'A few details help us choose the right questions for your child\'s age.'**
+  String get childInfoIntro;
+
+  /// No description provided for @privacyShort.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved only on this phone. Nothing is sent anywhere.'**
+  String get privacyShort;
+
+  /// No description provided for @accessibility.
+  ///
+  /// In en, this message translates to:
+  /// **'Accessibility'**
+  String get accessibility;
+
+  /// No description provided for @dataSection.
+  ///
+  /// In en, this message translates to:
+  /// **'Your data'**
+  String get dataSection;
+
+  /// No description provided for @historyEmptyTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'No screenings yet'**
+  String get historyEmptyTitle;
+
+  /// No description provided for @textPreview.
+  ///
+  /// In en, this message translates to:
+  /// **'This is how text will look.'**
+  String get textPreview;
+
+  /// No description provided for @resultScale.
+  ///
+  /// In en, this message translates to:
+  /// **'Result scale'**
+  String get resultScale;
+
+  /// No description provided for @yourReport.
+  ///
+  /// In en, this message translates to:
+  /// **'Your report'**
+  String get yourReport;
+
+  /// No description provided for @yourReportBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Download a PDF to keep, print or share with your doctor.'**
+  String get yourReportBody;
 }
 
 class _AppLocalizationsDelegate

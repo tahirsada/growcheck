@@ -464,4 +464,103 @@ class AppLocalizationsSd extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'حصو $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'هر سنگ ميل اهم آهي';
+
+  @override
+  String get onbBody1 => 'پنهنجي ٻار جي واڌ ويجهه کي وڌيڪ اعتماد سان سمجهو.';
+
+  @override
+  String get onbTitle2 => 'پنهنجي ٻار کي بهتر سمجهو';
+
+  @override
+  String get onbBody2 =>
+      'هڪ سادي، رهنمائي واري طريقي سان عمر مطابق واڌ ويجهه جا سوال ڏسو.';
+
+  @override
+  String get onbTitle3 => 'اعتماد سان ايندڙ قدم کڻو';
+
+  @override
+  String get onbBody3 =>
+      'آسانيءَ سان سمجهه ۾ ايندڙ نتيجا حاصل ڪريو، ۽ ضرورت پوڻ تي ماهر کان مدد وٺڻ جي رهنمائي به.';
+
+  @override
+  String get skip => 'ڇڏيو';
+
+  @override
+  String get getStarted => 'شروع ڪريو';
+
+  @override
+  String get onbDisclaimer =>
+      'Grow Awareness والدين لاءِ جانچ جو هڪ وسيلو آهي. اهو تشخيص نٿو ڪري.';
+
+  @override
+  String get guidedBy => 'ماهرن جي نگراني ۾ تيار ڪيل';
+
+  @override
+  String get homeHeadline => 'هر سنگ ميل اهم آهي.';
+
+  @override
+  String get homeSubline => 'پنهنجي ٻار جي واڌ ويجهه کي قدم قدم سان سمجهو.';
+
+  @override
+  String get startDevScreening => 'واڌ ويجهه جي جانچ شروع ڪريو';
+
+  @override
+  String get ageRangeChip => '12 مهينا – 7+ سال';
+
+  @override
+  String get durationChip => 'لڳ ڀڳ 10 منٽ';
+
+  @override
+  String get privateChip => 'توهان جي فون ۾ ئي رهي ٿو';
+
+  @override
+  String get latestCheck => 'تازي جانچ';
+
+  @override
+  String get viewAll => 'سڀ ڏسو';
+
+  @override
+  String get learn => 'ڄاڻ';
+
+  @override
+  String get learnTeaserBody =>
+      'آٽزم، واڌ ويجهه ۽ مدد ڪڏهن وٺجي، ان بابت صاف ۽ نرم ڄاڻ.';
+
+  @override
+  String get read => 'پڙهو';
+
+  @override
+  String get continueWhereLeft => 'جتان ڇڏيو هو اتان جاري رکو';
+
+  @override
+  String get childInfoIntro =>
+      'ڪجهه تفصيل اسان کي توهان جي ٻار جي عمر لاءِ صحيح سوال چونڊڻ ۾ مدد ڏين ٿا.';
+
+  @override
+  String get privacyShort => 'صرف هن فون ۾ محفوظ. ڪجهه به ڪٿي نٿو موڪليو وڃي.';
+
+  @override
+  String get accessibility => 'رسائي';
+
+  @override
+  String get dataSection => 'توهان جو ڊيٽا';
+
+  @override
+  String get historyEmptyTitle => 'اڃا ڪا جانچ ناهي';
+
+  @override
+  String get textPreview => 'لکت هن طرح نظر ايندي.';
+
+  @override
+  String get resultScale => 'نتيجي جو پيمانو';
+
+  @override
+  String get yourReport => 'توهان جي رپورٽ';
+
+  @override
+  String get yourReportBody =>
+      'رکڻ، پرنٽ ڪرڻ يا ڊاڪٽر سان شيئر ڪرڻ لاءِ PDF ڊائونلوڊ ڪريو.';
 }

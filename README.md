@@ -12,13 +12,14 @@
 - **7 languages**: English, Urdu, Arabic, Hindi, Pashto, Sindhi and Punjabi (Shahmukhi), with fonts that shape Nastaliq, Naskh and Devanagari correctly.
 - **Works offline and is private**: no account and no internet; all data stays on the phone.
 - **History**: saved screenings per child, and unfinished drafts that can be resumed.
+- **Calm, accessible design**: a one-time onboarding, bottom navigation (Home, History, Learn, Settings), large answer targets, text size, reduce motion and one-question-at-a-time modes. See [`docs/DESIGN_SYSTEM.md`](docs/DESIGN_SYSTEM.md).
 
 ## Repository layout
 
 | Folder | What is in it |
 |---|---|
 | [`app/`](app/) | The Flutter app: source code (`lib/`), assets, Android and iOS projects, tests and helper scripts (`tool/`). See [`app/README.md`](app/README.md) for details. |
-| [`docs/`](docs/) | The research brief and the list of questionnaire changes (v2). |
+| [`docs/`](docs/) | The research brief, questionnaire changes (v2), the UI/UX audit and the design system. |
 | [`build-scripts/`](build-scripts/) | Python scripts that turned the original questionnaire text into JSON and a Word document. |
 
 ## Getting started
@@ -61,4 +62,4 @@ The release build is currently signed with the debug key. Add your own signing c
 ## Project details
 
 - App ID: `com.sadacode.growawareness` (Android and iOS)
-- Version: 1.0.4 (build 5)
+- Version: 1.1.0 (build 6)

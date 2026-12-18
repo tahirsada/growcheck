@@ -20,12 +20,11 @@ A parent-filled developmental and autism-signs **screening aid** (not a diagnost
 
 The language picker only lists languages that have a UI ARB file, so a screen never mixes languages. Machine translations were produced by `tool/machine_translate.py`.
 
-## Logo / launcher icons
-To swap the logo, run one command:
-```
-python3 tool/make_icons.py /workspace/autism-app/logo/logo-option-b.jpg && dart run flutter_launcher_icons
-```
-This makes `assets/branding/` (full logo, transparent mark, 1024 iOS icon, and the adaptive foreground and background) and regenerates the Android and iOS icons.
+## Design, logo and illustrations
+Tokens, theme and shared widgets are in `lib/src/design/` (see `../docs/DESIGN_SYSTEM.md`).
+The mark, icon and illustrations are SVG sources in `design/`. To change them, edit the SVG, render it with
+`node tool/svg2png.js <in.svg> <out.png> <width> <height>` (Playwright/Chromium) into `assets/`, then run
+`dart run flutter_launcher_icons` to regenerate the Android and iOS icons.
 
 ## Scoring
 See `lib/src/scoring.dart` (pure Dart, driven by the JSON `scoring` block and the per-group bands). Tests are in `test/scoring_test.dart`.
@@ -34,6 +33,7 @@ See `lib/src/scoring.dart` (pure Dart, driven by the JSON `scoring` block and th
 ```
 flutter test                                    # scoring, storage, PDF (en + ur; writes ../sample-reports)
 flutter test --update-goldens screenshot_test/  # renders screens to screenshot_test/goldens/
+# all languages: --dart-define=SHOT_LANGS=en,ur,ar,hi,ps,pa,sd   iPad size: --dart-define=SHOT_DEVICE=tablet
 ```
 
 ## PDF reports

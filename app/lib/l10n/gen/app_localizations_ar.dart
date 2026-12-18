@@ -27,7 +27,7 @@ class AppLocalizationsAr extends AppLocalizations {
   String get menu => 'قائمة طعام';
 
   @override
-  String get home => 'بيت';
+  String get home => 'الرئيسية';
 
   @override
   String get history => 'تاريخ';
@@ -466,4 +466,103 @@ class AppLocalizationsAr extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'القسم $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'كل مرحلة نموّ مهمّة';
+
+  @override
+  String get onbBody1 => 'افهم نموّ طفلك بثقة أكبر.';
+
+  @override
+  String get onbTitle2 => 'افهم طفلك بشكل أفضل';
+
+  @override
+  String get onbBody2 =>
+      'استكشف أسئلة نموّ مناسبة لعمر طفلك من خلال تجربة موجّهة وبسيطة.';
+
+  @override
+  String get onbTitle3 => 'اتخذ الخطوة التالية بثقة';
+
+  @override
+  String get onbBody3 =>
+      'احصل على نتائج فحص سهلة الفهم وإرشادات لطلب الدعم المتخصص عند الحاجة.';
+
+  @override
+  String get skip => 'تخطٍّ';
+
+  @override
+  String get getStarted => 'ابدأ';
+
+  @override
+  String get onbDisclaimer =>
+      'Grow Awareness أداة فحص مساعدة للوالدين، ولا تقدّم تشخيصًا.';
+
+  @override
+  String get guidedBy => 'طُوِّر تحت إشراف مختصين';
+
+  @override
+  String get homeHeadline => 'كل مرحلة نموّ مهمّة.';
+
+  @override
+  String get homeSubline => 'افهم نموّ طفلك خطوة بخطوة.';
+
+  @override
+  String get startDevScreening => 'ابدأ فحص النموّ';
+
+  @override
+  String get ageRangeChip => '12 شهرًا – 7+ سنوات';
+
+  @override
+  String get durationChip => 'نحو 10 دقائق';
+
+  @override
+  String get privateChip => 'تبقى على هاتفك';
+
+  @override
+  String get latestCheck => 'آخر فحص';
+
+  @override
+  String get viewAll => 'عرض الكل';
+
+  @override
+  String get learn => 'تعلّم';
+
+  @override
+  String get learnTeaserBody =>
+      'معلومات واضحة ولطيفة عن التوحد والنموّ ومتى تطلب الدعم.';
+
+  @override
+  String get read => 'اقرأ';
+
+  @override
+  String get continueWhereLeft => 'تابع من حيث توقفت';
+
+  @override
+  String get childInfoIntro =>
+      'تساعدنا بعض التفاصيل على اختيار الأسئلة المناسبة لعمر طفلك.';
+
+  @override
+  String get privacyShort => 'تُحفظ على هذا الهاتف فقط، ولا يُرسل أي شيء.';
+
+  @override
+  String get accessibility => 'إمكانية الوصول';
+
+  @override
+  String get dataSection => 'بياناتك';
+
+  @override
+  String get historyEmptyTitle => 'لا توجد فحوصات بعد';
+
+  @override
+  String get textPreview => 'هكذا سيبدو النص.';
+
+  @override
+  String get resultScale => 'مقياس النتيجة';
+
+  @override
+  String get yourReport => 'تقريرك';
+
+  @override
+  String get yourReportBody =>
+      'نزّل ملف PDF للاحتفاظ به أو طباعته أو مشاركته مع طبيبك.';
 }

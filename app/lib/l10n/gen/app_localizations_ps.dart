@@ -464,4 +464,104 @@ class AppLocalizationsPs extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'برخه $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'هره مرحله مهمه ده';
+
+  @override
+  String get onbBody1 => 'د خپل ماشوم وده په ډېر باور سره وپېژنئ.';
+
+  @override
+  String get onbTitle2 => 'خپل ماشوم ښه وپېژنئ';
+
+  @override
+  String get onbBody2 =>
+      'د یوې ساده لارښوونې له لارې د عمر سره سمې د ودې پوښتنې وګورئ.';
+
+  @override
+  String get onbTitle3 => 'بل ګام په باور سره پورته کړئ';
+
+  @override
+  String get onbBody3 =>
+      'د پوهېدو وړ پایلې ترلاسه کړئ، او د اړتیا په وخت کې د متخصص مرستې ته د رسېدو لارښوونه.';
+
+  @override
+  String get skip => 'پرېږدئ';
+
+  @override
+  String get getStarted => 'پیل کړئ';
+
+  @override
+  String get onbDisclaimer =>
+      'Grow Awareness د مور او پلار لپاره د معاینې یوه مرستندویه وسیله ده. دا تشخیص نه کوي.';
+
+  @override
+  String get guidedBy => 'د متخصصینو تر څارنې لاندې جوړ شوی';
+
+  @override
+  String get homeHeadline => 'هره مرحله مهمه ده.';
+
+  @override
+  String get homeSubline => 'د خپل ماشوم وده ګام په ګام وپېژنئ.';
+
+  @override
+  String get startDevScreening => 'د ودې معاینه پیل کړئ';
+
+  @override
+  String get ageRangeChip => '12 میاشتې – 7+ کاله';
+
+  @override
+  String get durationChip => 'شاوخوا 10 دقیقې';
+
+  @override
+  String get privateChip => 'ستاسو په تلیفون کې پاتې کېږي';
+
+  @override
+  String get latestCheck => 'وروستۍ معاینه';
+
+  @override
+  String get viewAll => 'ټول وګورئ';
+
+  @override
+  String get learn => 'زده کړه';
+
+  @override
+  String get learnTeaserBody =>
+      'د اوټیزم، ودې او د مرستې د وخت په اړه روښانه او نرم معلومات.';
+
+  @override
+  String get read => 'ولولئ';
+
+  @override
+  String get continueWhereLeft => 'له هماغه ځایه دوام ورکړئ';
+
+  @override
+  String get childInfoIntro =>
+      'یو څو معلومات موږ سره مرسته کوي چې ستاسو د ماشوم د عمر لپاره سمې پوښتنې وټاکو.';
+
+  @override
+  String get privacyShort =>
+      'یوازې په همدې تلیفون کې خوندي کېږي. هېڅ شی چېرته نه لیږل کېږي.';
+
+  @override
+  String get accessibility => 'لاسرسی';
+
+  @override
+  String get dataSection => 'ستاسو معلومات';
+
+  @override
+  String get historyEmptyTitle => 'تر اوسه کومه معاینه نشته';
+
+  @override
+  String get textPreview => 'متن به داسې ښکاري.';
+
+  @override
+  String get resultScale => 'د پایلې پیمانه';
+
+  @override
+  String get yourReport => 'ستاسو راپور';
+
+  @override
+  String get yourReportBody =>
+      'د ساتلو، چاپولو یا له ډاکټر سره د شریکولو لپاره PDF ډاونلوډ کړئ.';
 }

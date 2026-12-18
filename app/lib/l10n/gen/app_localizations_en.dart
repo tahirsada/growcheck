@@ -465,4 +465,106 @@ class AppLocalizationsEn extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'Section $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'Every milestone matters';
+
+  @override
+  String get onbBody1 =>
+      'Understand your child\'s development with greater confidence.';
+
+  @override
+  String get onbTitle2 => 'Understand your child better';
+
+  @override
+  String get onbBody2 =>
+      'Explore age-appropriate developmental questions through a simple guided experience.';
+
+  @override
+  String get onbTitle3 => 'Take the next step with confidence';
+
+  @override
+  String get onbBody3 =>
+      'Receive understandable screening results and guidance on seeking professional support when needed.';
+
+  @override
+  String get skip => 'Skip';
+
+  @override
+  String get getStarted => 'Get started';
+
+  @override
+  String get onbDisclaimer =>
+      'Grow Awareness is a screening aid for parents. It does not give a diagnosis.';
+
+  @override
+  String get guidedBy => 'Developed under expert supervision';
+
+  @override
+  String get homeHeadline => 'Every milestone matters.';
+
+  @override
+  String get homeSubline =>
+      'Understand your child\'s development, one step at a time.';
+
+  @override
+  String get startDevScreening => 'Start developmental screening';
+
+  @override
+  String get ageRangeChip => '12 months – 7+ years';
+
+  @override
+  String get durationChip => 'About 10 minutes';
+
+  @override
+  String get privateChip => 'Stays on your phone';
+
+  @override
+  String get latestCheck => 'Latest screening';
+
+  @override
+  String get viewAll => 'View all';
+
+  @override
+  String get learn => 'Learn';
+
+  @override
+  String get learnTeaserBody =>
+      'Clear, kind information about autism, development and when to seek support.';
+
+  @override
+  String get read => 'Read';
+
+  @override
+  String get continueWhereLeft => 'Continue where you left off';
+
+  @override
+  String get childInfoIntro =>
+      'A few details help us choose the right questions for your child\'s age.';
+
+  @override
+  String get privacyShort =>
+      'Saved only on this phone. Nothing is sent anywhere.';
+
+  @override
+  String get accessibility => 'Accessibility';
+
+  @override
+  String get dataSection => 'Your data';
+
+  @override
+  String get historyEmptyTitle => 'No screenings yet';
+
+  @override
+  String get textPreview => 'This is how text will look.';
+
+  @override
+  String get resultScale => 'Result scale';
+
+  @override
+  String get yourReport => 'Your report';
+
+  @override
+  String get yourReportBody =>
+      'Download a PDF to keep, print or share with your doctor.';
 }

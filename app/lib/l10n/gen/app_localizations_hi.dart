@@ -27,7 +27,7 @@ class AppLocalizationsHi extends AppLocalizations {
   String get menu => 'मेनू';
 
   @override
-  String get home => 'घर';
+  String get home => 'होम';
 
   @override
   String get history => 'इतिहास';
@@ -466,4 +466,104 @@ class AppLocalizationsHi extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'खंड $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'हर पड़ाव मायने रखता है';
+
+  @override
+  String get onbBody1 => 'अपने बच्चे के विकास को अधिक भरोसे के साथ समझें।';
+
+  @override
+  String get onbTitle2 => 'अपने बच्चे को बेहतर समझें';
+
+  @override
+  String get onbBody2 =>
+      'एक आसान, निर्देशित अनुभव के ज़रिए उम्र के अनुसार विकास से जुड़े सवाल देखें।';
+
+  @override
+  String get onbTitle3 => 'भरोसे के साथ अगला कदम उठाएँ';
+
+  @override
+  String get onbBody3 =>
+      'समझने में आसान जाँच परिणाम पाएँ, और ज़रूरत पड़ने पर विशेषज्ञ से मदद लेने का मार्गदर्शन भी।';
+
+  @override
+  String get skip => 'छोड़ें';
+
+  @override
+  String get getStarted => 'शुरू करें';
+
+  @override
+  String get onbDisclaimer =>
+      'Grow Awareness माता-पिता के लिए एक जाँच सहायक है। यह निदान नहीं करता।';
+
+  @override
+  String get guidedBy => 'विशेषज्ञों की देखरेख में विकसित';
+
+  @override
+  String get homeHeadline => 'हर पड़ाव मायने रखता है।';
+
+  @override
+  String get homeSubline => 'अपने बच्चे के विकास को एक-एक कदम समझें।';
+
+  @override
+  String get startDevScreening => 'विकास जाँच शुरू करें';
+
+  @override
+  String get ageRangeChip => '12 महीने – 7+ वर्ष';
+
+  @override
+  String get durationChip => 'लगभग 10 मिनट';
+
+  @override
+  String get privateChip => 'आपके फ़ोन पर ही रहता है';
+
+  @override
+  String get latestCheck => 'नवीनतम जाँच';
+
+  @override
+  String get viewAll => 'सभी देखें';
+
+  @override
+  String get learn => 'जानें';
+
+  @override
+  String get learnTeaserBody =>
+      'ऑटिज़्म, विकास और मदद कब लें — इसके बारे में स्पष्ट और सहज जानकारी।';
+
+  @override
+  String get read => 'पढ़ें';
+
+  @override
+  String get continueWhereLeft => 'जहाँ छोड़ा था वहीं से जारी रखें';
+
+  @override
+  String get childInfoIntro =>
+      'कुछ जानकारी से हम आपके बच्चे की उम्र के लिए सही सवाल चुनते हैं।';
+
+  @override
+  String get privacyShort =>
+      'केवल इसी फ़ोन पर सहेजा जाता है। कुछ भी कहीं नहीं भेजा जाता।';
+
+  @override
+  String get accessibility => 'सुलभता';
+
+  @override
+  String get dataSection => 'आपका डेटा';
+
+  @override
+  String get historyEmptyTitle => 'अभी कोई जाँच नहीं';
+
+  @override
+  String get textPreview => 'टेक्स्ट ऐसा दिखेगा।';
+
+  @override
+  String get resultScale => 'परिणाम पैमाना';
+
+  @override
+  String get yourReport => 'आपकी रिपोर्ट';
+
+  @override
+  String get yourReportBody =>
+      'रखने, प्रिंट करने या डॉक्टर के साथ साझा करने के लिए PDF डाउनलोड करें।';
 }

@@ -465,4 +465,104 @@ class AppLocalizationsUr extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'حصہ $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'ہر سنگِ میل اہم ہے';
+
+  @override
+  String get onbBody1 => 'اپنے بچے کی نشوونما کو زیادہ اعتماد کے ساتھ سمجھیں۔';
+
+  @override
+  String get onbTitle2 => 'اپنے بچے کو بہتر سمجھیں';
+
+  @override
+  String get onbBody2 =>
+      'ایک آسان، رہنمائی والے طریقے سے عمر کے مطابق نشوونما کے سوالات دیکھیں۔';
+
+  @override
+  String get onbTitle3 => 'اعتماد کے ساتھ اگلا قدم اٹھائیں';
+
+  @override
+  String get onbBody3 =>
+      'آسانی سے سمجھ آنے والے نتائج حاصل کریں، اور ضرورت ہو تو ماہر سے مدد لینے کی رہنمائی بھی۔';
+
+  @override
+  String get skip => 'چھوڑیں';
+
+  @override
+  String get getStarted => 'شروع کریں';
+
+  @override
+  String get onbDisclaimer =>
+      'گرو اویئرنس والدین کے لیے جانچ کا ایک ذریعہ ہے۔ یہ تشخیص نہیں کرتی۔';
+
+  @override
+  String get guidedBy => 'ماہرین کی نگرانی میں تیار کردہ';
+
+  @override
+  String get homeHeadline => 'ہر سنگِ میل اہم ہے۔';
+
+  @override
+  String get homeSubline => 'اپنے بچے کی نشوونما کو قدم بہ قدم سمجھیں۔';
+
+  @override
+  String get startDevScreening => 'نشوونما کی جانچ شروع کریں';
+
+  @override
+  String get ageRangeChip => '12 ماہ – 7+ سال';
+
+  @override
+  String get durationChip => 'تقریباً 10 منٹ';
+
+  @override
+  String get privateChip => 'آپ کے فون میں ہی رہتا ہے';
+
+  @override
+  String get latestCheck => 'تازہ ترین جانچ';
+
+  @override
+  String get viewAll => 'سب دیکھیں';
+
+  @override
+  String get learn => 'معلومات';
+
+  @override
+  String get learnTeaserBody =>
+      'آٹزم، نشوونما اور مدد کب لینی چاہیے، اس بارے میں واضح اور نرم معلومات۔';
+
+  @override
+  String get read => 'پڑھیں';
+
+  @override
+  String get continueWhereLeft => 'جہاں چھوڑا تھا وہیں سے جاری رکھیں';
+
+  @override
+  String get childInfoIntro =>
+      'چند معلومات سے ہم آپ کے بچے کی عمر کے مطابق صحیح سوالات چنتے ہیں۔';
+
+  @override
+  String get privacyShort =>
+      'صرف اسی فون میں محفوظ۔ کچھ بھی کہیں نہیں بھیجا جاتا۔';
+
+  @override
+  String get accessibility => 'رسائی کی سہولیات';
+
+  @override
+  String get dataSection => 'آپ کا ڈیٹا';
+
+  @override
+  String get historyEmptyTitle => 'ابھی کوئی جانچ نہیں';
+
+  @override
+  String get textPreview => 'متن اس طرح نظر آئے گا۔';
+
+  @override
+  String get resultScale => 'نتیجے کا پیمانہ';
+
+  @override
+  String get yourReport => 'آپ کی رپورٹ';
+
+  @override
+  String get yourReportBody =>
+      'رکھنے، پرنٹ کرنے یا ڈاکٹر کو دکھانے کے لیے پی ڈی ایف ڈاؤن لوڈ کریں۔';
 }

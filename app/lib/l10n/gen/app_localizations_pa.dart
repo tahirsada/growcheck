@@ -27,7 +27,7 @@ class AppLocalizationsPa extends AppLocalizations {
   String get menu => 'مینو';
 
   @override
-  String get home => 'گھار';
+  String get home => 'گھر';
 
   @override
   String get history => 'تریخ';
@@ -466,4 +466,104 @@ class AppLocalizationsPa extends AppLocalizations {
   String sectionHeading(String letter, String name) {
     return 'حصہ $letter: $name';
   }
+
+  @override
+  String get onbTitle1 => 'ہر پڑاؤ اہم اے';
+
+  @override
+  String get onbBody1 => 'اپنے بچے دے ودھن پھُلن نوں ودھیرے بھروسے نال سمجھو۔';
+
+  @override
+  String get onbTitle2 => 'اپنے بچے نوں چنگی طرحاں سمجھو';
+
+  @override
+  String get onbBody2 =>
+      'اک سوکھے، رہنمائی والے طریقے نال عمر دے مطابق ودھن دے سوال ویکھو۔';
+
+  @override
+  String get onbTitle3 => 'بھروسے نال اگلا قدم چُکو';
+
+  @override
+  String get onbBody3 =>
+      'سوکھے سمجھ آن والے نتیجے لوو، تے لوڑ پین تے ماہر توں مدد لین دی رہنمائی وی۔';
+
+  @override
+  String get skip => 'چھڈو';
+
+  @override
+  String get getStarted => 'شروع کرو';
+
+  @override
+  String get onbDisclaimer =>
+      'Grow Awareness ماپیاں لئی جانچ دا اک وسیلہ اے۔ ایہہ تشخیص نہیں کردی۔';
+
+  @override
+  String get guidedBy => 'ماہراں دی نگرانی وچ تیار کیتی گئی';
+
+  @override
+  String get homeHeadline => 'ہر پڑاؤ اہم اے۔';
+
+  @override
+  String get homeSubline => 'اپنے بچے دے ودھن نوں قدم قدم سمجھو۔';
+
+  @override
+  String get startDevScreening => 'ودھن دی جانچ شروع کرو';
+
+  @override
+  String get ageRangeChip => '12 مہینے – 7+ سال';
+
+  @override
+  String get durationChip => 'لگ بھگ 10 منٹ';
+
+  @override
+  String get privateChip => 'تہاڈے فون وچ ای رہندا اے';
+
+  @override
+  String get latestCheck => 'سب توں نویں جانچ';
+
+  @override
+  String get viewAll => 'ساریاں ویکھو';
+
+  @override
+  String get learn => 'جانکاری';
+
+  @override
+  String get learnTeaserBody =>
+      'آٹزم، ودھن تے مدد کدوں لینی اے، ایہدے بارے صاف تے نرم جانکاری۔';
+
+  @override
+  String get read => 'پڑھو';
+
+  @override
+  String get continueWhereLeft => 'جتھوں چھڈیا سی اوتھوں جاری رکھو';
+
+  @override
+  String get childInfoIntro =>
+      'کجھ جانکاری نال اسیں تہاڈے بچے دی عمر لئی صحیح سوال چُندے آں۔';
+
+  @override
+  String get privacyShort =>
+      'صرف ایسے فون وچ محفوظ۔ کجھ وی کتے نہیں بھیجیا جاندا۔';
+
+  @override
+  String get accessibility => 'رسائی دیاں سہولتاں';
+
+  @override
+  String get dataSection => 'تہاڈا ڈیٹا';
+
+  @override
+  String get historyEmptyTitle => 'حالے کوئی جانچ نہیں';
+
+  @override
+  String get textPreview => 'لکھت انج نظر آوے گی۔';
+
+  @override
+  String get resultScale => 'نتیجے دا پیمانہ';
+
+  @override
+  String get yourReport => 'تہاڈی رپورٹ';
+
+  @override
+  String get yourReportBody =>
+      'رکھن، پرنٹ کرن یا ڈاکٹر نال سانجھا کرن لئی پی ڈی ایف ڈاؤن لوڈ کرو۔';
 }

@@ -305,5 +305,36 @@
     "type": "String"
    }
   }
- }
+ },
+ "onbTitle1": "Every milestone matters",
+ "onbBody1": "Understand your child's development with greater confidence.",
+ "onbTitle2": "Understand your child better",
+ "onbBody2": "Explore age-appropriate developmental questions through a simple guided experience.",
+ "onbTitle3": "Take the next step with confidence",
+ "onbBody3": "Receive understandable screening results and guidance on seeking professional support when needed.",
+ "skip": "Skip",
+ "getStarted": "Get started",
+ "onbDisclaimer": "Grow Awareness is a screening aid for parents. It does not give a diagnosis.",
+ "guidedBy": "Developed under expert supervision",
+ "homeHeadline": "Every milestone matters.",
+ "homeSubline": "Understand your child's development, one step at a time.",
+ "startDevScreening": "Start developmental screening",
+ "ageRangeChip": "12 months – 7+ years",
+ "durationChip": "About 10 minutes",
+ "privateChip": "Stays on your phone",
+ "latestCheck": "Latest screening",
+ "viewAll": "View all",
+ "learn": "Learn",
+ "learnTeaserBody": "Clear, kind information about autism, development and when to seek support.",
+ "read": "Read",
+ "continueWhereLeft": "Continue where you left off",
+ "childInfoIntro": "A few details help us choose the right questions for your child's age.",
+ "privacyShort": "Saved only on this phone. Nothing is sent anywhere.",
+ "accessibility": "Accessibility",
+ "dataSection": "Your data",
+ "historyEmptyTitle": "No screenings yet",
+ "textPreview": "This is how text will look.",
+ "resultScale": "Result scale",
+ "yourReport": "Your report",
+ "yourReportBody": "Download a PDF to keep, print or share with your doctor."
 }
