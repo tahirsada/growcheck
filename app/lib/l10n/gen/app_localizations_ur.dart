@@ -9,7 +9,7 @@ class AppLocalizationsUr extends AppLocalizations {
   AppLocalizationsUr([String locale = 'ur']) : super(locale);
 
   @override
-  String get appName => 'گرو چیک';
+  String get appName => 'گرو اویئرنس';
 
   @override
   String get appSubtitle => 'بچوں کی نشوونما کی جانچ';
@@ -440,7 +440,7 @@ class AppLocalizationsUr extends AppLocalizations {
 
   @override
   String get generatedBy =>
-      'یہ رپورٹ اسی فون پر گرو چیک نے بنائی۔ یہ تشخیص نہیں ہے۔';
+      'یہ رپورٹ اسی فون پر گرو اویئرنس نے بنائی۔ یہ تشخیص نہیں ہے۔';
 
   @override
   String get sourcesLabel => 'حوالہ جات';

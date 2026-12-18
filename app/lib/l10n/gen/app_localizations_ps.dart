@@ -9,7 +9,7 @@ class AppLocalizationsPs extends AppLocalizations {
   AppLocalizationsPs([String locale = 'ps']) : super(locale);
 
   @override
-  String get appName => 'Grow Check';
+  String get appName => 'Grow Awareness';
 
   @override
   String get appSubtitle => 'د ماشوم پرمختیا چک';
@@ -439,7 +439,7 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get generatedBy =>
-      'په دې وسیله د Grow Check لخوا تولید شوی. تشخیص نه دی.';
+      'په دې وسیله د Grow Awareness لخوا تولید شوی. تشخیص نه دی.';
 
   @override
   String get sourcesLabel => 'سرچینې';

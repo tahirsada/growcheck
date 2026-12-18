@@ -1,6 +1,6 @@
 {
  "@@locale": "ur",
- "appName": "گرو چیک",
+ "appName": "گرو اویئرنس",
  "appSubtitle": "بچوں کی نشوونما کی جانچ",
  "chooseLanguage": "اپنی زبان منتخب کریں",
  "languageHint": "آپ اسے کسی بھی وقت سیٹنگز میں بدل سکتے ہیں۔",
@@ -127,7 +127,7 @@
  "reportAnswer": "جواب",
  "page": "صفحہ {current} از {total}",
  "notProvided": "نہیں بتایا گیا",
- "generatedBy": "یہ رپورٹ اسی فون پر گرو چیک نے بنائی۔ یہ تشخیص نہیں ہے۔",
+ "generatedBy": "یہ رپورٹ اسی فون پر گرو اویئرنس نے بنائی۔ یہ تشخیص نہیں ہے۔",
  "sourcesLabel": "حوالہ جات",
  "years": "{count} سال",
  "months": "{count} ماہ",

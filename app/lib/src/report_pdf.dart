@@ -94,7 +94,7 @@ class ReportBuilder {
       pw.SizedBox(width: 10),
       pw.Expanded(
           child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [
-        await t('Grow Check', size: 18, bold: true, color: teal, width: 300),
+        await t('Grow Awareness', size: 18, bold: true, color: teal, width: 300),
         await t(l.reportTitle, size: 11, color: PdfColors.grey700, width: 380),
       ])),
     ]));
@@ -226,7 +226,7 @@ class ReportBuilder {
     out.add(await heading(l.disclaimerTitle));
     out.add(await t(tr(q.disclaimer), size: 9.5));
 
-    final doc = pw.Document(title: 'Grow Check report', author: 'Grow Check');
+    final doc = pw.Document(title: 'Grow Awareness report', author: 'Grow Awareness');
     doc.addPage(pw.MultiPage(
       pageFormat: PdfPageFormat.a4,
       margin: const pw.EdgeInsets.all(36),
@@ -234,7 +234,7 @@ class ReportBuilder {
       footer: (ctx) => pw.Container(
           alignment: pw.Alignment.center,
           margin: const pw.EdgeInsets.only(top: 8),
-          child: pw.Text('Grow Check · ${ctx.pageNumber} / ${ctx.pagesCount}', style: pw.TextStyle(font: _latin, fontSize: 8, color: PdfColors.grey600))),
+          child: pw.Text('Grow Awareness · ${ctx.pageNumber} / ${ctx.pagesCount}', style: pw.TextStyle(font: _latin, fontSize: 8, color: PdfColors.grey600))),
       build: (ctx) => out,
     ));
     return doc.save();

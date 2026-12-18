@@ -1,8 +1,8 @@
-# Grow Check: Child Development Check (Flutter)
+# Grow Awareness: Child Development Check (Flutter)
 
 A parent-filled developmental and autism-signs **screening aid** (not a diagnostic tool) for children aged 12 months to 7+ years. It works fully offline, and all data stays on the device.
 
-- Package / bundle ID: `com.globalshopaholics.growcheck` (Android and iOS). Display name: **Grow Check**.
+- Package / bundle ID: `com.globalshopaholics.growcheck` (Android and iOS). Display name: **Grow Awareness**.
 - Built with Flutter 3.38.10 (Dart 3.10.9), Material 3.
 
 ## Content
@@ -38,7 +38,7 @@ flutter test --update-goldens screenshot_test/  # renders screens to screenshot_
 
 ## PDF reports
 `lib/src/report_pdf.dart`. English uses vector text. Other languages are typeset with Flutter's own text engine (correct Nastaliq, Naskh and Devanagari shaping) and embedded as high-resolution images.
-- Android: the report is saved to `Download/GrowCheck/` through MediaStore (no permission needed).
+- Android: the report is saved to `Download/GrowAwareness/` through MediaStore (no permission needed).
 - iOS: the report is saved to the app's Documents folder, which shows in the Files app.
 
 ## v1.0.1: text spacing and smaller APK

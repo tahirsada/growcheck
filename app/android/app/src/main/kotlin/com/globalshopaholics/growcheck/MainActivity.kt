@@ -21,14 +21,14 @@ class MainActivity : FlutterActivity() {
                         val values = ContentValues().apply {
                             put(MediaStore.Downloads.DISPLAY_NAME, name)
                             put(MediaStore.Downloads.MIME_TYPE, "application/pdf")
-                            put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/GrowCheck")
+                            put(MediaStore.Downloads.RELATIVE_PATH, Environment.DIRECTORY_DOWNLOADS + "/GrowAwareness")
                         }
                         val uri = contentResolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, values)
                             ?: throw Exception("insert failed")
                         contentResolver.openOutputStream(uri)!!.use { it.write(bytes) }
-                        result.success("Download/GrowCheck/" + name)
+                        result.success("Download/GrowAwareness/" + name)
                     } else {
-                        val dir = File(getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS), "GrowCheck")
+                        val dir = File(getExternalFilesDir(Environment.DIRECTORY_DOWNLOADS), "GrowAwareness")
                         dir.mkdirs()
                         val f = File(dir, name)
                         f.writeBytes(bytes)

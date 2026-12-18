@@ -1,6 +1,6 @@
 {
  "@@locale": "sd",
- "appName": "Grow Check",
+ "appName": "Grow Awareness",
  "appSubtitle": "ٻارن جي ترقي جي چڪاس",
  "chooseLanguage": "پنھنجي ٻولي چونڊيو",
  "languageHint": "توھان ھي تبديل ڪري سگھو ٿا ڪنھن به وقت سيٽنگون ۾.",
@@ -128,7 +128,7 @@
  "reportAnswer": "جواب",
  "page": "صفحو {current} جو {total}",
  "notProvided": "مهيا نه ڪيو ويو",
- "generatedBy": "هن ڊوائيس تي Grow Check پاران ٺاهيل. تشخيص نه آهي.",
+ "generatedBy": "هن ڊوائيس تي Grow Awareness پاران ٺاهيل. تشخيص نه آهي.",
  "sourcesLabel": "ذريعا",
  "years": "{count} سال",
  "months": "{count} مهينا",

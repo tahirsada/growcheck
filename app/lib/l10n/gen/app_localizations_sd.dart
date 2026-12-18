@@ -9,7 +9,7 @@ class AppLocalizationsSd extends AppLocalizations {
   AppLocalizationsSd([String locale = 'sd']) : super(locale);
 
   @override
-  String get appName => 'Grow Check';
+  String get appName => 'Grow Awareness';
 
   @override
   String get appSubtitle => 'ٻارن جي ترقي جي چڪاس';
@@ -439,7 +439,7 @@ class AppLocalizationsSd extends AppLocalizations {
 
   @override
   String get generatedBy =>
-      'هن ڊوائيس تي Grow Check پاران ٺاهيل. تشخيص نه آهي.';
+      'هن ڊوائيس تي Grow Awareness پاران ٺاهيل. تشخيص نه آهي.';
 
   @override
   String get sourcesLabel => 'ذريعا';

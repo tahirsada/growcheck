@@ -107,7 +107,7 @@ class GrowCheckApp extends StatelessWidget {
         builder: (context, _) {
           final lang = state.language;
           return MaterialApp(
-            title: 'Grow Check',
+            title: 'Grow Awareness',
             debugShowCheckedModeBanner: false,
             theme: buildTheme(lang),
             locale: Locale(lang.code),

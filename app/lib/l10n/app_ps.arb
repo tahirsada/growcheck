@@ -1,6 +1,6 @@
 {
  "@@locale": "ps",
- "appName": "Grow Check",
+ "appName": "Grow Awareness",
  "appSubtitle": "د ماشوم پرمختیا چک",
  "chooseLanguage": "خپله ژبه غوره کړئ",
  "languageHint": "تاسو کولی شئ دا هر وخت په ترتیباتو کې بدل کړئ.",
@@ -128,7 +128,7 @@
  "reportAnswer": "ځواب",
  "page": "پاڼه {current} د {total}",
  "notProvided": "نه دی ورکړل شوی",
- "generatedBy": "په دې وسیله د Grow Check لخوا تولید شوی. تشخیص نه دی.",
+ "generatedBy": "په دې وسیله د Grow Awareness لخوا تولید شوی. تشخیص نه دی.",
  "sourcesLabel": "سرچینې",
  "years": "{count} کاله",
  "months": "{count} میاشتې",

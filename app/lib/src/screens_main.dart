@@ -30,7 +30,7 @@ class Logo extends StatelessWidget {
   final double size;
   const Logo({super.key, this.size = 48});
   @override
-  Widget build(BuildContext context) => Image.asset('assets/branding/logo_full.png', width: size, height: size, semanticLabel: 'Grow Check');
+  Widget build(BuildContext context) => Image.asset('assets/branding/logo_full.png', width: size, height: size, semanticLabel: 'Grow Awareness');
 }
 
 class SplashScreen extends StatefulWidget {
@@ -372,7 +372,7 @@ class AboutScreen extends StatelessWidget {
           const SizedBox(height: 8),
           Center(
             child: Text(
-              'Grow Check · ${s.questionnaire.version}',
+              'Grow Awareness · ${s.questionnaire.version}',
               style: const TextStyle(fontFamily: 'NotoSans', fontSize: 11, color: Colors.black54),
             ),
           ),

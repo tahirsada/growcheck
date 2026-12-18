@@ -1,6 +1,6 @@
 {
  "@@locale": "ar",
- "appName": "Grow Check",
+ "appName": "Grow Awareness",
  "appSubtitle": "فحص نمو الطفل",
  "chooseLanguage": "اختر لغتك",
  "languageHint": "يمكنك تغيير هذا في أي وقت في الإعدادات.",
@@ -128,7 +128,7 @@
  "reportAnswer": "إجابة",
  "page": "الصفحة {current} من {total}",
  "notProvided": "غير متوفر",
- "generatedBy": "تم إنشاؤها بواسطة Grow Check على هذا الجهاز. ليس تشخيصا.",
+ "generatedBy": "تم إنشاؤها بواسطة Grow Awareness على هذا الجهاز. ليس تشخيصا.",
  "sourcesLabel": "مصادر",
  "years": "{count} سنة",
  "months": "{count} أشهر",

@@ -1,6 +1,6 @@
 {
  "@@locale": "pa",
- "appName": "Grow Check",
+ "appName": "Grow Awareness",
  "appSubtitle": "چائلڈ ڈویلپمنٹ چیک",
  "chooseLanguage": "اپنی بولی چنو",
  "languageHint": "تسی اینوں ترتیبات چ کدی وی تبدیل کر سکدے او۔",
@@ -128,7 +128,7 @@
  "reportAnswer": "جواب",
  "page": "{total} دا صفحہ {current}",
  "notProvided": "فراہم نئیں کیتا گیا",
- "generatedBy": "اس آلے تے Grow Check دے ذریعہ تیار کیتا گیا اے۔ کوئی تشخیص نئیں۔",
+ "generatedBy": "اس آلے تے Grow Awareness دے ذریعہ تیار کیتا گیا اے۔ کوئی تشخیص نئیں۔",
  "sourcesLabel": "ذرائع",
  "years": "{count} سال",
  "months": "{count} مہینے",

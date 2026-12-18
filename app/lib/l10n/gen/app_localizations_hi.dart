@@ -9,7 +9,7 @@ class AppLocalizationsHi extends AppLocalizations {
   AppLocalizationsHi([String locale = 'hi']) : super(locale);
 
   @override
-  String get appName => 'Grow Check';
+  String get appName => 'Grow Awareness';
 
   @override
   String get appSubtitle => 'बाल विकास जांच';
@@ -441,7 +441,7 @@ class AppLocalizationsHi extends AppLocalizations {
 
   @override
   String get generatedBy =>
-      'इस डिवाइस पर [जी] द्वारा जेनरेट किया गया। निदान नहीं.';
+      'इस डिवाइस पर Grow Awareness द्वारा जेनरेट किया गया। निदान नहीं।';
 
   @override
   String get sourcesLabel => 'सूत्रों का कहना है';

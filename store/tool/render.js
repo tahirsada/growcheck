@@ -81,7 +81,7 @@ const featureHtml = `<html><head><style>${fonts}
   <div style="position:absolute;left:64px;top:92px;width:520px;color:#fff">
     <div style="display:flex;align-items:center;gap:22px">
       <img src="${url('assets/branding/logo_full.png')}" style="width:104px;height:104px;filter:drop-shadow(0 8px 18px rgba(0,0,0,.18))">
-      <div><div style="font-weight:700;font-size:60px;line-height:1">Grow Check</div>
+      <div><div style="font-weight:700;font-size:48px;line-height:1;white-space:nowrap">Grow Awareness</div>
       <div style="font-size:24px;margin-top:8px;opacity:.95">Child Development Check</div></div>
     </div>
     <div style="font-size:29px;line-height:1.3;margin-top:34px;font-weight:700">Early development &amp; autism-signs check for parents</div>

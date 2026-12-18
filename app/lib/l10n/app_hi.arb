@@ -1,6 +1,6 @@
 {
  "@@locale": "hi",
- "appName": "Grow Check",
+ "appName": "Grow Awareness",
  "appSubtitle": "बाल विकास जांच",
  "chooseLanguage": "अपनी भाषा चुनें",
  "languageHint": "आप इसे सेटिंग में किसी भी समय बदल सकते हैं.",
@@ -128,7 +128,7 @@
  "reportAnswer": "उत्तर",
  "page": "{total} का पृष्ठ {current}",
  "notProvided": "उपलब्ध नहीं कराया",
- "generatedBy": "इस डिवाइस पर [जी] द्वारा जेनरेट किया गया। निदान नहीं.",
+ "generatedBy": "इस डिवाइस पर Grow Awareness द्वारा जेनरेट किया गया। निदान नहीं।",
  "sourcesLabel": "सूत्रों का कहना है",
  "years": "{count} वर्ष",
  "months": "{count} महीने",

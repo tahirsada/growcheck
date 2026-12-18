@@ -263,7 +263,7 @@ class ReportActions {
 
   static String fileName(ScreeningRecord r) {
     final name = (r.child.childName.isEmpty ? 'child' : r.child.childName).replaceAll(RegExp(r'[^A-Za-z0-9]+'), '_');
-    return 'GrowCheck_${name}_${DateFormat('yyyyMMdd_HHmm').format(r.createdAt)}.pdf';
+    return 'GrowAwareness_${name}_${DateFormat('yyyyMMdd_HHmm').format(r.createdAt)}.pdf';
   }
 
   static Future<void> download(BuildContext context, ScreeningRecord r) async {
@@ -281,7 +281,7 @@ class ReportActions {
           where = await const MethodChannel('growcheck/files').invokeMethod<String>('saveToDownloads', {'name': name, 'bytes': bytes}) ?? where;
         } catch (_) {}
       } else if (Platform.isIOS) {
-        where = 'Files › On My iPhone › Grow Check › $name';
+        where = 'Files › On My iPhone › Grow Awareness › $name';
       }
       if (!context.mounted) return;
       await showModalBottomSheet<void>(

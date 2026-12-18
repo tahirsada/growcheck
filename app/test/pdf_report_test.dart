@@ -29,7 +29,7 @@ void main() {
       expect(String.fromCharCodes(bytes!.sublist(0, 5)), '%PDF-');
       expect(bytes.length, greaterThan(20000));
       final dir = Directory('../sample-reports')..createSync(recursive: true);
-      File('${dir.path}/GrowCheck_sample_report_$code.pdf').writeAsBytesSync(bytes);
+      File('${dir.path}/GrowAwareness_sample_report_$code.pdf').writeAsBytesSync(bytes);
     });
   }
 }

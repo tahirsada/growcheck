@@ -1,14 +1,14 @@
-# Grow Check
+# Grow Awareness
 
-**Grow Check** is a Flutter app (Android and iOS) that helps parents check their child's development and spot early signs of autism. Parents answer a short, age-based questionnaire and get a colour-coded result and a PDF report they can take to a doctor.
+**Grow Awareness** is a Flutter app (Android and iOS) that helps parents check their child's development and spot early signs of autism. Parents answer a short, age-based questionnaire and get a colour-coded result and a PDF report they can take to a doctor.
 
-> **Grow Check is a screening aid, not a diagnostic tool.** A result is a prompt to talk to a paediatrician, never a diagnosis. The scoring still needs sign-off from a paediatrician or developmental paediatrician before public release.
+> **Grow Awareness is a screening aid, not a diagnostic tool.** A result is a prompt to talk to a paediatrician, never a diagnosis. The scoring still needs sign-off from a paediatrician or developmental paediatrician before public release.
 
 ## Features
 
 - **Age-based questionnaires** for 7 age groups, from 12 months to 7+ years, with 5 sections each (background, general health, milestones, autism signs and parent concerns).
 - **Colour-coded result**: Green, Grey, Orange or Red, plus red-flag messages (for example, loss of skills).
-- **PDF report** that parents can save and share. Android saves it to `Download/GrowCheck/`; iOS saves it to the app's Documents folder (visible in the Files app).
+- **PDF report** that parents can save and share. Android saves it to `Download/GrowAwareness/`; iOS saves it to the app's Documents folder (visible in the Files app).
 - **7 languages**: English, Urdu, Arabic, Hindi, Pashto, Sindhi and Punjabi (Shahmukhi), with fonts that shape Nastaliq, Naskh and Devanagari correctly.
 - **Works offline and is private**: no account and no internet; all data stays on the phone.
 - **History**: saved screenings per child, and unfinished drafts that can be resumed.
@@ -61,4 +61,4 @@ The release build is currently signed with the debug key. Add your own signing c
 ## Project details
 
 - App ID: `com.globalshopaholics.growcheck`
-- Version: 1.0.3 (build 4)
+- Version: 1.0.4 (build 5)

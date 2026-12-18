@@ -9,7 +9,7 @@ class AppLocalizationsAr extends AppLocalizations {
   AppLocalizationsAr([String locale = 'ar']) : super(locale);
 
   @override
-  String get appName => 'Grow Check';
+  String get appName => 'Grow Awareness';
 
   @override
   String get appSubtitle => 'فحص نمو الطفل';
@@ -441,7 +441,7 @@ class AppLocalizationsAr extends AppLocalizations {
 
   @override
   String get generatedBy =>
-      'تم إنشاؤها بواسطة Grow Check على هذا الجهاز. ليس تشخيصا.';
+      'تم إنشاؤها بواسطة Grow Awareness على هذا الجهاز. ليس تشخيصا.';
 
   @override
   String get sourcesLabel => 'مصادر';
