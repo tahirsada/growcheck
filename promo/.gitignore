@@ -1,0 +1,6 @@
+node_modules/
+out/
+*.log
+public/audio/music_score.wav
+public/audio/mix_final.wav
+public/audio/music_track.wav
