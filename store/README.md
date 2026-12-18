@@ -1,5 +1,7 @@
 # Store listing assets (Google Play and App Store)
 
+The Play Store text (title, descriptions, release notes in English and Urdu), the App content answers and the release steps are in [`PLAY_STORE_LISTING.md`](PLAY_STORE_LISTING.md). The privacy policy is [`../PRIVACY.md`](../PRIVACY.md).
+
 ## Google Play
 
 | File | Where it goes in Play Console | Size |

@@ -52,7 +52,7 @@ flutter test --update-goldens screenshot_test/ --dart-define=SHOT_LANGS=en,ur,ar
 flutter build apk --release --split-per-abi
 ```
 
-The release build is currently signed with the debug key. Add your own signing config in `app/android/app/build.gradle.kts` before publishing to the Play Store.
+For Google Play, build a signed bundle with `flutter build appbundle --release`. Release builds use your upload key when `app/android/key.properties` exists, and fall back to the debug key otherwise. The steps are in [`store/PLAY_STORE_LISTING.md`](store/PLAY_STORE_LISTING.md#6-release). Privacy policy: [`PRIVACY.md`](PRIVACY.md).
 
 ## Translations
 
