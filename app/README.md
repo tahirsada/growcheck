@@ -2,7 +2,7 @@
 
 A parent-filled developmental and autism-signs **screening aid** (not a diagnostic tool) for children aged 12 months to 7+ years. It works fully offline, and all data stays on the device.
 
-- Package / bundle ID: `com.globalshopaholics.growcheck` (Android and iOS). Display name: **Grow Awareness**.
+- iOS bundle ID: `com.sadacode.growawareness`. Android application ID: `com.globalshopaholics.growcheck`. Display name: **Grow Awareness**.
 - Built with Flutter 3.38.10 (Dart 3.10.9), Material 3.
 
 ## Content
