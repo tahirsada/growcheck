@@ -272,7 +272,6 @@ class QuestionCard extends StatelessWidget {
     String? badge;
     if (q.category == 'background') badge = l.backgroundFactor;
     if (q.category == 'general_health') badge = l.generalHealth;
-    final short = q.options.length <= 3 && q.options.every((o) => tr(o.label).length <= 14);
     final options = [
       for (var i = 0; i < q.options.length; i++)
         AnswerTile(
@@ -350,19 +349,23 @@ class QuestionCard extends StatelessWidget {
                 child: Text(tr(q.note), style: t.caption.copyWith(fontStyle: FontStyle.italic)),
               ),
             const SizedBox(height: Space.lg),
-            if (short)
-              Row(
-                children: [
-                  for (var i = 0; i < options.length; i++) ...[if (i > 0) const SizedBox(width: Space.sm), Expanded(child: options[i])],
-                ],
-              )
-            else
-              Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  for (var i = 0; i < options.length; i++) ...[if (i > 0) const SizedBox(height: Space.sm), options[i]],
-                ],
-              ),
+            LayoutBuilder(
+              builder: (context, box) {
+                if (_fitsSideBySide(context, q.options.map((o) => tr(o.label)).toList(), box.maxWidth)) {
+                  return Row(
+                    children: [
+                      for (var i = 0; i < options.length; i++) ...[if (i > 0) const SizedBox(width: Space.sm), Expanded(child: options[i])],
+                    ],
+                  );
+                }
+                return Column(
+                  crossAxisAlignment: CrossAxisAlignment.stretch,
+                  children: [
+                    for (var i = 0; i < options.length; i++) ...[if (i > 0) const SizedBox(height: Space.sm), options[i]],
+                  ],
+                );
+              },
+            ),
             if (err)
               Padding(
                 padding: const EdgeInsets.only(top: Space.sm),
@@ -1126,4 +1129,29 @@ class _ProgressPainter extends CustomPainter {
 
   @override
   bool shouldRepaint(covariant _ProgressPainter old) => old.rs != rs || old.progress != progress;
+}
+
+/// Answers sit side by side only when there are two and each label fits on one line in
+/// its half of the card, at the current text size. Otherwise they stack, so words never
+/// break mid-way (three options, long labels, large text, narrow phones).
+bool _fitsSideBySide(BuildContext context, List<String> labels, double width) {
+  if (labels.length != 2) return false;
+  // AnswerTile chrome: 12 px padding on each side, a 20 px radio, an 8 px gap and the border.
+  const chrome = Space.md * 2 + 20 + Space.sm + 4;
+  final tile = (width - Space.sm) / 2 - chrome;
+  final style = context.type.body.copyWith(fontSize: 16, fontWeight: FontWeight.w600);
+  final scaler = MediaQuery.textScalerOf(context);
+  final dir = Directionality.of(context);
+  for (final label in labels) {
+    final tp = TextPainter(
+      text: TextSpan(text: label, style: style),
+      textDirection: dir,
+      textScaler: scaler,
+      maxLines: 1,
+    )..layout();
+    final fits = tp.width <= tile;
+    tp.dispose();
+    if (!fits) return false;
+  }
+  return true;
 }
