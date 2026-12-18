@@ -1,4 +1,4 @@
-package com.globalshopaholics.growcheck
+package com.sadacode.growawareness
 
 import android.content.ContentValues
 import android.os.Build

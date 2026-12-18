@@ -60,6 +60,5 @@ The release build is currently signed with the debug key. Add your own signing c
 
 ## Project details
 
-- iOS bundle ID: `com.sadacode.growawareness`
-- Android application ID: `com.globalshopaholics.growcheck`
+- App ID: `com.sadacode.growawareness` (Android and iOS)
 - Version: 1.0.4 (build 5)
