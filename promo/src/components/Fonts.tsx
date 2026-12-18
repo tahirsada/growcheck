@@ -1,14 +1,7 @@
 import React from 'react';
-import {staticFile} from 'remotion';
 
-export const FontFaces: React.FC = () => (
-  <style>{`
-@font-face{font-family:'Nastaliq';src:url('${staticFile('fonts/NotoNastaliqUrdu-Regular.ttf')}') format('truetype');font-weight:400;}
-@font-face{font-family:'Nastaliq';src:url('${staticFile('fonts/NotoNastaliqUrdu-Bold.ttf')}') format('truetype');font-weight:700;}
-@font-face{font-family:'DMSerif';src:url('${staticFile('fonts/DMSerifDisplay-Regular.ttf')}') format('truetype');}
-@font-face{font-family:'NotoSansP';src:url('${staticFile('fonts/NotoSans-Regular.ttf')}') format('truetype');font-weight:400;}
-@font-face{font-family:'NotoSansP';src:url('${staticFile('fonts/NotoSans-Bold.ttf')}') format('truetype');font-weight:700;}
-@font-face{font-family:'Naskh';src:url('${staticFile('fonts/NotoNaskhArabic-Regular.ttf')}') format('truetype');}
-@font-face{font-family:'Deva';src:url('${staticFile('fonts/NotoSansDevanagari-Regular.ttf')}') format('truetype');}
-`}</style>
-);
+// Fonts are registered once, through the FontFace API in Root.tsx, and every render
+// waits for them (delayRender). Declaring them again with CSS @font-face made some
+// render tabs hide Urdu text while that second copy was still "loading", which showed
+// up as flickering captions, so this component no longer adds any @font-face rules.
+export const FontFaces: React.FC = () => null;
