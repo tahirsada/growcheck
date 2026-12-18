@@ -566,4 +566,8 @@ class AppLocalizationsHi extends AppLocalizations {
   @override
   String get yourReportBody =>
       'रखने, प्रिंट करने या डॉक्टर के साथ साझा करने के लिए PDF डाउनलोड करें।';
+
+  @override
+  String get progressSaved =>
+      'प्रगति सहेज ली गई। आप होम से कभी भी जारी रख सकते हैं।';
 }

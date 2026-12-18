@@ -563,4 +563,8 @@ class AppLocalizationsSd extends AppLocalizations {
   @override
   String get yourReportBody =>
       'رکڻ، پرنٽ ڪرڻ يا ڊاڪٽر سان شيئر ڪرڻ لاءِ PDF ڊائونلوڊ ڪريو.';
+
+  @override
+  String get progressSaved =>
+      'پيش رفت محفوظ ٿي وئي. توهان گهر مان ڪنهن به وقت جاري رکي سگهو ٿا.';
 }

@@ -1103,6 +1103,12 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Download a PDF to keep, print or share with your doctor.'**
   String get yourReportBody;
+
+  /// No description provided for @progressSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Progress saved. You can continue any time from Home.'**
+  String get progressSaved;
 }
 
 class _AppLocalizationsDelegate

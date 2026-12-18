@@ -336,5 +336,6 @@
  "textPreview": "This is how text will look.",
  "resultScale": "Result scale",
  "yourReport": "Your report",
- "yourReportBody": "Download a PDF to keep, print or share with your doctor."
+ "yourReportBody": "Download a PDF to keep, print or share with your doctor.",
+ "progressSaved": "Progress saved. You can continue any time from Home."
 }

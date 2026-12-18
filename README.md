@@ -62,4 +62,4 @@ The release build is currently signed with the debug key. Add your own signing c
 ## Project details
 
 - App ID: `com.sadacode.growawareness` (Android and iOS)
-- Version: 1.1.0 (build 6)
+- Version: 1.2.0 (build 7)

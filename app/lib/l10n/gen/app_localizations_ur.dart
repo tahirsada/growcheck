@@ -565,4 +565,8 @@ class AppLocalizationsUr extends AppLocalizations {
   @override
   String get yourReportBody =>
       'رکھنے، پرنٹ کرنے یا ڈاکٹر کو دکھانے کے لیے پی ڈی ایف ڈاؤن لوڈ کریں۔';
+
+  @override
+  String get progressSaved =>
+      'پیش رفت محفوظ ہو گئی۔ آپ ہوم سے کسی بھی وقت جاری رکھ سکتے ہیں۔';
 }

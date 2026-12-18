@@ -43,18 +43,34 @@ Result zones (`zones.dart`: Green #3F7F5A, Grey #66717C, Orange #A9622A, Red #A6
 
 App-level pieces in `screens_main.dart`: `LanguageList`, `LanguagePill`, `ExpertCredit`, `RecordTile`.
 
+## Motion widgets
+
+All of these skip straight to the end state when reduce motion is on.
+
+| Widget | What it does |
+| --- | --- |
+| `FadeSlideIn` / `stagger()` | Fades and lifts list items in, 70 ms apart (capped at 6 steps) |
+| `FloatingArt` | Slow 3.2 s float for hero and onboarding illustrations |
+| `AnimatedBar` | Score and progress bars fill from zero |
+| `CountUp` | Numbers count up to their value |
+| `PopOnSelect` | Small spring when an answer is chosen |
+
+`SegmentedProgress` glides between values, and the progress chart draws itself in.
+
 ## Brand assets
 
-Sources are SVGs in `app/design/`:
+- `app/design/brand/icon_source.png` is the icon artwork: a child growing from crawling to walking to a raised-arms stand, under a warm arc, with a sprout and a check badge, on cream (#FEFAF3).
+- `app/tool/make_icons.py` cuts the artwork out of its background and writes `assets/branding/`: `icon_1024.png` (iOS and legacy Android), `adaptive_fg.png`, `adaptive_bg.png`, `adaptive_mono.png` (Android 13 themed icons) and `logo_full.png` (in-app logo and PDF).
+- `app/design/illustrations/*.svg` are the flat illustrations (faceless figures, brand palette).
 
-- `brand/mark.svg` is the mark: a sprout rising from the neurodiversity infinity loop.
-- `brand/icon.svg`, `adaptive_fg.svg` and `adaptive_bg.svg` are the launcher icon sources.
-- `illustrations/*.svg` are the original flat illustrations (faceless figures, brand palette).
+```bash
+cd app && python3 tool/make_icons.py design/brand/icon_source.png assets/branding && dart run flutter_launcher_icons
+```
 
-Render to PNG:
+Render illustrations to PNG:
 
 ```bash
 cd app && node tool/svg2png.js design/illustrations/hero.svg assets/illustrations/hero.png 1200 900
 ```
 
-Then run `dart run flutter_launcher_icons` for the app icons. The font licence is in `app/design/fonts/`.
+The font licence is in `app/design/fonts/`.

@@ -67,10 +67,12 @@ void main() {
           }
           await Future<void>.delayed(const Duration(milliseconds: 300));
         });
-        // The splash leaves after a short moment, so capture it early.
+        // Step frame by frame so entrance animations finish. The splash leaves at 1.3 s,
+        // so it is captured once its name has faded in, just before that.
         final splash = e.key == '1_splash';
-        await tester.pump(Duration(milliseconds: splash ? 100 : 1200));
-        await tester.pump(const Duration(milliseconds: 100));
+        for (var i = 0; i < (splash ? 10 : 16); i++) {
+          await tester.pump(const Duration(milliseconds: 100));
+        }
         if (e.key.endsWith('_credits')) {
           // Scroll to the very bottom so the credits footer is visible.
           await tester.scrollUntilVisible(find.byKey(const Key('credits')), 300, scrollable: find.byType(Scrollable).first);

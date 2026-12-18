@@ -90,7 +90,7 @@ class ReportBuilder {
 
     // Header
     out.add(pw.Row(children: [
-      pw.Image(logo, width: 46, height: 46),
+      pw.Image(logo, width: 64, height: 44),
       pw.SizedBox(width: 10),
       pw.Expanded(
           child: pw.Column(crossAxisAlignment: pw.CrossAxisAlignment.start, children: [

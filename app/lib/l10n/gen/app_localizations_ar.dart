@@ -565,4 +565,8 @@ class AppLocalizationsAr extends AppLocalizations {
   @override
   String get yourReportBody =>
       'نزّل ملف PDF للاحتفاظ به أو طباعته أو مشاركته مع طبيبك.';
+
+  @override
+  String get progressSaved =>
+      'تم حفظ تقدّمك. يمكنك المتابعة في أي وقت من الصفحة الرئيسية.';
 }

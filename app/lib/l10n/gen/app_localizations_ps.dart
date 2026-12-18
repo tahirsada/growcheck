@@ -564,4 +564,8 @@ class AppLocalizationsPs extends AppLocalizations {
   @override
   String get yourReportBody =>
       'د ساتلو، چاپولو یا له ډاکټر سره د شریکولو لپاره PDF ډاونلوډ کړئ.';
+
+  @override
+  String get progressSaved =>
+      'پرمختګ خوندي شو. تاسو هر وخت له کور څخه دوام ورکولی شئ.';
 }

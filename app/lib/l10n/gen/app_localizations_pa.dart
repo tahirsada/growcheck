@@ -566,4 +566,8 @@ class AppLocalizationsPa extends AppLocalizations {
   @override
   String get yourReportBody =>
       'رکھن، پرنٹ کرن یا ڈاکٹر نال سانجھا کرن لئی پی ڈی ایف ڈاؤن لوڈ کرو۔';
+
+  @override
+  String get progressSaved =>
+      'پیش رفت محفوظ ہو گئی۔ تسیں گھر توں کسے ویلے وی جاری رکھ سکدے او۔';
 }
