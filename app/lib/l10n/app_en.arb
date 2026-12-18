@@ -21,7 +21,7 @@
  "step3": "See your child's result and what it means",
  "step4": "Get tips, next steps and a PDF report",
  "privacyTitle": "Your privacy",
- "privacyBody": "Everything stays on this phone. Nothing is sent anywhere.",
+ "privacyBody": "Screening answers stay on this phone and are never sent anywhere. Grow Together videos play from YouTube only when you press play.",
  "disclaimerTitle": "Important",
  "continueDraft": "Continue screening",
  "draftFor": "In progress: {name}",
@@ -337,5 +337,141 @@
  "resultScale": "Result scale",
  "yourReport": "Your report",
  "yourReportBody": "Download a PDF to keep, print or share with your doctor.",
- "progressSaved": "Progress saved. You can continue any time from Home."
+ "progressSaved": "Progress saved. You can continue any time from Home.",
+ "gtName": "Grow Together",
+ "gtSubtitle": "Therapy & learning for parents",
+ "gtHeroBody": "Short videos and step-by-step home activities for behaviour, everyday skills and communication.",
+ "gtSearchHint": "Search lessons",
+ "gtHelpWith": "What would you like help with?",
+ "gtExplore": "Explore by area",
+ "gtLessonCount": "{videos} videos · {guides} guides",
+ "@gtLessonCount": {
+  "placeholders": {
+   "videos": {
+    "type": "int"
+   },
+   "guides": {
+    "type": "int"
+   }
+  }
+ },
+ "gtContinue": "Continue watching",
+ "gtResumeAt": "Resume at {time}",
+ "@gtResumeAt": {
+  "placeholders": {
+   "time": {
+    "type": "String"
+   }
+  }
+ },
+ "gtRecent": "Recently viewed",
+ "gtSaved": "Saved",
+ "gtMyLearning": "My learning",
+ "gtChildAge": "Your child's age",
+ "gtChildAgeHint": "Choose an age group to see suitable lessons first. It is not taken from screening results.",
+ "gtAgeAll": "All ages",
+ "gtAgeToddler": "1–3 years",
+ "gtAgePreschool": "3–5 years",
+ "gtAgeSchool": "5–7+ years",
+ "gtSuggestedFor": "Suggested for {age}",
+ "@gtSuggestedFor": {
+  "placeholders": {
+   "age": {
+    "type": "String"
+   }
+  }
+ },
+ "gtCatBt": "Behaviour & connection",
+ "gtCatOt": "Everyday skills & play",
+ "gtCatSt": "Communication & language",
+ "gtCatBtClinical": "Behaviour therapy (BT)",
+ "gtCatOtClinical": "Occupational therapy (OT)",
+ "gtCatStClinical": "Speech & language therapy (ST)",
+ "gtConcernCommunicate": "Helping my child communicate",
+ "gtConcernRoutines": "Daily routines and independence",
+ "gtConcernFeelings": "Big feelings and hard moments",
+ "gtConcernSensory": "Understanding sensory needs",
+ "gtConcernPlay": "Learning through play",
+ "gtConcernHelp": "Knowing when to get help",
+ "gtVideo": "Video",
+ "gtGuide": "Activity guide",
+ "gtVideos": "Videos",
+ "gtGuides": "Activity guides",
+ "gtAudioEn": "English",
+ "gtAudioUr": "Urdu",
+ "gtAudioHiUr": "Hindi/Urdu",
+ "gtAudioUnconfirmed": "Language not confirmed",
+ "gtSpokenIn": "Spoken in",
+ "gtLessonText": "Lesson text",
+ "gtLessonTextNote": "Lesson text is written in English and Urdu. Other languages are not available yet.",
+ "gtFilters": "Filters",
+ "gtClear": "Clear",
+ "gtAll": "All",
+ "gtArea": "Area",
+ "gtType": "Type",
+ "gtAudio": "Video language",
+ "gtAge": "Age",
+ "gtHelpTopic": "Help with",
+ "gtSavedOnly": "Saved only",
+ "gtResults": "{count} lessons",
+ "@gtResults": {
+  "placeholders": {
+   "count": {
+    "type": "int"
+   }
+  }
+ },
+ "gtNoResults": "No lessons found",
+ "gtNoResultsBody": "Try another word, or clear some filters.",
+ "gtSave": "Save",
+ "gtUnsave": "Remove from saved",
+ "gtMarkDone": "Mark as done",
+ "gtDone": "Done",
+ "gtOpenYoutube": "Open in YouTube",
+ "gtPlay": "Play video",
+ "gtPlayNote": "Plays from YouTube. Nothing is loaded until you press play.",
+ "gtOffline": "You seem to be offline",
+ "gtOfflineBody": "Videos need the internet. Written activity guides work without it.",
+ "gtRetry": "Try again",
+ "gtCantPlay": "This video can't play here",
+ "gtCantPlayBody": "You can still watch it in the YouTube app or your browser.",
+ "gtAboutVideo": "About this video",
+ "gtMadeBy": "Made by",
+ "gtOriginalTitle": "Original title",
+ "gtSafety": "Safety",
+ "gtAtHome": "Parents can try this at home",
+ "gtSources": "Sources & attribution",
+ "gtAttributionVideo": "Summary written by Grow Awareness. The video and its content belong to its creator.",
+ "gtAttributionGuide": "Written in our own words, based on the sources below.",
+ "gtReviewPending": "Not yet reviewed by a clinician",
+ "gtReviewBody": "General information, not a treatment plan. Follow the advice of your child's doctor or therapist.",
+ "gtDisclaimerTitle": "Please note",
+ "gtDisclaimerBody": "Grow Together supports learning at home. It does not diagnose and does not replace assessment or therapy by a qualified professional. Stop any activity that upsets your child.",
+ "gtRelated": "Related lessons",
+ "gtProgress": "Your progress",
+ "gtDoneOf": "{done} of {total} done",
+ "@gtDoneOf": {
+  "placeholders": {
+   "done": {
+    "type": "int"
+   },
+   "total": {
+    "type": "int"
+   }
+  }
+ },
+ "gtEmptySaved": "Nothing saved yet",
+ "gtEmptySavedBody": "Tap the bookmark on a lesson to keep it here.",
+ "gtEmptyLearning": "Your learning will show here",
+ "gtEmptyLearningBody": "Open any lesson to start. Everything is kept only on this phone.",
+ "gtLoadError": "Lessons could not be loaded",
+ "gtLoadErrorBody": "Please try again. If it keeps happening, update the app.",
+ "gtStartHere": "Start here",
+ "gtHomeCardBody": "Videos and home activities for behaviour, everyday skills and communication.",
+ "gtExternalLink": "Opens outside the app",
+ "gtLinkFailed": "Couldn't open the link",
+ "gtNext": "Next level",
+ "gtBeginner": "Good place to start",
+ "gtLevel": "Level",
+ "gtClearLearning": "Clear learning progress"
 }

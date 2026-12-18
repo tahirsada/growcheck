@@ -237,7 +237,7 @@ abstract class AppLocalizations {
   /// No description provided for @privacyBody.
   ///
   /// In en, this message translates to:
-  /// **'Everything stays on this phone. Nothing is sent anywhere.'**
+  /// **'Screening answers stay on this phone and are never sent anywhere. Grow Together videos play from YouTube only when you press play.'**
   String get privacyBody;
 
   /// No description provided for @disclaimerTitle.
@@ -1109,6 +1109,576 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Progress saved. You can continue any time from Home.'**
   String get progressSaved;
+
+  /// No description provided for @gtName.
+  ///
+  /// In en, this message translates to:
+  /// **'Grow Together'**
+  String get gtName;
+
+  /// No description provided for @gtSubtitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Therapy & learning for parents'**
+  String get gtSubtitle;
+
+  /// No description provided for @gtHeroBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Short videos and step-by-step home activities for behaviour, everyday skills and communication.'**
+  String get gtHeroBody;
+
+  /// No description provided for @gtSearchHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Search lessons'**
+  String get gtSearchHint;
+
+  /// No description provided for @gtHelpWith.
+  ///
+  /// In en, this message translates to:
+  /// **'What would you like help with?'**
+  String get gtHelpWith;
+
+  /// No description provided for @gtExplore.
+  ///
+  /// In en, this message translates to:
+  /// **'Explore by area'**
+  String get gtExplore;
+
+  /// No description provided for @gtLessonCount.
+  ///
+  /// In en, this message translates to:
+  /// **'{videos} videos · {guides} guides'**
+  String gtLessonCount(int videos, int guides);
+
+  /// No description provided for @gtContinue.
+  ///
+  /// In en, this message translates to:
+  /// **'Continue watching'**
+  String get gtContinue;
+
+  /// No description provided for @gtResumeAt.
+  ///
+  /// In en, this message translates to:
+  /// **'Resume at {time}'**
+  String gtResumeAt(String time);
+
+  /// No description provided for @gtRecent.
+  ///
+  /// In en, this message translates to:
+  /// **'Recently viewed'**
+  String get gtRecent;
+
+  /// No description provided for @gtSaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved'**
+  String get gtSaved;
+
+  /// No description provided for @gtMyLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'My learning'**
+  String get gtMyLearning;
+
+  /// No description provided for @gtChildAge.
+  ///
+  /// In en, this message translates to:
+  /// **'Your child\'s age'**
+  String get gtChildAge;
+
+  /// No description provided for @gtChildAgeHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Choose an age group to see suitable lessons first. It is not taken from screening results.'**
+  String get gtChildAgeHint;
+
+  /// No description provided for @gtAgeAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All ages'**
+  String get gtAgeAll;
+
+  /// No description provided for @gtAgeToddler.
+  ///
+  /// In en, this message translates to:
+  /// **'1–3 years'**
+  String get gtAgeToddler;
+
+  /// No description provided for @gtAgePreschool.
+  ///
+  /// In en, this message translates to:
+  /// **'3–5 years'**
+  String get gtAgePreschool;
+
+  /// No description provided for @gtAgeSchool.
+  ///
+  /// In en, this message translates to:
+  /// **'5–7+ years'**
+  String get gtAgeSchool;
+
+  /// No description provided for @gtSuggestedFor.
+  ///
+  /// In en, this message translates to:
+  /// **'Suggested for {age}'**
+  String gtSuggestedFor(String age);
+
+  /// No description provided for @gtCatBt.
+  ///
+  /// In en, this message translates to:
+  /// **'Behaviour & connection'**
+  String get gtCatBt;
+
+  /// No description provided for @gtCatOt.
+  ///
+  /// In en, this message translates to:
+  /// **'Everyday skills & play'**
+  String get gtCatOt;
+
+  /// No description provided for @gtCatSt.
+  ///
+  /// In en, this message translates to:
+  /// **'Communication & language'**
+  String get gtCatSt;
+
+  /// No description provided for @gtCatBtClinical.
+  ///
+  /// In en, this message translates to:
+  /// **'Behaviour therapy (BT)'**
+  String get gtCatBtClinical;
+
+  /// No description provided for @gtCatOtClinical.
+  ///
+  /// In en, this message translates to:
+  /// **'Occupational therapy (OT)'**
+  String get gtCatOtClinical;
+
+  /// No description provided for @gtCatStClinical.
+  ///
+  /// In en, this message translates to:
+  /// **'Speech & language therapy (ST)'**
+  String get gtCatStClinical;
+
+  /// No description provided for @gtConcernCommunicate.
+  ///
+  /// In en, this message translates to:
+  /// **'Helping my child communicate'**
+  String get gtConcernCommunicate;
+
+  /// No description provided for @gtConcernRoutines.
+  ///
+  /// In en, this message translates to:
+  /// **'Daily routines and independence'**
+  String get gtConcernRoutines;
+
+  /// No description provided for @gtConcernFeelings.
+  ///
+  /// In en, this message translates to:
+  /// **'Big feelings and hard moments'**
+  String get gtConcernFeelings;
+
+  /// No description provided for @gtConcernSensory.
+  ///
+  /// In en, this message translates to:
+  /// **'Understanding sensory needs'**
+  String get gtConcernSensory;
+
+  /// No description provided for @gtConcernPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Learning through play'**
+  String get gtConcernPlay;
+
+  /// No description provided for @gtConcernHelp.
+  ///
+  /// In en, this message translates to:
+  /// **'Knowing when to get help'**
+  String get gtConcernHelp;
+
+  /// No description provided for @gtVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Video'**
+  String get gtVideo;
+
+  /// No description provided for @gtGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity guide'**
+  String get gtGuide;
+
+  /// No description provided for @gtVideos.
+  ///
+  /// In en, this message translates to:
+  /// **'Videos'**
+  String get gtVideos;
+
+  /// No description provided for @gtGuides.
+  ///
+  /// In en, this message translates to:
+  /// **'Activity guides'**
+  String get gtGuides;
+
+  /// No description provided for @gtAudioEn.
+  ///
+  /// In en, this message translates to:
+  /// **'English'**
+  String get gtAudioEn;
+
+  /// No description provided for @gtAudioUr.
+  ///
+  /// In en, this message translates to:
+  /// **'Urdu'**
+  String get gtAudioUr;
+
+  /// No description provided for @gtAudioHiUr.
+  ///
+  /// In en, this message translates to:
+  /// **'Hindi/Urdu'**
+  String get gtAudioHiUr;
+
+  /// No description provided for @gtAudioUnconfirmed.
+  ///
+  /// In en, this message translates to:
+  /// **'Language not confirmed'**
+  String get gtAudioUnconfirmed;
+
+  /// No description provided for @gtSpokenIn.
+  ///
+  /// In en, this message translates to:
+  /// **'Spoken in'**
+  String get gtSpokenIn;
+
+  /// No description provided for @gtLessonText.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson text'**
+  String get gtLessonText;
+
+  /// No description provided for @gtLessonTextNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Lesson text is written in English and Urdu. Other languages are not available yet.'**
+  String get gtLessonTextNote;
+
+  /// No description provided for @gtFilters.
+  ///
+  /// In en, this message translates to:
+  /// **'Filters'**
+  String get gtFilters;
+
+  /// No description provided for @gtClear.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear'**
+  String get gtClear;
+
+  /// No description provided for @gtAll.
+  ///
+  /// In en, this message translates to:
+  /// **'All'**
+  String get gtAll;
+
+  /// No description provided for @gtArea.
+  ///
+  /// In en, this message translates to:
+  /// **'Area'**
+  String get gtArea;
+
+  /// No description provided for @gtType.
+  ///
+  /// In en, this message translates to:
+  /// **'Type'**
+  String get gtType;
+
+  /// No description provided for @gtAudio.
+  ///
+  /// In en, this message translates to:
+  /// **'Video language'**
+  String get gtAudio;
+
+  /// No description provided for @gtAge.
+  ///
+  /// In en, this message translates to:
+  /// **'Age'**
+  String get gtAge;
+
+  /// No description provided for @gtHelpTopic.
+  ///
+  /// In en, this message translates to:
+  /// **'Help with'**
+  String get gtHelpTopic;
+
+  /// No description provided for @gtSavedOnly.
+  ///
+  /// In en, this message translates to:
+  /// **'Saved only'**
+  String get gtSavedOnly;
+
+  /// No description provided for @gtResults.
+  ///
+  /// In en, this message translates to:
+  /// **'{count} lessons'**
+  String gtResults(int count);
+
+  /// No description provided for @gtNoResults.
+  ///
+  /// In en, this message translates to:
+  /// **'No lessons found'**
+  String get gtNoResults;
+
+  /// No description provided for @gtNoResultsBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Try another word, or clear some filters.'**
+  String get gtNoResultsBody;
+
+  /// No description provided for @gtSave.
+  ///
+  /// In en, this message translates to:
+  /// **'Save'**
+  String get gtSave;
+
+  /// No description provided for @gtUnsave.
+  ///
+  /// In en, this message translates to:
+  /// **'Remove from saved'**
+  String get gtUnsave;
+
+  /// No description provided for @gtMarkDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Mark as done'**
+  String get gtMarkDone;
+
+  /// No description provided for @gtDone.
+  ///
+  /// In en, this message translates to:
+  /// **'Done'**
+  String get gtDone;
+
+  /// No description provided for @gtOpenYoutube.
+  ///
+  /// In en, this message translates to:
+  /// **'Open in YouTube'**
+  String get gtOpenYoutube;
+
+  /// No description provided for @gtPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'Play video'**
+  String get gtPlay;
+
+  /// No description provided for @gtPlayNote.
+  ///
+  /// In en, this message translates to:
+  /// **'Plays from YouTube. Nothing is loaded until you press play.'**
+  String get gtPlayNote;
+
+  /// No description provided for @gtOffline.
+  ///
+  /// In en, this message translates to:
+  /// **'You seem to be offline'**
+  String get gtOffline;
+
+  /// No description provided for @gtOfflineBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Videos need the internet. Written activity guides work without it.'**
+  String get gtOfflineBody;
+
+  /// No description provided for @gtRetry.
+  ///
+  /// In en, this message translates to:
+  /// **'Try again'**
+  String get gtRetry;
+
+  /// No description provided for @gtCantPlay.
+  ///
+  /// In en, this message translates to:
+  /// **'This video can\'t play here'**
+  String get gtCantPlay;
+
+  /// No description provided for @gtCantPlayBody.
+  ///
+  /// In en, this message translates to:
+  /// **'You can still watch it in the YouTube app or your browser.'**
+  String get gtCantPlayBody;
+
+  /// No description provided for @gtAboutVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'About this video'**
+  String get gtAboutVideo;
+
+  /// No description provided for @gtMadeBy.
+  ///
+  /// In en, this message translates to:
+  /// **'Made by'**
+  String get gtMadeBy;
+
+  /// No description provided for @gtOriginalTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Original title'**
+  String get gtOriginalTitle;
+
+  /// No description provided for @gtSafety.
+  ///
+  /// In en, this message translates to:
+  /// **'Safety'**
+  String get gtSafety;
+
+  /// No description provided for @gtAtHome.
+  ///
+  /// In en, this message translates to:
+  /// **'Parents can try this at home'**
+  String get gtAtHome;
+
+  /// No description provided for @gtSources.
+  ///
+  /// In en, this message translates to:
+  /// **'Sources & attribution'**
+  String get gtSources;
+
+  /// No description provided for @gtAttributionVideo.
+  ///
+  /// In en, this message translates to:
+  /// **'Summary written by Grow Awareness. The video and its content belong to its creator.'**
+  String get gtAttributionVideo;
+
+  /// No description provided for @gtAttributionGuide.
+  ///
+  /// In en, this message translates to:
+  /// **'Written in our own words, based on the sources below.'**
+  String get gtAttributionGuide;
+
+  /// No description provided for @gtReviewPending.
+  ///
+  /// In en, this message translates to:
+  /// **'Not yet reviewed by a clinician'**
+  String get gtReviewPending;
+
+  /// No description provided for @gtReviewBody.
+  ///
+  /// In en, this message translates to:
+  /// **'General information, not a treatment plan. Follow the advice of your child\'s doctor or therapist.'**
+  String get gtReviewBody;
+
+  /// No description provided for @gtDisclaimerTitle.
+  ///
+  /// In en, this message translates to:
+  /// **'Please note'**
+  String get gtDisclaimerTitle;
+
+  /// No description provided for @gtDisclaimerBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Grow Together supports learning at home. It does not diagnose and does not replace assessment or therapy by a qualified professional. Stop any activity that upsets your child.'**
+  String get gtDisclaimerBody;
+
+  /// No description provided for @gtRelated.
+  ///
+  /// In en, this message translates to:
+  /// **'Related lessons'**
+  String get gtRelated;
+
+  /// No description provided for @gtProgress.
+  ///
+  /// In en, this message translates to:
+  /// **'Your progress'**
+  String get gtProgress;
+
+  /// No description provided for @gtDoneOf.
+  ///
+  /// In en, this message translates to:
+  /// **'{done} of {total} done'**
+  String gtDoneOf(int done, int total);
+
+  /// No description provided for @gtEmptySaved.
+  ///
+  /// In en, this message translates to:
+  /// **'Nothing saved yet'**
+  String get gtEmptySaved;
+
+  /// No description provided for @gtEmptySavedBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap the bookmark on a lesson to keep it here.'**
+  String get gtEmptySavedBody;
+
+  /// No description provided for @gtEmptyLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Your learning will show here'**
+  String get gtEmptyLearning;
+
+  /// No description provided for @gtEmptyLearningBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Open any lesson to start. Everything is kept only on this phone.'**
+  String get gtEmptyLearningBody;
+
+  /// No description provided for @gtLoadError.
+  ///
+  /// In en, this message translates to:
+  /// **'Lessons could not be loaded'**
+  String get gtLoadError;
+
+  /// No description provided for @gtLoadErrorBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Please try again. If it keeps happening, update the app.'**
+  String get gtLoadErrorBody;
+
+  /// No description provided for @gtStartHere.
+  ///
+  /// In en, this message translates to:
+  /// **'Start here'**
+  String get gtStartHere;
+
+  /// No description provided for @gtHomeCardBody.
+  ///
+  /// In en, this message translates to:
+  /// **'Videos and home activities for behaviour, everyday skills and communication.'**
+  String get gtHomeCardBody;
+
+  /// No description provided for @gtExternalLink.
+  ///
+  /// In en, this message translates to:
+  /// **'Opens outside the app'**
+  String get gtExternalLink;
+
+  /// No description provided for @gtLinkFailed.
+  ///
+  /// In en, this message translates to:
+  /// **'Couldn\'t open the link'**
+  String get gtLinkFailed;
+
+  /// No description provided for @gtNext.
+  ///
+  /// In en, this message translates to:
+  /// **'Next level'**
+  String get gtNext;
+
+  /// No description provided for @gtBeginner.
+  ///
+  /// In en, this message translates to:
+  /// **'Good place to start'**
+  String get gtBeginner;
+
+  /// No description provided for @gtLevel.
+  ///
+  /// In en, this message translates to:
+  /// **'Level'**
+  String get gtLevel;
+
+  /// No description provided for @gtClearLearning.
+  ///
+  /// In en, this message translates to:
+  /// **'Clear learning progress'**
+  String get gtClearLearning;
 }
 
 class _AppLocalizationsDelegate

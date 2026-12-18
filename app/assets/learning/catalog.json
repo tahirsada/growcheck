@@ -1,0 +1,4432 @@
+{
+ "schemaVersion": 1,
+ "contentVersion": "2026.12.1",
+ "updated": "2026-12-18",
+ "languages": [
+  "en",
+  "ur"
+ ],
+ "reviewNotice": {
+  "en": "This content has not yet been reviewed by a clinician. It is general information, not a treatment plan.",
+  "ur": "اس مواد کا ابھی کسی ماہر معالج نے جائزہ نہیں لیا۔ یہ عمومی معلومات ہیں، علاج کا منصوبہ نہیں۔"
+ },
+ "categories": [
+  {
+   "id": "bt",
+   "short": "BT",
+   "name": {
+    "en": "Behaviour & connection",
+    "ur": "رویہ اور تعلق"
+   },
+   "clinical": {
+    "en": "Behaviour support",
+    "ur": "رویے کی معاونت"
+   },
+   "tagline": {
+    "en": "Understand what behaviour is telling you, and build calm, predictable days together.",
+    "ur": "سمجھیں کہ بچے کا رویہ کیا بتا رہا ہے، اور مل کر پُرسکون اور معمول والے دن بنائیں۔"
+   },
+   "illustration": "learn_bt",
+   "order": 1
+  },
+  {
+   "id": "ot",
+   "short": "OT",
+   "name": {
+    "en": "Everyday skills & play",
+    "ur": "روزمرہ مہارتیں اور کھیل"
+   },
+   "clinical": {
+    "en": "Occupational therapy",
+    "ur": "آکیوپیشنل تھراپی"
+   },
+   "tagline": {
+    "en": "Playful ways to build hand skills, movement and independence in daily routines.",
+    "ur": "ہاتھوں کی مہارت، حرکت اور روزمرہ کاموں میں خود انحصاری بڑھانے کے کھیل بھرے طریقے۔"
+   },
+   "illustration": "learn_ot",
+   "order": 2
+  },
+  {
+   "id": "st",
+   "short": "ST",
+   "name": {
+    "en": "Communication & language",
+    "ur": "بات چیت اور زبان"
+   },
+   "clinical": {
+    "en": "Speech & language therapy",
+    "ur": "اسپیچ اور لینگویج تھراپی"
+   },
+   "tagline": {
+    "en": "Simple ways to connect and communicate, with words, gestures, pictures or signs.",
+    "ur": "الفاظ، اشاروں، تصویروں یا نشانیوں سے جڑنے اور بات چیت کرنے کے آسان طریقے۔"
+   },
+   "illustration": "learn_st",
+   "order": 3
+  }
+ ],
+ "topics": [
+  {
+   "id": "bt_understand",
+   "category": "bt",
+   "order": 1,
+   "title": {
+    "en": "Understanding behaviour",
+    "ur": "رویے کو سمجھنا"
+   }
+  },
+  {
+   "id": "bt_routines",
+   "category": "bt",
+   "order": 2,
+   "title": {
+    "en": "Routines, choices and praise",
+    "ur": "معمولات، انتخاب اور تعریف"
+   }
+  },
+  {
+   "id": "bt_connect",
+   "category": "bt",
+   "order": 3,
+   "title": {
+    "en": "Playing and connecting",
+    "ur": "کھیلنا اور جڑنا"
+   }
+  },
+  {
+   "id": "bt_hard",
+   "category": "bt",
+   "order": 4,
+   "title": {
+    "en": "Transitions and hard moments",
+    "ur": "تبدیلی اور مشکل لمحات"
+   }
+  },
+  {
+   "id": "bt_carer",
+   "category": "bt",
+   "order": 5,
+   "title": {
+    "en": "Support for you",
+    "ur": "آپ کے لیے سہارا"
+   }
+  },
+  {
+   "id": "ot_hands",
+   "category": "ot",
+   "order": 1,
+   "title": {
+    "en": "Hands and fine motor play",
+    "ur": "ہاتھوں کی مہارت کے کھیل"
+   }
+  },
+  {
+   "id": "ot_move",
+   "category": "ot",
+   "order": 2,
+   "title": {
+    "en": "Movement and balance",
+    "ur": "حرکت اور توازن"
+   }
+  },
+  {
+   "id": "ot_daily",
+   "category": "ot",
+   "order": 3,
+   "title": {
+    "en": "Everyday self-care",
+    "ur": "روزمرہ اپنی دیکھ بھال"
+   }
+  },
+  {
+   "id": "ot_sensory",
+   "category": "ot",
+   "order": 4,
+   "title": {
+    "en": "Sensory needs",
+    "ur": "حسی ضروریات"
+   }
+  },
+  {
+   "id": "st_early",
+   "category": "st",
+   "order": 1,
+   "title": {
+    "en": "First communication",
+    "ur": "ابتدائی بات چیت"
+   }
+  },
+  {
+   "id": "st_words",
+   "category": "st",
+   "order": 2,
+   "title": {
+    "en": "Words in daily life",
+    "ur": "روزمرہ زندگی میں الفاظ"
+   }
+  },
+  {
+   "id": "st_play",
+   "category": "st",
+   "order": 3,
+   "title": {
+    "en": "Songs, books and play",
+    "ur": "گیت، کتابیں اور کھیل"
+   }
+  },
+  {
+   "id": "st_aac",
+   "category": "st",
+   "order": 4,
+   "title": {
+    "en": "Pictures, signs and AAC",
+    "ur": "تصویریں، اشارے اور AAC"
+   }
+  },
+  {
+   "id": "st_differences",
+   "category": "st",
+   "order": 5,
+   "title": {
+    "en": "Speech delay and getting help",
+    "ur": "بولنے میں تاخیر اور مدد"
+   }
+  }
+ ],
+ "concerns": [
+  {
+   "id": "communicate",
+   "icon": "chat",
+   "title": {
+    "en": "Helping my child communicate",
+    "ur": "بچے کو بات چیت میں مدد"
+   },
+   "topics": [
+    "st_early",
+    "st_words",
+    "st_aac",
+    "st_play"
+   ]
+  },
+  {
+   "id": "routines",
+   "icon": "routine",
+   "title": {
+    "en": "Daily routines and independence",
+    "ur": "روزمرہ معمول اور خود انحصاری"
+   },
+   "topics": [
+    "ot_daily",
+    "bt_routines"
+   ]
+  },
+  {
+   "id": "feelings",
+   "icon": "heart",
+   "title": {
+    "en": "Big feelings and hard moments",
+    "ur": "شدید جذبات اور مشکل لمحات"
+   },
+   "topics": [
+    "bt_hard",
+    "bt_understand"
+   ]
+  },
+  {
+   "id": "sensory",
+   "icon": "sensory",
+   "title": {
+    "en": "Understanding sensory needs",
+    "ur": "حسی ضروریات کو سمجھنا"
+   },
+   "topics": [
+    "ot_sensory"
+   ]
+  },
+  {
+   "id": "play",
+   "icon": "play",
+   "title": {
+    "en": "Learning through play",
+    "ur": "کھیل کے ذریعے سیکھنا"
+   },
+   "topics": [
+    "bt_connect",
+    "ot_hands",
+    "ot_move",
+    "st_play"
+   ]
+  },
+  {
+   "id": "help",
+   "icon": "help",
+   "title": {
+    "en": "Knowing when to get help",
+    "ur": "کب مدد لینی چاہیے"
+   },
+   "topics": [
+    "st_differences",
+    "bt_understand",
+    "bt_carer"
+   ]
+  }
+ ],
+ "ages": [
+  {
+   "id": "toddler",
+   "label": {
+    "en": "1–3 years",
+    "ur": "1–3 سال"
+   }
+  },
+  {
+   "id": "preschool",
+   "label": {
+    "en": "3–5 years",
+    "ur": "3–5 سال"
+   }
+  },
+  {
+   "id": "school",
+   "label": {
+    "en": "5–7+ years",
+    "ur": "5–7+ سال"
+   }
+  }
+ ],
+ "skills": [
+  {
+   "id": "routines",
+   "label": {
+    "en": "Routines",
+    "ur": "معمولات"
+   }
+  },
+  {
+   "id": "visual_supports",
+   "label": {
+    "en": "Visual supports",
+    "ur": "تصویری مدد"
+   }
+  },
+  {
+   "id": "cooperation",
+   "label": {
+    "en": "Cooperation",
+    "ur": "تعاون"
+   }
+  },
+  {
+   "id": "requests",
+   "label": {
+    "en": "Asking for things",
+    "ur": "چیز مانگنا"
+   }
+  },
+  {
+   "id": "transitions",
+   "label": {
+    "en": "Transitions",
+    "ur": "تبدیلی"
+   }
+  },
+  {
+   "id": "regulation",
+   "label": {
+    "en": "Calming",
+    "ur": "پُرسکون ہونا"
+   }
+  },
+  {
+   "id": "safety",
+   "label": {
+    "en": "Safety",
+    "ur": "حفاظت"
+   }
+  },
+  {
+   "id": "joint_attention",
+   "label": {
+    "en": "Shared attention",
+    "ur": "مشترکہ توجہ"
+   }
+  },
+  {
+   "id": "imitation",
+   "label": {
+    "en": "Copying",
+    "ur": "نقل کرنا"
+   }
+  },
+  {
+   "id": "turn_taking",
+   "label": {
+    "en": "Taking turns",
+    "ur": "باری لینا"
+   }
+  },
+  {
+   "id": "positive_reinforcement",
+   "label": {
+    "en": "Encouragement",
+    "ur": "حوصلہ افزائی"
+   }
+  },
+  {
+   "id": "fine_motor",
+   "label": {
+    "en": "Hand skills",
+    "ur": "ہاتھوں کی مہارت"
+   }
+  },
+  {
+   "id": "bilateral",
+   "label": {
+    "en": "Two hands together",
+    "ur": "دونوں ہاتھ ایک ساتھ"
+   }
+  },
+  {
+   "id": "dressing",
+   "label": {
+    "en": "Dressing",
+    "ur": "کپڑے پہننا"
+   }
+  },
+  {
+   "id": "independence",
+   "label": {
+    "en": "Independence",
+    "ur": "خود انحصاری"
+   }
+  },
+  {
+   "id": "self_care",
+   "label": {
+    "en": "Self-care",
+    "ur": "اپنی دیکھ بھال"
+   }
+  },
+  {
+   "id": "sensory",
+   "label": {
+    "en": "Sensory",
+    "ur": "حسی"
+   }
+  },
+  {
+   "id": "gross_motor",
+   "label": {
+    "en": "Big movements",
+    "ur": "بڑی حرکتیں"
+   }
+  },
+  {
+   "id": "balance",
+   "label": {
+    "en": "Balance",
+    "ur": "توازن"
+   }
+  },
+  {
+   "id": "body_awareness",
+   "label": {
+    "en": "Body awareness",
+    "ur": "جسم کی سمجھ"
+   }
+  },
+  {
+   "id": "responsive_communication",
+   "label": {
+    "en": "Responding",
+    "ur": "جواب دینا"
+   }
+  },
+  {
+   "id": "vocabulary",
+   "label": {
+    "en": "New words",
+    "ur": "نئے الفاظ"
+   }
+  },
+  {
+   "id": "receptive_language",
+   "label": {
+    "en": "Understanding",
+    "ur": "سمجھنا"
+   }
+  },
+  {
+   "id": "expressive_language",
+   "label": {
+    "en": "Talking",
+    "ur": "بولنا"
+   }
+  },
+  {
+   "id": "listening",
+   "label": {
+    "en": "Listening",
+    "ur": "سننا"
+   }
+  },
+  {
+   "id": "aac",
+   "label": {
+    "en": "AAC",
+    "ur": "AAC"
+   }
+  },
+  {
+   "id": "hearing",
+   "label": {
+    "en": "Hearing",
+    "ur": "سماعت"
+   }
+  }
+ ],
+ "lessons": [
+  {
+   "id": "bt-g-visual-schedule",
+   "type": "guide",
+   "category": "bt",
+   "topic": "bt_routines",
+   "title": {
+    "en": "Make a picture schedule for the day",
+    "ur": "دن کے معمول کا تصویری چارٹ بنائیں"
+   },
+   "summary": {
+    "en": "Many children feel calmer when they can see what comes next. A simple row of pictures turns the day into steps your child can follow.",
+    "ur": "بہت سے بچے اس وقت زیادہ پُرسکون رہتے ہیں جب انہیں نظر آئے کہ آگے کیا ہونا ہے۔ تصویروں کی ایک سادہ قطار دن کو ایسے قدموں میں بدل دیتی ہے جنہیں بچہ سمجھ سکے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines",
+    "feelings"
+   ],
+   "skills": [
+    "routines",
+    "visual_supports"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Help your child know what is happening now and next",
+      "Make routines more predictable",
+      "Reduce worry around changes"
+     ],
+     "ur": [
+      "بچے کو سمجھانا کہ ابھی کیا ہو رہا ہے اور اس کے بعد کیا ہوگا",
+      "معمولات کو زیادہ قابلِ پیش گوئی بنانا",
+      "تبدیلی کے وقت پریشانی کم کرنا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Paper or card",
+      "Photos of real things from home, or simple drawings",
+      "Tape, or a strip of card to stick pictures on"
+     ],
+     "ur": [
+      "کاغذ یا گتّا",
+      "گھر کی اصل چیزوں کی تصویریں یا سادہ ڈرائنگ",
+      "ٹیپ، یا تصویریں لگانے کے لیے گتّے کی پٹی"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Pick one part of the day to start, such as the morning (wake up, toilet, breakfast, clothes).",
+      "Make one picture for each step. Real photos of your child's own cup, toothbrush or shoes are often easiest to understand.",
+      "Put the pictures in order, left to right, where your child can see them at their eye level.",
+      "Before each step, point to the picture and name it in a few words: \"First teeth.\"",
+      "When a step is done, let your child turn the picture over or move it to a \"finished\" pocket.",
+      "Keep using it for a while. Add more parts of the day only once the first one feels familiar."
+     ],
+     "ur": [
+      "شروع کرنے کے لیے دن کا ایک حصہ چنیں، جیسے صبح (جاگنا، باتھ روم، ناشتہ، کپڑے)۔",
+      "ہر قدم کے لیے ایک تصویر بنائیں۔ بچے کے اپنے کپ، ٹوتھ برش یا جوتوں کی اصل تصویریں اکثر سمجھنے میں سب سے آسان ہوتی ہیں۔",
+      "تصویروں کو ترتیب سے لگائیں، ایسی جگہ پر جہاں بچہ اپنی نظر کی اونچائی پر انہیں دیکھ سکے۔",
+      "ہر قدم سے پہلے تصویر کی طرف اشارہ کریں اور چند الفاظ میں بتائیں: \"پہلے دانت۔\"",
+      "جب کام ہو جائے تو بچے کو تصویر پلٹنے دیں یا \"ہو گیا\" والی جیب میں رکھنے دیں۔",
+      "کچھ عرصے تک یہی استعمال کرتے رہیں۔ جب پہلا حصہ مانوس ہو جائے تب ہی دن کے مزید حصے شامل کریں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Does your child look at or point to the next picture?",
+      "Do some moments of the day feel smoother than before?",
+      "Which pictures seem easiest for your child to understand?"
+     ],
+     "ur": [
+      "کیا بچہ اگلی تصویر کو دیکھتا یا اس کی طرف اشارہ کرتا ہے؟",
+      "کیا دن کے کچھ لمحات پہلے سے زیادہ آرام سے گزرتے ہیں؟",
+      "بچے کو کون سی تصویریں سمجھنے میں سب سے آسان لگتی ہیں؟"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Start with just two pictures: \"First … then …\".",
+      "Use real objects instead of pictures if pictures are not yet meaningful (show the cup before drinking).",
+      "For older children, add words or let them help draw the pictures."
+     ],
+     "ur": [
+      "صرف دو تصویروں سے شروع کریں: \"پہلے … پھر …\"۔",
+      "اگر تصویریں ابھی سمجھ نہیں آتیں تو اصل چیزیں استعمال کریں (پینے سے پہلے کپ دکھائیں)۔",
+      "بڑے بچوں کے لیے الفاظ بھی لکھیں یا انہیں تصویریں بنانے میں شامل کریں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Daily routines are very hard most days despite your efforts.",
+      "Your child becomes very distressed with any change, often and for long periods.",
+      "You would like help making visual supports that suit your child: a speech and language therapist, occupational therapist or psychologist can help."
+     ],
+     "ur": [
+      "کوشش کے باوجود زیادہ تر دن روزمرہ کے کام بہت مشکل رہتے ہیں۔",
+      "بچہ ہر تبدیلی پر اکثر اور دیر تک بہت زیادہ پریشان ہو جاتا ہے۔",
+      "آپ بچے کے مطابق تصویری مدد بنانے میں رہنمائی چاہتے ہیں: اسپیچ تھراپسٹ، آکیوپیشنل تھراپسٹ یا ماہرِ نفسیات مدد کر سکتے ہیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Keep small laminated cards and pins out of reach of children who still put things in their mouth.",
+    "ur": "چھوٹے کارڈ اور پنیں ان بچوں کی پہنچ سے دور رکھیں جو ابھی چیزیں منہ میں ڈالتے ہیں۔"
+   },
+   "sources": [
+    {
+     "title": "Autism and communication",
+     "url": "https://www.autism.org.uk/advice-and-guidance/about-autism/autism-and-communication",
+     "organization": "National Autistic Society"
+    },
+    {
+     "title": "Tips for Relying on Routines and Rules",
+     "url": "https://www.cdc.gov/parenting-toddlers/structure-rules/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "WHO Caregiver Skills Training for families of children with developmental delays or disabilities",
+     "url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/who-caregivers-skills-training-for-families-of-children-with-developmental-delays-and-disorders",
+     "organization": "World Health Organization"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-g-first-then",
+   "type": "guide",
+   "category": "bt",
+   "topic": "bt_routines",
+   "title": {
+    "en": "\"First – then\" and simple choices",
+    "ur": "\"پہلے – پھر\" اور آسان انتخاب"
+   },
+   "summary": {
+    "en": "Two small tools help many children cooperate without pressure: showing what comes after a less-liked task, and offering a choice between two good options.",
+    "ur": "دو چھوٹے طریقے بہت سے بچوں کو دباؤ کے بغیر تعاون میں مدد دیتے ہیں: کم پسندیدہ کام کے بعد آنے والی چیز دکھانا، اور دو اچھے اختیارات میں سے انتخاب دینا۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines",
+    "communicate"
+   ],
+   "skills": [
+    "cooperation",
+    "requests"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Give your child a sense of control",
+      "Make tasks easier to start",
+      "Practise making requests and choices"
+     ],
+     "ur": [
+      "بچے کو اختیار کا احساس دینا",
+      "کام شروع کرنا آسان بنانا",
+      "مانگنے اور چننے کی مشق کرانا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Two pictures or two real objects",
+      "Something your child enjoys (a toy, song or snack)"
+     ],
+     "ur": [
+      "دو تصویریں یا دو اصل چیزیں",
+      "کوئی چیز جو بچے کو پسند ہو (کھلونا، گانا یا ہلکا ناشتہ)"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Say it short and clear: \"First shoes, then park.\" Show a picture or the real object for each.",
+      "Keep the \"then\" part something your child really enjoys, and follow through every time.",
+      "For choices, hold up two options your child is happy with: \"Red cup or blue cup?\"",
+      "Wait. Let your child choose by looking, reaching, pointing, saying a word or touching a picture.",
+      "Name what they chose: \"Blue cup!\" and give it straight away.",
+      "Praise the specific thing they did: \"You put your shoes on. Now the park!\""
+     ],
+     "ur": [
+      "مختصر اور واضح کہیں: \"پہلے جوتے، پھر پارک۔\" ہر ایک کے لیے تصویر یا اصل چیز دکھائیں۔",
+      "\"پھر\" والا حصہ ایسی چیز رکھیں جو بچے کو واقعی پسند ہو، اور ہر بار وعدہ پورا کریں۔",
+      "انتخاب کے لیے دو ایسی چیزیں دکھائیں جن سے بچہ خوش ہو: \"لال کپ یا نیلا کپ؟\"",
+      "انتظار کریں۔ بچے کو دیکھ کر، ہاتھ بڑھا کر، اشارہ کر کے، کوئی لفظ بول کر یا تصویر چھو کر چننے دیں۔",
+      "جو چنا اس کا نام لیں: \"نیلا کپ!\" اور فوراً دے دیں۔",
+      "جو کام کیا اس کی خاص طور پر تعریف کریں: \"آپ نے جوتے پہن لیے۔ اب پارک!\""
+     ]
+    },
+    "observe": {
+     "en": [
+      "How does your child show a choice: eyes, hands, sounds, words?",
+      "Do tasks start more easily with \"first – then\"?"
+     ],
+     "ur": [
+      "بچہ انتخاب کیسے ظاہر کرتا ہے: آنکھوں سے، ہاتھوں سے، آوازوں سے یا الفاظ سے؟",
+      "کیا \"پہلے – پھر\" سے کام آسانی سے شروع ہوتے ہیں؟"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Offer only two choices at first; more can be confusing.",
+      "If your child does not choose, gently model it: point and say \"This one?\" and give it.",
+      "Older children can choose the order of two tasks."
+     ],
+     "ur": [
+      "شروع میں صرف دو اختیار دیں؛ زیادہ اختیار الجھن پیدا کر سکتے ہیں۔",
+      "اگر بچہ نہ چنے تو نرمی سے کر کے دکھائیں: اشارہ کر کے کہیں \"یہ والا؟\" اور دے دیں۔",
+      "بڑے بچے دو کاموں کی ترتیب خود چن سکتے ہیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child has no clear way yet to let you know what they want, and this causes a lot of frustration.",
+      "You find yourself in daily struggles over most tasks."
+     ],
+     "ur": [
+      "بچے کے پاس ابھی اپنی خواہش بتانے کا کوئی واضح طریقہ نہیں، اور اس سے بہت زیادہ جھنجھلاہٹ ہوتی ہے۔",
+      "زیادہ تر کاموں پر روزانہ کھینچا تانی ہوتی ہے۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Never use the \"then\" part as a threat, and do not take away food, comfort or sleep.",
+    "ur": "\"پھر\" والے حصے کو کبھی دھمکی کے طور پر استعمال نہ کریں، اور کھانا، سکون یا نیند نہ چھینیں۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Relying on Routines and Rules",
+     "url": "https://www.cdc.gov/parenting-toddlers/structure-rules/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Positive Parenting Tips: Toddlers (2–3 years old)",
+     "url": "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-2-3-years.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Top Tips for Surviving Tantrums",
+     "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx",
+     "organization": "American Academy of Pediatrics (HealthyChildren.org)"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-g-transitions",
+   "type": "guide",
+   "category": "bt",
+   "topic": "bt_hard",
+   "title": {
+    "en": "Help your child move from one activity to the next",
+    "ur": "ایک کام سے دوسرے کام کی طرف جانے میں مدد"
+   },
+   "summary": {
+    "en": "Stopping something enjoyable is hard for most young children, and harder for some. A little warning and a clear signal can make changes gentler.",
+    "ur": "کسی پسندیدہ کام کو روکنا زیادہ تر چھوٹے بچوں کے لیے مشکل ہوتا ہے، اور کچھ کے لیے اور بھی زیادہ۔ تھوڑی سی پیشگی اطلاع اور واضح اشارہ تبدیلی کو نرم بنا سکتا ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "routines"
+   ],
+   "skills": [
+    "transitions",
+    "regulation"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Prepare your child before a change",
+      "Give a clear, consistent ending signal",
+      "Keep calm and connected during the switch"
+     ],
+     "ur": [
+      "تبدیلی سے پہلے بچے کو تیار کرنا",
+      "ختم ہونے کا واضح اور ایک جیسا اشارہ دینا",
+      "تبدیلی کے دوران پُرسکون اور جڑے رہنا"
+     ]
+    },
+    "need": {
+     "en": [
+      "A timer (phone, kitchen timer or sand timer), optional",
+      "A picture of the next activity",
+      "A favourite song or object to bring along, optional"
+     ],
+     "ur": [
+      "ٹائمر (فون، کچن ٹائمر یا ریت والی گھڑی)، اختیاری",
+      "اگلے کام کی تصویر",
+      "ساتھ لے جانے کے لیے پسندیدہ گانا یا چیز، اختیاری"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Give a warning before the change: \"Two more turns, then bath.\" Show the picture of what comes next.",
+      "Use a timer or count down so the ending is something your child can see or hear.",
+      "When time is up, say the same short phrase every time, like \"Finished. Now bath.\"",
+      "Help your child put the toy in a \"later\" box so they know it is not gone forever.",
+      "Bring a small comfort item or sing a song on the way to the next activity.",
+      "Notice and praise the moment: \"You came to the bath. Thank you!\""
+     ],
+     "ur": [
+      "تبدیلی سے پہلے بتا دیں: \"دو باریاں اور، پھر نہانا۔\" اگلے کام کی تصویر دکھائیں۔",
+      "ٹائمر یا الٹی گنتی استعمال کریں تاکہ ختم ہونے کا وقت بچہ دیکھ یا سن سکے۔",
+      "وقت ختم ہونے پر ہر بار ایک ہی مختصر جملہ کہیں، جیسے \"ختم۔ اب نہانا۔\"",
+      "بچے کو کھلونا \"بعد میں\" والے ڈبے میں رکھنے دیں تاکہ اسے پتا ہو کہ وہ ہمیشہ کے لیے نہیں گیا۔",
+      "اگلے کام کی طرف جاتے ہوئے کوئی چھوٹی تسلی والی چیز ساتھ رکھیں یا گانا گائیں۔",
+      "اس لمحے کو دیکھیں اور تعریف کریں: \"آپ نہانے آ گئے۔ شکریہ!\""
+     ]
+    },
+    "observe": {
+     "en": [
+      "Which changes are hardest, and at what time of day?",
+      "Does a warning, timer or picture help most?"
+     ],
+     "ur": [
+      "کون سی تبدیلیاں سب سے مشکل ہیں، اور دن کے کس وقت؟",
+      "پیشگی اطلاع، ٹائمر یا تصویر میں سے کیا سب سے زیادہ مدد کرتا ہے؟"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Some children find timers stressful; try a song or counting instead.",
+      "Allow extra time on busy or tiring days.",
+      "Let your child carry something from the old activity to the new one."
+     ],
+     "ur": [
+      "کچھ بچوں کو ٹائمر سے گھبراہٹ ہوتی ہے؛ اس کی جگہ گانا یا گنتی آزمائیں۔",
+      "مصروف یا تھکا دینے والے دنوں میں زیادہ وقت دیں۔",
+      "بچے کو پرانے کام سے کوئی چیز نئے کام تک ساتھ لے جانے دیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Changes often lead to long or very intense distress.",
+      "Your child or others are at risk of getting hurt during changes."
+     ],
+     "ur": [
+      "تبدیلی پر اکثر طویل یا بہت شدید پریشانی ہوتی ہے۔",
+      "تبدیلی کے دوران بچے یا دوسروں کو چوٹ لگنے کا خطرہ رہتا ہے۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "If your child becomes very upset, focus on keeping everyone safe first; teaching can wait until they are calm.",
+    "ur": "اگر بچہ بہت زیادہ پریشان ہو جائے تو پہلے سب کی حفاظت پر توجہ دیں؛ سکھانا اس کے پُرسکون ہونے تک انتظار کر سکتا ہے۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Relying on Routines and Rules",
+     "url": "https://www.cdc.gov/parenting-toddlers/structure-rules/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Meltdowns – a guide for all audiences",
+     "url": "https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences",
+     "organization": "National Autistic Society"
+    },
+    {
+     "title": "Top Tips for Surviving Tantrums",
+     "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx",
+     "organization": "American Academy of Pediatrics (HealthyChildren.org)"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-g-calm-support",
+   "type": "guide",
+   "category": "bt",
+   "topic": "bt_hard",
+   "title": {
+    "en": "Staying calm with your child in a meltdown",
+    "ur": "شدید بے چینی (میلٹ ڈاؤن) میں بچے کے ساتھ پُرسکون رہنا"
+   },
+   "summary": {
+    "en": "A meltdown is not naughtiness. It can happen when a child is overwhelmed by feelings, noise, tiredness or change. Your calm presence helps your child's body settle.",
+    "ur": "میلٹ ڈاؤن شرارت نہیں ہے۔ یہ اس وقت ہو سکتا ہے جب بچہ جذبات، شور، تھکن یا تبدیلی سے بہت زیادہ مغلوب ہو جائے۔ آپ کی پُرسکون موجودگی بچے کو سنبھلنے میں مدد دیتی ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "sensory",
+    "help"
+   ],
+   "skills": [
+    "regulation",
+    "safety"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Keep your child and others safe",
+      "Lower demands and stimulation",
+      "Reconnect and learn what may have caused it"
+     ],
+     "ur": [
+      "بچے اور دوسروں کو محفوظ رکھنا",
+      "مطالبات اور شور شرابہ کم کرنا",
+      "دوبارہ جڑنا اور سمجھنا کہ اس کی وجہ کیا ہو سکتی تھی"
+     ]
+    },
+    "need": {
+     "en": [
+      "A quieter space if possible",
+      "Comfort items your child likes (a blanket, soft toy, water)"
+     ],
+     "ur": [
+      "اگر ممکن ہو تو کوئی پُرسکون جگہ",
+      "بچے کی پسندیدہ تسلی والی چیزیں (کمبل، نرم کھلونا، پانی)"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Stay close and calm. Speak slowly and softly, or stay quiet. Fewer words are better.",
+      "Move away anything that could cause harm, and give your child space if they want it.",
+      "Reduce noise, bright light and people around, if you can.",
+      "Do not ask questions or give instructions until your child is calm.",
+      "Offer comfort the way your child likes it: some want a hug, others want you nearby but not touching.",
+      "Later, when everyone is calm, think about what happened just before. Hunger, tiredness, noise or a sudden change are common triggers."
+     ],
+     "ur": [
+      "قریب اور پُرسکون رہیں۔ آہستہ اور نرمی سے بولیں، یا خاموش رہیں۔ کم الفاظ بہتر ہیں۔",
+      "نقصان پہنچانے والی چیزیں ہٹا دیں، اور اگر بچہ چاہے تو اسے جگہ دیں۔",
+      "اگر ہو سکے تو شور، تیز روشنی اور آس پاس لوگوں کو کم کریں۔",
+      "بچے کے پُرسکون ہونے تک سوال یا ہدایات نہ دیں۔",
+      "جیسے بچے کو پسند ہو ویسے تسلی دیں: کچھ گلے لگنا چاہتے ہیں، کچھ چاہتے ہیں کہ آپ قریب رہیں لیکن چھوئیں نہیں۔",
+      "بعد میں، جب سب پُرسکون ہوں، سوچیں کہ اس سے ذرا پہلے کیا ہوا تھا۔ بھوک، تھکن، شور یا اچانک تبدیلی عام وجوہات ہیں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Early signs before a meltdown (covering ears, pacing, going quiet).",
+      "What helps your child recover fastest."
+     ],
+     "ur": [
+      "میلٹ ڈاؤن سے پہلے کی ابتدائی علامات (کان ڈھانپنا، ٹہلنا، خاموش ہو جانا)۔",
+      "کون سی چیز بچے کو سب سے جلدی سنبھلنے میں مدد دیتی ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Plan a \"calm corner\" at home with soft things your child chooses.",
+      "Carry ear defenders or a favourite item when going to busy places."
+     ],
+     "ur": [
+      "گھر میں ایک \"پُرسکون کونا\" بنائیں جس میں بچے کی چنی ہوئی نرم چیزیں ہوں۔",
+      "بھیڑ والی جگہوں پر جاتے وقت کان ڈھانپنے والے ہیڈ فون یا پسندیدہ چیز ساتھ رکھیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Meltdowns are frequent, very long, or include self-injury.",
+      "You are worried about your child's safety or your own wellbeing.",
+      "A psychologist, developmental paediatrician or therapist can help you understand triggers and make a plan."
+     ],
+     "ur": [
+      "میلٹ ڈاؤن بار بار ہوتے ہیں، بہت لمبے ہوتے ہیں، یا بچہ خود کو نقصان پہنچاتا ہے۔",
+      "آپ کو بچے کی حفاظت یا اپنی صحت کے بارے میں فکر ہے۔",
+      "ماہرِ نفسیات، ڈیولپمنٹل پیڈیاٹریشن یا تھراپسٹ وجوہات سمجھنے اور منصوبہ بنانے میں مدد کر سکتے ہیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Never hit, shout at, lock in, tie or hold down a child to stop a meltdown. If there is immediate danger, get urgent medical help.",
+    "ur": "میلٹ ڈاؤن روکنے کے لیے بچے کو کبھی ماریں، چیخیں، بند کریں، باندھیں یا زبردستی نہ دبائیں۔ اگر فوری خطرہ ہو تو ہنگامی طبی مدد لیں۔"
+   },
+   "sources": [
+    {
+     "title": "Meltdowns – a guide for all audiences",
+     "url": "https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences",
+     "organization": "National Autistic Society"
+    },
+    {
+     "title": "Top Tips for Surviving Tantrums",
+     "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx",
+     "organization": "American Academy of Pediatrics (HealthyChildren.org)"
+    },
+    {
+     "title": "Autism",
+     "url": "https://www.nhs.uk/conditions/autism/",
+     "organization": "NHS"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-g-follow-lead",
+   "type": "guide",
+   "category": "bt",
+   "topic": "bt_connect",
+   "title": {
+    "en": "Follow your child's lead in play",
+    "ur": "کھیل میں بچے کی پیروی کریں"
+   },
+   "summary": {
+    "en": "Joining in with what your child already enjoys is one of the simplest ways to share attention, take turns and enjoy time together.",
+    "ur": "بچہ جو پہلے سے پسند کرتا ہے اسی میں شامل ہو جانا، مل کر توجہ دینے، باری لینے اور ساتھ وقت گزارنے کا سب سے آسان طریقہ ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "play",
+    "communicate"
+   ],
+   "skills": [
+    "joint_attention",
+    "imitation",
+    "turn_taking"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Share attention on the same thing",
+      "Practise turn-taking and copying",
+      "Enjoy connection without pressure"
+     ],
+     "ur": [
+      "ایک ہی چیز پر مل کر توجہ دینا",
+      "باری لینے اور نقل کرنے کی مشق",
+      "دباؤ کے بغیر تعلق کا لطف لینا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Toys or objects your child already likes",
+      "10 minutes with phones and TV switched off"
+     ],
+     "ur": [
+      "وہ کھلونے یا چیزیں جو بچے کو پہلے سے پسند ہوں",
+      "فون اور ٹی وی بند کر کے 10 منٹ"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Get down to your child's level, face to face, so they can easily see you.",
+      "Watch what your child is doing for a moment before joining in.",
+      "Copy what they do: if they bang a spoon, bang a spoon too. If they line up cars, add a car to the line.",
+      "Leave pauses. Wait to see if your child looks, smiles, makes a sound or does something for you to copy again.",
+      "Add a small new idea now and then: a sound effect, a \"ready, steady…go!\", or a gentle turn.",
+      "Stop while it is still fun, and try again another day."
+     ],
+     "ur": [
+      "بچے کی سطح پر نیچے بیٹھیں، آمنے سامنے، تاکہ وہ آپ کو آسانی سے دیکھ سکے۔",
+      "شامل ہونے سے پہلے ایک لمحے کے لیے دیکھیں کہ بچہ کیا کر رہا ہے۔",
+      "اس کی نقل کریں: اگر وہ چمچ بجاتا ہے تو آپ بھی بجائیں۔ اگر وہ گاڑیاں قطار میں لگاتا ہے تو آپ بھی قطار میں ایک گاڑی لگا دیں۔",
+      "وقفے دیں۔ انتظار کریں کہ کیا بچہ دیکھتا ہے، مسکراتا ہے، کوئی آواز نکالتا ہے یا کچھ کرتا ہے جس کی آپ پھر نقل کریں۔",
+      "کبھی کبھی کوئی چھوٹا سا نیا خیال شامل کریں: کوئی آواز، \"ایک، دو، تین… چلو!\"، یا نرمی سے باری۔",
+      "جب تک مزہ آ رہا ہو تب ہی روک دیں، اور کسی اور دن پھر کوشش کریں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Moments when your child looks at you, or between you and the toy.",
+      "Any copying, sounds or smiles directed at you."
+     ],
+     "ur": [
+      "وہ لمحات جب بچہ آپ کی طرف دیکھے، یا آپ اور کھلونے کے درمیان دیکھے۔",
+      "کوئی نقل، آواز یا مسکراہٹ جو آپ کی طرف ہو۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "If your child moves away, give space and try again later.",
+      "Do not insist on eye contact; sharing the activity is what matters.",
+      "Use songs or movement games if toys are not interesting to your child."
+     ],
+     "ur": [
+      "اگر بچہ دور چلا جائے تو جگہ دیں اور بعد میں پھر کوشش کریں۔",
+      "آنکھوں میں دیکھنے پر زور نہ دیں؛ اہم بات مل کر کام کرنا ہے۔",
+      "اگر کھلونوں میں دلچسپی نہ ہو تو گانے یا حرکت والے کھیل آزمائیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child rarely shares interest with you by showing, pointing or looking by around 18 months.",
+      "Your child seems to lose interest in people or loses skills they had."
+     ],
+     "ur": [
+      "تقریباً 18 ماہ تک بچہ شاذ و نادر ہی دکھا کر، اشارہ کر کے یا دیکھ کر آپ کے ساتھ دلچسپی بانٹتا ہے۔",
+      "بچہ لوگوں میں دلچسپی کھوتا لگے یا پہلے سیکھی ہوئی مہارتیں کھو دے۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Check toys for small parts if your child is under 3 or still mouths objects.",
+    "ur": "اگر بچہ 3 سال سے کم ہے یا چیزیں منہ میں ڈالتا ہے تو کھلونوں میں چھوٹے پرزے چیک کریں۔"
+   },
+   "sources": [
+    {
+     "title": "WHO Caregiver Skills Training for families of children with developmental delays or disabilities",
+     "url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/who-caregivers-skills-training-for-families-of-children-with-developmental-delays-and-disorders",
+     "organization": "World Health Organization"
+    },
+    {
+     "title": "Tips for Parents and Educators",
+     "url": "https://www.hanen.org/information-tips/tips",
+     "organization": "The Hanen Centre"
+    },
+    {
+     "title": "Tips for Connecting and Communicating",
+     "url": "https://www.cdc.gov/parenting-toddlers/communication/index.html",
+     "organization": "CDC"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-g-praise",
+   "type": "guide",
+   "category": "bt",
+   "topic": "bt_routines",
+   "title": {
+    "en": "Notice and praise what goes well",
+    "ur": "جو اچھا ہو اسے دیکھیں اور سراہیں"
+   },
+   "summary": {
+    "en": "Children repeat what gets warm attention. Describing exactly what your child did well helps them understand what to do, and it builds confidence.",
+    "ur": "بچے وہ کام دہراتے ہیں جن پر انہیں پیار بھری توجہ ملے۔ بچے نے جو اچھا کیا اسے ٹھیک ٹھیک بیان کرنا انہیں سمجھاتا ہے کہ کیا کرنا ہے، اور اعتماد بڑھاتا ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "routines"
+   ],
+   "skills": [
+    "positive_reinforcement"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Give more attention to helpful behaviour",
+      "Use specific, warm praise",
+      "Strengthen your relationship"
+     ],
+     "ur": [
+      "مددگار رویے پر زیادہ توجہ دینا",
+      "واضح اور پیار بھری تعریف کرنا",
+      "اپنے رشتے کو مضبوط بنانا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Nothing special, just your attention"
+     ],
+     "ur": [
+      "کچھ خاص نہیں، صرف آپ کی توجہ"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Catch moments when things go well, even small ones: sitting for a meal, handing you a toy, waiting.",
+      "Say exactly what you liked: \"You put the cup on the table. Well done!\" rather than only \"Good boy/girl.\"",
+      "Praise straight away, with a warm voice and smile, a high-five, or whatever your child enjoys.",
+      "Aim to notice good moments much more often than you correct.",
+      "For children who do not enjoy praise words, use the reward they like: a favourite song, a tickle or extra play time."
+     ],
+     "ur": [
+      "ان لمحوں کو پکڑیں جب چیزیں اچھی ہوں، چاہے چھوٹی ہی ہوں: کھانے پر بیٹھنا، آپ کو کھلونا دینا، انتظار کرنا۔",
+      "ٹھیک ٹھیک بتائیں کہ آپ کو کیا اچھا لگا: صرف \"شاباش\" کے بجائے \"آپ نے کپ میز پر رکھ دیا۔ شاباش!\"",
+      "فوراً تعریف کریں، گرمجوش آواز اور مسکراہٹ کے ساتھ، تالی مار کر، یا جو بھی بچے کو پسند ہو۔",
+      "کوشش کریں کہ ٹوکنے سے کہیں زیادہ اچھے لمحات کو نوٹ کریں۔",
+      "جن بچوں کو تعریفی الفاظ اچھے نہیں لگتے ان کے لیے ان کا پسندیدہ انعام استعمال کریں: پسندیدہ گانا، گدگدی یا کھیل کا اضافی وقت۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Which kinds of praise or attention your child enjoys most.",
+      "Whether helpful behaviours happen more often over time."
+     ],
+     "ur": [
+      "بچے کو کس طرح کی تعریف یا توجہ سب سے زیادہ پسند ہے۔",
+      "کیا وقت کے ساتھ مددگار رویے زیادہ ہوتے ہیں۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Keep praise calm and quiet for children who find loud excitement overwhelming."
+     ],
+     "ur": [
+      "جن بچوں کو اونچی آواز کی خوشی زیادہ لگتی ہے ان کے لیے تعریف پُرسکون اور دھیمی رکھیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Behaviour is putting your child or family under heavy stress despite trying these ideas."
+     ],
+     "ur": [
+      "ان طریقوں کو آزمانے کے باوجود رویہ بچے یا گھر والوں پر بہت زیادہ دباؤ ڈال رہا ہے۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Avoid harsh punishment, smacking or shaming; they can increase fear and difficult behaviour.",
+    "ur": "سخت سزا، مارنے یا شرمندہ کرنے سے بچیں؛ ان سے خوف اور مشکل رویہ بڑھ سکتا ہے۔"
+   },
+   "sources": [
+    {
+     "title": "Positive Parenting Tips: Toddlers (2–3 years old)",
+     "url": "https://www.cdc.gov/child-development/positive-parenting-tips/toddlers-2-3-years.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Top Tips for Surviving Tantrums",
+     "url": "https://www.healthychildren.org/English/family-life/family-dynamics/communication-discipline/Pages/Temper-Tantrums.aspx",
+     "organization": "American Academy of Pediatrics (HealthyChildren.org)"
+    },
+    {
+     "title": "Child development",
+     "url": "https://www.unicef.org/parenting/child-development",
+     "organization": "UNICEF"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-g-hand-play",
+   "type": "guide",
+   "category": "ot",
+   "topic": "ot_hands",
+   "title": {
+    "en": "Hand-skill play with things at home",
+    "ur": "گھر کی چیزوں سے ہاتھوں کی مہارت کے کھیل"
+   },
+   "summary": {
+    "en": "Everyday objects make good fine motor play: picking up, posting, squeezing and stacking help little hands get stronger and more precise.",
+    "ur": "روزمرہ کی چیزیں ہاتھوں کی باریک مہارت کے لیے اچھا کھیل بن سکتی ہیں: اٹھانا، کسی سوراخ میں ڈالنا، دبانا اور اوپر تلے رکھنا چھوٹے ہاتھوں کو مضبوط اور زیادہ درست بناتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "play"
+   ],
+   "skills": [
+    "fine_motor",
+    "bilateral"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Build hand strength and control",
+      "Practise using both hands together",
+      "Enjoy play that prepares for drawing, eating and dressing"
+     ],
+     "ur": [
+      "ہاتھوں کی طاقت اور کنٹرول بڑھانا",
+      "دونوں ہاتھ مل کر استعمال کرنے کی مشق",
+      "ایسا کھیل جو ڈرائنگ، کھانے اور کپڑے پہننے کی تیاری کرائے"
+     ]
+    },
+    "need": {
+     "en": [
+      "Plastic cups or containers",
+      "An empty box or tin with a slot cut in the lid",
+      "Large pieces of food-safe dough, or wet cloth to squeeze",
+      "Large crayons and paper"
+     ],
+     "ur": [
+      "پلاسٹک کے کپ یا ڈبے",
+      "خالی ڈبہ یا ٹین جس کے ڈھکن میں ایک لمبا سوراخ ہو",
+      "کھانے کے لیے محفوظ آٹے کا بڑا پیڑا، یا نچوڑنے کے لیے گیلا کپڑا",
+      "موٹے کریون اور کاغذ"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Sit together at a table or on the floor with good support for your child's back and feet.",
+      "Stack cups into a tower, then knock it down together and build again.",
+      "Post large items (lids, cards, big bottle caps for older children) through a slot in a box lid.",
+      "Squeeze, roll and poke a ball of dough; press in fingers to make holes.",
+      "Scribble with big crayons. Copy each other's lines and circles.",
+      "Keep it short and playful; stop before your child gets tired or upset."
+     ],
+     "ur": [
+      "میز پر یا فرش پر ساتھ بیٹھیں، بچے کی کمر اور پاؤں کو اچھا سہارا ہو۔",
+      "کپوں سے مینار بنائیں، پھر مل کر گرائیں اور دوبارہ بنائیں۔",
+      "بڑی چیزیں (ڈھکن، کارڈ، بڑے بچوں کے لیے بوتل کے بڑے ڈھکن) ڈبے کے ڈھکن کے سوراخ میں ڈالیں۔",
+      "آٹے کے پیڑے کو دبائیں، بیلیں اور انگلی سے سوراخ بنائیں۔",
+      "موٹے کریون سے لکیریں کھینچیں۔ ایک دوسرے کی لکیروں اور گول دائروں کی نقل کریں۔",
+      "کھیل مختصر اور مزے دار رکھیں؛ بچے کے تھکنے یا پریشان ہونے سے پہلے روک دیں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Which hand your child reaches with, and whether both hands help each other.",
+      "How your child holds a crayon or picks up small things."
+     ],
+     "ur": [
+      "بچہ کس ہاتھ سے پکڑتا ہے، اور کیا دونوں ہاتھ ایک دوسرے کی مدد کرتے ہیں۔",
+      "بچہ کریون کیسے پکڑتا ہے یا چھوٹی چیزیں کیسے اٹھاتا ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Use bigger, lighter objects if gripping is hard.",
+      "Try standing at a low table or wall for drawing.",
+      "Older children can tear paper, use pegs, thread big beads or practise child-safe scissors."
+     ],
+     "ur": [
+      "اگر پکڑنا مشکل ہو تو بڑی اور ہلکی چیزیں استعمال کریں۔",
+      "ڈرائنگ کے لیے نیچی میز یا دیوار کے سامنے کھڑے ہو کر آزمائیں۔",
+      "بڑے بچے کاغذ پھاڑ سکتے ہیں، کپڑے کی چٹکیاں استعمال کر سکتے ہیں، بڑے موتی پرو سکتے ہیں یا بچوں کی محفوظ قینچی کی مشق کر سکتے ہیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child strongly prefers one hand before age 18 months, or one hand seems weaker.",
+      "Everyday hand tasks are much harder than for other children the same age.",
+      "An occupational therapist can check and suggest activities for your child."
+     ],
+     "ur": [
+      "18 ماہ کی عمر سے پہلے بچہ ایک ہاتھ کو بہت زیادہ ترجیح دیتا ہے، یا ایک ہاتھ کمزور لگتا ہے۔",
+      "روزمرہ ہاتھ کے کام اسی عمر کے دوسرے بچوں کے مقابلے میں بہت مشکل ہیں۔",
+      "آکیوپیشنل تھراپسٹ جانچ کر کے بچے کے لیے سرگرمیاں بتا سکتے ہیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Choking risk: for children under 3, or any child who mouths objects, only use items too big to fit in the mouth (bigger than a toilet-roll tube opening). Always supervise.",
+    "ur": "گلے میں پھنسنے کا خطرہ: 3 سال سے کم عمر بچوں یا چیزیں منہ میں ڈالنے والے بچوں کے لیے صرف وہ چیزیں استعمال کریں جو منہ میں نہ جا سکیں (ٹوائلٹ رول کی نلکی کے سوراخ سے بڑی)۔ ہمیشہ نگرانی کریں۔"
+   },
+   "sources": [
+    {
+     "title": "What Is Occupational Therapy?",
+     "url": "https://www.aota.org/about/what-is-ot",
+     "organization": "American Occupational Therapy Association"
+    },
+    {
+     "title": "Play and learning",
+     "url": "https://www.nhs.uk/baby/babys-development/play-and-learning/",
+     "organization": "NHS"
+    },
+    {
+     "title": "CDC's Developmental Milestones",
+     "url": "https://www.cdc.gov/act-early/milestones/index.html",
+     "organization": "CDC"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-g-dressing-chaining",
+   "type": "guide",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "Learning to dress, one step at a time",
+    "ur": "قدم بہ قدم کپڑے پہننا سیکھنا"
+   },
+   "summary": {
+    "en": "Dressing has many small steps. Helping with all but the last step, so your child finishes it, builds success and independence. Therapists call this \"backward chaining\".",
+    "ur": "کپڑے پہننے میں بہت سے چھوٹے قدم ہوتے ہیں۔ آخری قدم کے سوا سب میں مدد کرنا، تاکہ بچہ آخری قدم خود مکمل کرے، کامیابی اور خود انحصاری بڑھاتا ہے۔ تھراپسٹ اسے \"بیک ورڈ چیننگ\" کہتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines"
+   ],
+   "skills": [
+    "dressing",
+    "independence"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Break dressing into small steps",
+      "Let your child finish each task successfully",
+      "Build independence at your child's own pace"
+     ],
+     "ur": [
+      "کپڑے پہننے کو چھوٹے قدموں میں بانٹنا",
+      "بچے کو ہر کام کامیابی سے مکمل کرنے دینا",
+      "بچے کی اپنی رفتار سے خود انحصاری بڑھانا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Loose, easy clothes (elastic waist trousers, wide-neck tops)",
+      "A low seat or the floor to sit on"
+     ],
+     "ur": [
+      "ڈھیلے اور آسان کپڑے (لچکدار کمر والی شلوار یا پاجامہ، کھلے گلے والی قمیض)",
+      "بیٹھنے کے لیے نیچی چوکی یا فرش"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Choose one item to start, like taking off socks or pulling up trousers. Taking off is usually easier than putting on.",
+      "Do every step together except the last one. For trousers: you help with both legs and pull them to the knees.",
+      "Let your child do the last step: pulling them up to the waist. Praise them for finishing.",
+      "When that is easy, help a little less: let your child pull from the ankles, then put in one leg, and so on.",
+      "Sit down to dress so balance is easier.",
+      "Use the same order every day, and allow extra time when you are not in a hurry."
+     ],
+     "ur": [
+      "شروع کرنے کے لیے ایک کپڑا چنیں، جیسے موزے اتارنا یا پاجامہ اوپر کھینچنا۔ اتارنا عام طور پر پہننے سے آسان ہوتا ہے۔",
+      "آخری قدم کے سوا ہر قدم مل کر کریں۔ پاجامے کے لیے: آپ دونوں ٹانگیں ڈالنے میں مدد کریں اور گھٹنوں تک کھینچ دیں۔",
+      "آخری قدم بچے کو کرنے دیں: کمر تک کھینچنا۔ مکمل کرنے پر تعریف کریں۔",
+      "جب یہ آسان ہو جائے تو تھوڑی کم مدد کریں: بچے کو ٹخنوں سے کھینچنے دیں، پھر ایک ٹانگ ڈالنے دیں، اور اسی طرح آگے۔",
+      "کپڑے بیٹھ کر پہنائیں تاکہ توازن آسان رہے۔",
+      "ہر روز ایک ہی ترتیب رکھیں، اور جب جلدی نہ ہو تو زیادہ وقت دیں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Which steps your child can already do.",
+      "Whether your child tries to do more by themselves over time."
+     ],
+     "ur": [
+      "بچہ کون سے قدم پہلے سے کر سکتا ہے۔",
+      "کیا وقت کے ساتھ بچہ زیادہ کام خود کرنے کی کوشش کرتا ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Use a picture strip of each step.",
+      "Choose clothes without buttons or laces at first.",
+      "If certain fabrics or labels bother your child, cut out labels and choose soft clothing."
+     ],
+     "ur": [
+      "ہر قدم کی تصویری پٹی استعمال کریں۔",
+      "شروع میں بٹن یا تسمے کے بغیر کپڑے چنیں۔",
+      "اگر کچھ کپڑے یا لیبل بچے کو تنگ کرتے ہیں تو لیبل کاٹ دیں اور نرم کپڑے چنیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Dressing remains very difficult or distressing, or your child seems to have weakness or stiffness in arms or legs."
+     ],
+     "ur": [
+      "کپڑے پہننا بہت مشکل یا پریشان کن رہتا ہے، یا بچے کے بازوؤں یا ٹانگوں میں کمزوری یا اکڑاؤ لگتا ہے۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Supervise when standing on one leg; sitting down is safer for young children.",
+    "ur": "ایک ٹانگ پر کھڑے ہونے پر نگرانی کریں؛ چھوٹے بچوں کے لیے بیٹھنا زیادہ محفوظ ہے۔"
+   },
+   "sources": [
+    {
+     "title": "What Is Occupational Therapy?",
+     "url": "https://www.aota.org/about/what-is-ot",
+     "organization": "American Occupational Therapy Association"
+    },
+    {
+     "title": "CDC's Developmental Milestones",
+     "url": "https://www.cdc.gov/act-early/milestones/index.html",
+     "organization": "CDC"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-g-handwash-teeth",
+   "type": "guide",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "Handwashing and toothbrushing with picture steps",
+    "ur": "تصویری قدموں کے ساتھ ہاتھ دھونا اور دانت صاف کرنا"
+   },
+   "summary": {
+    "en": "Short picture steps by the sink, and doing it together, can make washing and brushing calmer and more independent.",
+    "ur": "سنک کے پاس تصویری قدم، اور مل کر کرنا، ہاتھ دھونے اور دانت صاف کرنے کو زیادہ پُرسکون اور خود مختار بنا سکتا ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines",
+    "sensory"
+   ],
+   "skills": [
+    "self_care",
+    "independence"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Learn the steps in order",
+      "Feel more comfortable with water, soap and brushing",
+      "Do more by themselves over time"
+     ],
+     "ur": [
+      "قدم ترتیب سے سیکھنا",
+      "پانی، صابن اور برش کے ساتھ زیادہ آرام محسوس کرنا",
+      "وقت کے ساتھ زیادہ کام خود کرنا"
+     ]
+    },
+    "need": {
+     "en": [
+      "A step stool",
+      "Mild soap and a small towel",
+      "A soft child toothbrush and a smear of fluoride toothpaste",
+      "Pictures of each step"
+     ],
+     "ur": [
+      "پاؤں رکھنے کی چوکی",
+      "ہلکا صابن اور چھوٹا تولیہ",
+      "بچوں کا نرم ٹوتھ برش اور تھوڑا سا فلورائیڈ ٹوتھ پیسٹ",
+      "ہر قدم کی تصویریں"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Put 4–5 pictures by the sink: water on, soap, rub, rinse, dry.",
+      "Do it side by side so your child can copy you. Sing a short song while rubbing hands.",
+      "Guide your child's hands gently from behind if needed, then help less over time.",
+      "For brushing, let your child hold the brush first, then you finish to make sure all teeth are cleaned.",
+      "Keep the order the same each time and praise each finished step."
+     ],
+     "ur": [
+      "سنک کے پاس 4–5 تصویریں لگائیں: نل کھولنا، صابن، ملنا، دھونا، خشک کرنا۔",
+      "ساتھ کھڑے ہو کر کریں تاکہ بچہ آپ کی نقل کر سکے۔ ہاتھ ملتے وقت چھوٹا سا گانا گائیں۔",
+      "اگر ضرورت ہو تو پیچھے سے بچے کے ہاتھوں کو نرمی سے رہنمائی دیں، پھر وقت کے ساتھ کم مدد کریں۔",
+      "دانت صاف کرنے کے لیے پہلے بچے کو برش پکڑنے دیں، پھر آپ مکمل کریں تاکہ سارے دانت صاف ہو جائیں۔",
+      "ہر بار ترتیب ایک جیسی رکھیں اور ہر مکمل قدم پر تعریف کریں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Which step is hardest or least liked (often the feel of water, taste of toothpaste, or the brush in the mouth)."
+     ],
+     "ur": [
+      "کون سا قدم سب سے مشکل یا کم پسند ہے (اکثر پانی کا احساس، ٹوتھ پیسٹ کا ذائقہ، یا منہ میں برش)۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Try a different water temperature, a milder-tasting toothpaste or a smaller brush head.",
+      "Let your child brush a doll's or your teeth first."
+     ],
+     "ur": [
+      "پانی کا درجہ حرارت بدل کر، ہلکے ذائقے والا ٹوتھ پیسٹ یا چھوٹے سر والا برش آزمائیں۔",
+      "پہلے بچے کو گڑیا کے یا آپ کے دانت صاف کرنے دیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child is very distressed by washing or brushing most days.",
+      "You see tooth decay or bleeding gums: see a dentist."
+     ],
+     "ur": [
+      "بچہ زیادہ تر دن نہانے دھونے یا برش کرنے سے بہت پریشان ہوتا ہے۔",
+      "آپ کو دانتوں میں کیڑا یا مسوڑھوں سے خون نظر آئے: دانتوں کے ڈاکٹر کو دکھائیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Check water temperature before use. Children under 3 need only a smear of toothpaste, and an adult should help with brushing.",
+    "ur": "استعمال سے پہلے پانی کا درجہ حرارت چیک کریں۔ 3 سال سے کم بچوں کو صرف ذرا سا ٹوتھ پیسٹ چاہیے، اور کسی بڑے کو برش کرنے میں مدد کرنی چاہیے۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Relying on Routines and Rules",
+     "url": "https://www.cdc.gov/parenting-toddlers/structure-rules/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Autism and sensory processing",
+     "url": "https://www.autism.org.uk/advice-and-guidance/about-autism/sensory-processing",
+     "organization": "National Autistic Society"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-g-sensory-home",
+   "type": "guide",
+   "category": "ot",
+   "topic": "ot_sensory",
+   "title": {
+    "en": "Notice your child's sensory likes and dislikes",
+    "ur": "بچے کی حسی پسند اور ناپسند کو سمجھیں"
+   },
+   "summary": {
+    "en": "Children differ in how they experience sound, touch, light, taste and movement. Noticing patterns helps you adapt everyday places so your child can take part more comfortably.",
+    "ur": "بچے آواز، لمس، روشنی، ذائقے اور حرکت کو مختلف طریقوں سے محسوس کرتے ہیں۔ ان کے انداز کو سمجھنا آپ کو روزمرہ جگہیں ایسے بدلنے میں مدد دیتا ہے کہ بچہ زیادہ آرام سے شامل ہو سکے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "sensory",
+    "feelings"
+   ],
+   "skills": [
+    "sensory",
+    "regulation"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Notice what your child seeks out or avoids",
+      "Make small changes at home",
+      "Recognise early signs of overload"
+     ],
+     "ur": [
+      "سمجھنا کہ بچہ کیا ڈھونڈتا ہے اور کس سے بچتا ہے",
+      "گھر میں چھوٹی تبدیلیاں کرنا",
+      "حد سے زیادہ دباؤ کی ابتدائی علامات پہچاننا"
+     ]
+    },
+    "need": {
+     "en": [
+      "A notebook or phone notes",
+      "Optional: ear defenders, a soft blanket, dimmable or softer light"
+     ],
+     "ur": [
+      "نوٹ بک یا فون میں نوٹس",
+      "اختیاری: کان ڈھانپنے والے ہیڈ فون، نرم کمبل، مدھم روشنی"
+     ]
+    },
+    "steps": {
+     "en": [
+      "For a week, write down moments your child seems uncomfortable (covering ears, avoiding certain clothes or foods) and moments they seem to enjoy (spinning, swinging, deep hugs).",
+      "Look for patterns: certain places, sounds, times of day or textures.",
+      "Make small changes: a quieter corner, softer light, a favourite blanket, warning before loud noises like the blender or pressure cooker.",
+      "Offer, never force, new sensory experiences. Let your child watch first, then touch with one finger if they want.",
+      "Build in movement breaks if your child enjoys movement."
+     ],
+     "ur": [
+      "ایک ہفتے تک وہ لمحات لکھیں جب بچہ بے چین لگے (کان ڈھانپنا، کچھ کپڑوں یا کھانوں سے بچنا) اور وہ لمحات جب وہ لطف لے (گھومنا، جھولنا، زور سے گلے لگنا)۔",
+      "انداز ڈھونڈیں: کچھ جگہیں، آوازیں، دن کے اوقات یا ساخت۔",
+      "چھوٹی تبدیلیاں کریں: پُرسکون کونا، مدھم روشنی، پسندیدہ کمبل، بلینڈر یا پریشر ککر جیسی تیز آوازوں سے پہلے بتا دینا۔",
+      "نئے حسی تجربات پیش کریں، کبھی زبردستی نہ کریں۔ بچے کو پہلے دیکھنے دیں، پھر اگر چاہے تو ایک انگلی سے چھونے دیں۔",
+      "اگر بچے کو حرکت پسند ہو تو بیچ بیچ میں حرکت کے وقفے رکھیں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Early signs of overload: covering ears, hiding, becoming very active or very quiet.",
+      "What helps your child feel settled."
+     ],
+     "ur": [
+      "حد سے زیادہ دباؤ کی ابتدائی علامات: کان ڈھانپنا، چھپنا، بہت زیادہ متحرک یا بہت خاموش ہو جانا۔",
+      "کیا چیز بچے کو پُرسکون محسوس کراتی ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Shorter visits to busy places, at quieter times.",
+      "Let your child keep a comfort item during visits."
+     ],
+     "ur": [
+      "بھیڑ والی جگہوں پر کم وقت کے لیے جائیں، اور کم رش کے اوقات میں۔",
+      "ملاقاتوں کے دوران بچے کو اپنی تسلی والی چیز رکھنے دیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Sensory differences make eating, sleeping, dressing or going out very difficult.",
+      "An occupational therapist can assess and suggest ways to support your child."
+     ],
+     "ur": [
+      "حسی فرق کی وجہ سے کھانا، سونا، کپڑے پہننا یا باہر جانا بہت مشکل ہو جاتا ہے۔",
+      "آکیوپیشنل تھراپسٹ جانچ کر کے بچے کی مدد کے طریقے بتا سکتے ہیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Do not use weighted vests or blankets, brushing programmes or tight wrapping without guidance from a qualified therapist. Never force a child to touch, taste or stay in something that distresses them.",
+    "ur": "مستند تھراپسٹ کی رہنمائی کے بغیر وزن والی جیکٹ یا کمبل، برشنگ پروگرام یا کس کر لپیٹنا استعمال نہ کریں۔ کسی بچے کو کبھی ایسی چیز چھونے، چکھنے یا اس میں رہنے پر مجبور نہ کریں جو اسے پریشان کرے۔"
+   },
+   "sources": [
+    {
+     "title": "Autism and sensory processing",
+     "url": "https://www.autism.org.uk/advice-and-guidance/about-autism/sensory-processing",
+     "organization": "National Autistic Society"
+    },
+    {
+     "title": "What Is Occupational Therapy?",
+     "url": "https://www.aota.org/about/what-is-ot",
+     "organization": "American Occupational Therapy Association"
+    },
+    {
+     "title": "Meltdowns – a guide for all audiences",
+     "url": "https://www.autism.org.uk/advice-and-guidance/topics/behaviour/meltdowns/all-audiences",
+     "organization": "National Autistic Society"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-g-movement",
+   "type": "guide",
+   "category": "ot",
+   "topic": "ot_move",
+   "title": {
+    "en": "Movement games for indoors",
+    "ur": "گھر کے اندر حرکت والے کھیل"
+   },
+   "summary": {
+    "en": "Simple movement games build balance, coordination and body awareness, and they are a good way to release energy on days you cannot go out.",
+    "ur": "سادہ حرکت والے کھیل توازن، ہم آہنگی اور جسم کی سمجھ بڑھاتے ہیں، اور ان دنوں توانائی نکالنے کا اچھا طریقہ ہیں جب باہر نہ جا سکیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "play"
+   ],
+   "skills": [
+    "gross_motor",
+    "balance",
+    "body_awareness"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Practise balance and coordination",
+      "Learn body-part and position words",
+      "Have fun moving together"
+     ],
+     "ur": [
+      "توازن اور ہم آہنگی کی مشق",
+      "جسم کے حصوں اور جگہ بتانے والے الفاظ سیکھنا",
+      "مل کر حرکت کا مزہ لینا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Cushions or pillows",
+      "A rolled towel or tape line on the floor",
+      "A soft ball"
+     ],
+     "ur": [
+      "کشن یا تکیے",
+      "فرش پر لپیٹا ہوا تولیہ یا ٹیپ کی لکیر",
+      "نرم گیند"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Make a cushion path and walk, crawl or step across it together.",
+      "Walk along a line on the floor, forwards, then sideways.",
+      "Play \"copy me\": stretch tall, crouch small, stand on one foot, touch your nose or knees.",
+      "Roll or gently throw a soft ball back and forth, sitting then standing.",
+      "Finish with a calm activity such as lying down and breathing slowly together."
+     ],
+     "ur": [
+      "کشنوں کا راستہ بنائیں اور مل کر اس پر چلیں، رینگیں یا قدم رکھیں۔",
+      "فرش پر بنی لکیر پر چلیں، پہلے آگے، پھر سائیڈ پر۔",
+      "\"میری نقل کرو\" کھیلیں: لمبے ہو جاؤ، چھوٹے ہو جاؤ، ایک پاؤں پر کھڑے ہو، ناک یا گھٹنے کو چھوؤ۔",
+      "نرم گیند کو آگے پیچھے لڑھکائیں یا آہستہ سے پھینکیں، پہلے بیٹھ کر پھر کھڑے ہو کر۔",
+      "آخر میں کوئی پُرسکون سرگرمی کریں جیسے لیٹ کر مل کر آہستہ سانس لینا۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "How steady your child is, and whether one side seems different from the other.",
+      "Which movements your child enjoys or avoids."
+     ],
+     "ur": [
+      "بچہ کتنا مستحکم ہے، اور کیا ایک طرف دوسری طرف سے مختلف لگتی ہے۔",
+      "بچے کو کون سی حرکتیں پسند ہیں یا وہ کن سے بچتا ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Hold hands for balance at first.",
+      "Make the path shorter or wider for younger children."
+     ],
+     "ur": [
+      "شروع میں توازن کے لیے ہاتھ پکڑیں۔",
+      "چھوٹے بچوں کے لیے راستہ چھوٹا یا چوڑا رکھیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child is not walking by 18 months, often falls much more than other children, or loses movement skills.",
+      "A doctor, physiotherapist or occupational therapist can check."
+     ],
+     "ur": [
+      "بچہ 18 ماہ تک نہیں چلتا، دوسرے بچوں سے کہیں زیادہ گرتا ہے، یا حرکت کی مہارتیں کھو دیتا ہے۔",
+      "ڈاکٹر، فزیوتھراپسٹ یا آکیوپیشنل تھراپسٹ جانچ کر سکتے ہیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Clear the space of sharp corners and hard objects, use soft balls only, and stay close. Never spin, swing or throw a child forcefully.",
+    "ur": "جگہ سے نوکیلے کونے اور سخت چیزیں ہٹا دیں، صرف نرم گیند استعمال کریں، اور قریب رہیں۔ بچے کو کبھی زور سے نہ گھمائیں، نہ جھلائیں اور نہ اچھالیں۔"
+   },
+   "sources": [
+    {
+     "title": "CDC's Developmental Milestones",
+     "url": "https://www.cdc.gov/act-early/milestones/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Play and learning",
+     "url": "https://www.nhs.uk/baby/babys-development/play-and-learning/",
+     "organization": "NHS"
+    },
+    {
+     "title": "What Is Occupational Therapy?",
+     "url": "https://www.aota.org/about/what-is-ot",
+     "organization": "American Occupational Therapy Association"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-g-watch-wait",
+   "type": "guide",
+   "category": "st",
+   "topic": "st_early",
+   "title": {
+    "en": "Watch, wait and respond",
+    "ur": "دیکھیں، انتظار کریں اور جواب دیں"
+   },
+   "summary": {
+    "en": "Children communicate long before they talk: with looks, sounds, gestures and actions. Noticing these and responding warmly shows your child that communicating works.",
+    "ur": "بچے بولنے سے بہت پہلے بات چیت کرتے ہیں: نظروں، آوازوں، اشاروں اور حرکتوں سے۔ ان کو پہچاننا اور پیار سے جواب دینا بچے کو دکھاتا ہے کہ بات چیت کام کرتی ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [
+    "responsive_communication",
+    "turn_taking"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Notice all the ways your child communicates",
+      "Give your child time to start",
+      "Respond so your child wants to communicate again"
+     ],
+     "ur": [
+      "ان تمام طریقوں کو پہچاننا جن سے بچہ بات کرتا ہے",
+      "بچے کو پہل کرنے کا وقت دینا",
+      "ایسا جواب دینا کہ بچہ دوبارہ بات کرنا چاہے"
+     ]
+    },
+    "need": {
+     "en": [
+      "A quiet moment together, during play, meals or bath time"
+     ],
+     "ur": [
+      "ساتھ ایک پُرسکون لمحہ، کھیل، کھانے یا نہانے کے وقت"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Get face to face and watch what your child is interested in.",
+      "Wait quietly for a few seconds, longer than feels natural. Count to 10 in your head.",
+      "Notice any signal: a look, a sound, reaching, pointing, pulling you, or a word.",
+      "Respond as if it means something: copy the sound, name what they want (\"Ball!\"), or give it.",
+      "Keep your words short and simple, and add a gesture.",
+      "Take turns back and forth for as long as your child enjoys it."
+     ],
+     "ur": [
+      "آمنے سامنے ہوں اور دیکھیں کہ بچے کی دلچسپی کس چیز میں ہے۔",
+      "چند سیکنڈ خاموشی سے انتظار کریں، جتنا عام لگتا ہے اس سے زیادہ۔ دل میں 10 تک گنیں۔",
+      "کسی بھی اشارے کو پہچانیں: نظر، آواز، ہاتھ بڑھانا، انگلی سے اشارہ، آپ کو کھینچنا، یا کوئی لفظ۔",
+      "ایسے جواب دیں جیسے اس کا کوئی مطلب ہو: آواز کی نقل کریں، جو چاہیے اس کا نام لیں (\"گیند!\")، یا دے دیں۔",
+      "الفاظ مختصر اور سادہ رکھیں، اور ساتھ اشارہ کریں۔",
+      "جب تک بچہ لطف لے، آگے پیچھے باریاں لیتے رہیں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "How your child gets your attention.",
+      "Whether waiting gives your child more chances to start."
+     ],
+     "ur": [
+      "بچہ آپ کی توجہ کیسے حاصل کرتا ہے۔",
+      "کیا انتظار کرنے سے بچے کو پہل کرنے کے زیادہ موقع ملتے ہیں۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "If your child does not respond, model it yourself and give the item anyway; never withhold to force a word.",
+      "Use your home language: whatever language you speak most comfortably is best."
+     ],
+     "ur": [
+      "اگر بچہ جواب نہ دے تو خود کر کے دکھائیں اور چیز پھر بھی دے دیں؛ لفظ بلوانے کے لیے کبھی چیز نہ روکیں۔",
+      "اپنی گھر کی زبان استعمال کریں: جو زبان آپ سب سے آرام سے بولتے ہیں وہی بہترین ہے۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child is not babbling by 12 months, not pointing or using gestures by 12–15 months, or has few words by 18–24 months.",
+      "Your child loses words or skills they had.",
+      "Ask for a hearing test as well as a speech and language assessment."
+     ],
+     "ur": [
+      "12 ماہ تک بچہ غوں غاں نہیں کرتا، 12–15 ماہ تک انگلی سے اشارہ یا اشارے نہیں کرتا، یا 18–24 ماہ تک بہت کم الفاظ بولتا ہے۔",
+      "بچہ پہلے بولے گئے الفاظ یا مہارتیں کھو دیتا ہے۔",
+      "اسپیچ اور لینگویج کی جانچ کے ساتھ سماعت کا ٹیسٹ بھی کروائیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Do not pressure your child to repeat words or hold back things they need until they speak.",
+    "ur": "بچے پر الفاظ دہرانے کا دباؤ نہ ڈالیں، اور بولنے تک ضرورت کی چیزیں نہ روکیں۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Parents and Educators",
+     "url": "https://www.hanen.org/information-tips/tips",
+     "organization": "The Hanen Centre"
+    },
+    {
+     "title": "Tips for Connecting and Communicating",
+     "url": "https://www.cdc.gov/parenting-toddlers/communication/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "WHO Caregiver Skills Training for families of children with developmental delays or disabilities",
+     "url": "https://www.who.int/teams/mental-health-and-substance-use/treatment-care/who-caregivers-skills-training-for-families-of-children-with-developmental-delays-and-disorders",
+     "organization": "World Health Organization"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-g-name-expand",
+   "type": "guide",
+   "category": "st",
+   "topic": "st_words",
+   "title": {
+    "en": "Name it, then add one word",
+    "ur": "نام بتائیں، پھر ایک لفظ بڑھائیں"
+   },
+   "summary": {
+    "en": "Daily routines repeat many times, which makes them perfect for learning words. Name what your child is looking at, and when they use a word, add one more.",
+    "ur": "روزمرہ کے معمول بار بار دہرائے جاتے ہیں، اس لیے یہ الفاظ سیکھنے کے لیے بہترین ہیں۔ بچہ جس چیز کو دیکھ رہا ہو اس کا نام لیں، اور جب وہ کوئی لفظ بولے تو ایک لفظ اور جوڑ دیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "routines"
+   ],
+   "skills": [
+    "vocabulary",
+    "receptive_language",
+    "expressive_language"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Hear useful words many times in real situations",
+      "Build from one word to two",
+      "Understand everyday words and simple instructions"
+     ],
+     "ur": [
+      "حقیقی حالات میں کام کے الفاظ کئی بار سننا",
+      "ایک لفظ سے دو الفاظ تک بڑھنا",
+      "روزمرہ الفاظ اور سادہ ہدایات سمجھنا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Everyday routines: meals, bath, dressing, going out"
+     ],
+     "ur": [
+      "روزمرہ کے معمول: کھانا، نہانا، کپڑے پہننا، باہر جانا"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Pick a few useful words for each routine, such as water, cup, more, all done (پانی، کپ، اور، ختم).",
+      "Say the word as your child sees or touches the thing: \"Cup.\"",
+      "Talk about what is happening in short phrases: \"Wash hands. Hands wet.\"",
+      "When your child says or signs a word, add one: child says \"car\", you say \"Big car!\" or \"Car go!\"",
+      "If your child says a word unclearly, say it back clearly without asking them to repeat it.",
+      "Give simple instructions with a gesture: \"Give me the spoon\" while holding out your hand."
+     ],
+     "ur": [
+      "ہر معمول کے لیے چند کام کے الفاظ چنیں، جیسے پانی، کپ، اور، ختم۔",
+      "جب بچہ چیز کو دیکھے یا چھوئے تو لفظ بولیں: \"کپ۔\"",
+      "جو ہو رہا ہے اس کے بارے میں مختصر جملوں میں بات کریں: \"ہاتھ دھوؤ۔ ہاتھ گیلے۔\"",
+      "جب بچہ کوئی لفظ بولے یا اشارہ کرے تو ایک لفظ جوڑ دیں: بچہ کہے \"گاڑی\"، آپ کہیں \"بڑی گاڑی!\" یا \"گاڑی چلی!\"",
+      "اگر بچہ لفظ صاف نہ بولے تو اسے دہرانے کو کہے بغیر خود صاف بول دیں۔",
+      "اشارے کے ساتھ سادہ ہدایات دیں: ہاتھ آگے کر کے \"چمچ مجھے دو\"۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "New words or signs your child understands or uses.",
+      "Whether your child follows simple instructions with or without gestures."
+     ],
+     "ur": [
+      "نئے الفاظ یا اشارے جو بچہ سمجھتا یا استعمال کرتا ہے۔",
+      "کیا بچہ اشاروں کے ساتھ یا ان کے بغیر سادہ ہدایات پر عمل کرتا ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Use the language(s) your family speaks; learning two languages does not cause speech delay.",
+      "Add signs or pictures for key words."
+     ],
+     "ur": [
+      "وہ زبان یا زبانیں استعمال کریں جو آپ کا گھرانہ بولتا ہے؛ دو زبانیں سیکھنے سے بولنے میں تاخیر نہیں ہوتی۔",
+      "اہم الفاظ کے لیے اشارے یا تصویریں شامل کریں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "By 2 years your child uses fewer than about 50 words or does not join two words.",
+      "Your child does not seem to understand simple words or instructions."
+     ],
+     "ur": [
+      "2 سال کی عمر تک بچہ تقریباً 50 سے کم الفاظ استعمال کرتا ہے یا دو الفاظ نہیں جوڑتا۔",
+      "بچہ سادہ الفاظ یا ہدایات سمجھتا نہیں لگتا۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Keep it relaxed; this is talking together, not testing.",
+    "ur": "ماحول ہلکا پھلکا رکھیں؛ یہ مل کر بات کرنا ہے، امتحان نہیں۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Connecting and Communicating",
+     "url": "https://www.cdc.gov/parenting-toddlers/communication/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Speech and Language Developmental Milestones",
+     "url": "https://www.nidcd.nih.gov/health/speech-and-language",
+     "organization": "NIDCD (US National Institutes of Health)"
+    },
+    {
+     "title": "Supporting Language Development in Young Children with Language Delay",
+     "url": "https://www.hanen.org/information-tips/language-delay",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-g-choices",
+   "type": "guide",
+   "category": "st",
+   "topic": "st_words",
+   "title": {
+    "en": "Offer choices to encourage requests",
+    "ur": "انتخاب دے کر مانگنے کی حوصلہ افزائی کریں"
+   },
+   "summary": {
+    "en": "Holding up two things and waiting gives your child a reason and a chance to communicate, by looking, pointing, signing, using a picture or saying a word.",
+    "ur": "دو چیزیں دکھا کر انتظار کرنا بچے کو بات کرنے کی وجہ اور موقع دیتا ہے، دیکھ کر، اشارہ کر کے، تصویر کے ذریعے یا لفظ بول کر۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [
+    "requests",
+    "expressive_language"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Create everyday chances to make requests",
+      "Accept every way of choosing",
+      "Model the words for each choice"
+     ],
+     "ur": [
+      "روزانہ مانگنے کے مواقع پیدا کرنا",
+      "انتخاب کا ہر طریقہ قبول کرنا",
+      "ہر انتخاب کے الفاظ بول کر دکھانا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Two snacks, toys or activities your child likes"
+     ],
+     "ur": [
+      "دو ہلکے ناشتے، کھلونے یا سرگرمیاں جو بچے کو پسند ہوں"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Hold one item in each hand at your child's eye level.",
+      "Name both: \"Banana or biscuit?\"",
+      "Wait and watch for any choice: looking, reaching, pointing, a sound, a sign or a word.",
+      "Name the chosen item (\"Biscuit!\") and give it right away.",
+      "Try this in many routines: which cup, which song, which book, which shirt."
+     ],
+     "ur": [
+      "ہر ہاتھ میں ایک چیز بچے کی آنکھوں کی سطح پر رکھیں۔",
+      "دونوں کا نام لیں: \"کیلا یا بسکٹ؟\"",
+      "انتظار کریں اور کسی بھی انتخاب کو دیکھیں: نظر، ہاتھ بڑھانا، اشارہ، آواز، نشانی یا لفظ۔",
+      "چنی ہوئی چیز کا نام لیں (\"بسکٹ!\") اور فوراً دے دیں۔",
+      "یہ بہت سے معمولات میں آزمائیں: کون سا کپ، کون سا گانا، کون سی کتاب، کون سی قمیض۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "The way your child chooses most often.",
+      "Whether your child starts to ask for things without being offered."
+     ],
+     "ur": [
+      "بچہ عام طور پر کس طریقے سے چنتا ہے۔",
+      "کیا بچہ پیشکش کے بغیر خود چیزیں مانگنا شروع کرتا ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Use pictures of the two choices if your child understands pictures.",
+      "For older children, offer choices about activities or places."
+     ],
+     "ur": [
+      "اگر بچہ تصویریں سمجھتا ہے تو دونوں اختیارات کی تصویریں استعمال کریں۔",
+      "بڑے بچوں کو سرگرمیوں یا جگہوں کے بارے میں انتخاب دیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child has no reliable way to request things by about 18 months."
+     ],
+     "ur": [
+      "تقریباً 18 ماہ تک بچے کے پاس چیزیں مانگنے کا کوئی بھروسے مند طریقہ نہیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Always give the chosen item; do not make your child say a word first.",
+    "ur": "چنی ہوئی چیز ہمیشہ دیں؛ پہلے لفظ بلوانے کی شرط نہ رکھیں۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Parents and Educators",
+     "url": "https://www.hanen.org/information-tips/tips",
+     "organization": "The Hanen Centre"
+    },
+    {
+     "title": "What is AAC?",
+     "url": "https://www.assistiveware.com/learn-aac/what-is-aac",
+     "organization": "AssistiveWare"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-g-books-songs",
+   "type": "guide",
+   "category": "st",
+   "topic": "st_play",
+   "title": {
+    "en": "Books and songs with pauses",
+    "ur": "وقفوں والی کتابیں اور گیت"
+   },
+   "summary": {
+    "en": "Shared picture books and familiar songs are full of repetition. Pausing before a known word or action invites your child to join in their own way.",
+    "ur": "مل کر تصویری کتابیں دیکھنا اور جانے پہچانے گیت بار بار کی تکرار سے بھرے ہوتے ہیں۔ کسی جانے پہچانے لفظ یا حرکت سے پہلے رکنا بچے کو اپنے انداز میں شامل ہونے کی دعوت دیتا ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "play"
+   ],
+   "skills": [
+    "listening",
+    "joint_attention",
+    "vocabulary"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Enjoy books and songs together",
+      "Encourage joining in with sounds, actions or words",
+      "Build listening and understanding"
+     ],
+     "ur": [
+      "مل کر کتابوں اور گیتوں کا لطف لینا",
+      "آوازوں، حرکتوں یا الفاظ سے شامل ہونے کی حوصلہ افزائی",
+      "سننے اور سمجھنے کی صلاحیت بڑھانا"
+     ]
+    },
+    "need": {
+     "en": [
+      "A picture book with simple, clear pictures (any language)",
+      "A few favourite rhymes, lullabies or action songs"
+     ],
+     "ur": [
+      "سادہ اور واضح تصویروں والی کتاب (کسی بھی زبان میں)",
+      "چند پسندیدہ نظمیں، لوریاں یا حرکت والے گیت"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Let your child choose the book and turn the pages; you do not have to read every word.",
+      "Point to pictures and name them, and make sounds: \"Cow. Moo!\"",
+      "Sing the same songs often, with the same actions.",
+      "After a few times, pause before the last word or action and wait expectantly.",
+      "Welcome any response: a look, a movement, a sound or a word. Then finish the line together."
+     ],
+     "ur": [
+      "کتاب بچے کو چننے دیں اور صفحے پلٹنے دیں؛ ہر لفظ پڑھنا ضروری نہیں۔",
+      "تصویروں کی طرف اشارہ کر کے ان کے نام لیں، اور آوازیں نکالیں: \"گائے۔ ماں!\"",
+      "ایک ہی گیت بار بار گائیں، ایک جیسی حرکتوں کے ساتھ۔",
+      "چند بار کے بعد آخری لفظ یا حرکت سے پہلے رک جائیں اور امید سے انتظار کریں۔",
+      "ہر ردِعمل کا خیرمقدم کریں: نظر، حرکت، آواز یا لفظ۔ پھر مل کر سطر پوری کریں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Favourite pictures, songs and parts your child anticipates.",
+      "Any actions or sounds your child adds."
+     ],
+     "ur": [
+      "پسندیدہ تصویریں، گیت اور وہ حصے جن کا بچہ انتظار کرتا ہے۔",
+      "کوئی حرکت یا آواز جو بچہ خود شامل کرے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Use photo albums of family members if books are not interesting yet.",
+      "Keep sessions very short for young toddlers."
+     ],
+     "ur": [
+      "اگر ابھی کتابوں میں دلچسپی نہ ہو تو گھر والوں کی تصویروں کا البم استعمال کریں۔",
+      "چھوٹے بچوں کے لیے وقت بہت مختصر رکھیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child shows little interest in sounds or voices, or does not respond to their name: ask for a hearing check."
+     ],
+     "ur": [
+      "بچہ آوازوں میں بہت کم دلچسپی لیتا ہے، یا اپنے نام پر جواب نہیں دیتا: سماعت کی جانچ کروائیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "Use board books with young children, and keep screen time low; talking and singing together matter more than videos.",
+    "ur": "چھوٹے بچوں کے ساتھ موٹے صفحوں والی کتابیں استعمال کریں، اور اسکرین کا وقت کم رکھیں؛ مل کر بات کرنا اور گانا ویڈیوز سے زیادہ اہم ہے۔"
+   },
+   "sources": [
+    {
+     "title": "Tips for Connecting and Communicating",
+     "url": "https://www.cdc.gov/parenting-toddlers/communication/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Child development",
+     "url": "https://www.unicef.org/parenting/child-development",
+     "organization": "UNICEF"
+    },
+    {
+     "title": "Tips for Parents and Educators",
+     "url": "https://www.hanen.org/information-tips/tips",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-g-choice-board",
+   "type": "guide",
+   "category": "st",
+   "topic": "st_aac",
+   "title": {
+    "en": "Make a simple picture choice board",
+    "ur": "ایک سادہ تصویری انتخاب بورڈ بنائیں"
+   },
+   "summary": {
+    "en": "Pictures give children another way to say what they want. Using pictures does not stop speech from developing, and it can reduce frustration.",
+    "ur": "تصویریں بچوں کو اپنی خواہش بتانے کا ایک اور طریقہ دیتی ہیں۔ تصویروں کا استعمال بولنے کی صلاحیت کو نہیں روکتا، اور جھنجھلاہٹ کم کر سکتا ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [
+    "aac",
+    "requests"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Give your child a way to make requests without speech",
+      "Model using pictures yourself",
+      "Reduce frustration"
+     ],
+     "ur": [
+      "بچے کو بولے بغیر مانگنے کا طریقہ دینا",
+      "خود تصویریں استعمال کر کے دکھانا",
+      "جھنجھلاہٹ کم کرنا"
+     ]
+    },
+    "need": {
+     "en": [
+      "Photos or clear drawings of 2–4 favourite things",
+      "Card and tape, or a plastic sleeve"
+     ],
+     "ur": [
+      "2–4 پسندیدہ چیزوں کی تصویریں یا واضح ڈرائنگ",
+      "گتّا اور ٹیپ، یا پلاسٹک کا کور"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Choose 2–4 things your child asks for often: water, a snack, a toy, going outside.",
+      "Stick the pictures on a card. Keep the card where your child usually wants those things.",
+      "Model it: point to the picture as you say the word, \"Water,\" then give water.",
+      "When your child touches or hands you a picture, respond straight away as if they said the word.",
+      "Add new pictures slowly, as your child starts using the first ones."
+     ],
+     "ur": [
+      "2–4 ایسی چیزیں چنیں جو بچہ اکثر مانگتا ہے: پانی، ناشتہ، کھلونا، باہر جانا۔",
+      "تصویریں گتّے پر چپکا دیں۔ گتّا وہاں رکھیں جہاں بچے کو عموماً ان چیزوں کی ضرورت ہوتی ہے۔",
+      "کر کے دکھائیں: لفظ بولتے ہوئے تصویر کی طرف اشارہ کریں، \"پانی\"، پھر پانی دیں۔",
+      "جب بچہ کوئی تصویر چھوئے یا آپ کو دے تو فوراً ایسے جواب دیں جیسے اس نے لفظ بولا ہو۔",
+      "جیسے جیسے بچہ پہلی تصویریں استعمال کرنے لگے، آہستہ آہستہ نئی تصویریں شامل کریں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Which pictures your child uses.",
+      "Whether frustration around requests reduces."
+     ],
+     "ur": [
+      "بچہ کون سی تصویریں استعمال کرتا ہے۔",
+      "کیا مانگنے کے وقت کی جھنجھلاہٹ کم ہوتی ہے۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "Use real objects or parts of packaging if photos are not yet meaningful.",
+      "A speech and language therapist can help choose a fuller AAC system, including apps or devices."
+     ],
+     "ur": [
+      "اگر ابھی تصویریں سمجھ نہیں آتیں تو اصل چیزیں یا پیکنگ کے ٹکڑے استعمال کریں۔",
+      "اسپیچ اور لینگویج تھراپسٹ مکمل AAC نظام چننے میں مدد کر سکتے ہیں، بشمول ایپس یا آلات۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Your child is minimally speaking or nonspeaking, or communication is a daily struggle: ask for a speech and language therapy assessment."
+     ],
+     "ur": [
+      "بچہ بہت کم بولتا ہے یا بالکل نہیں بولتا، یا بات چیت روزانہ کی مشکل ہے: اسپیچ اور لینگویج تھراپی کی جانچ کروائیں۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "AAC is for any child who needs it, at any age; there is no need to wait until speech \"fails\".",
+    "ur": "AAC ہر اس بچے کے لیے ہے جسے اس کی ضرورت ہو، کسی بھی عمر میں؛ بولنے کے \"ناکام\" ہونے کا انتظار کرنے کی ضرورت نہیں۔"
+   },
+   "sources": [
+    {
+     "title": "What is AAC?",
+     "url": "https://www.assistiveware.com/learn-aac/what-is-aac",
+     "organization": "AssistiveWare"
+    },
+    {
+     "title": "Autism and communication",
+     "url": "https://www.autism.org.uk/advice-and-guidance/about-autism/autism-and-communication",
+     "organization": "National Autistic Society"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-g-when-help",
+   "type": "guide",
+   "category": "st",
+   "topic": "st_differences",
+   "title": {
+    "en": "Is it a delay? When to ask for help",
+    "ur": "کیا یہ تاخیر ہے؟ کب مدد لیں"
+   },
+   "summary": {
+    "en": "Children learn to talk at different speeds, but some signs mean it is worth getting a check. Acting early is never wrong, and a hearing test is an important first step.",
+    "ur": "بچے مختلف رفتار سے بولنا سیکھتے ہیں، لیکن کچھ علامات کا مطلب ہے کہ جانچ کروانا مناسب ہے۔ جلد قدم اٹھانا کبھی غلط نہیں، اور سماعت کا ٹیسٹ ایک اہم پہلا قدم ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "help"
+   ],
+   "skills": [
+    "receptive_language",
+    "expressive_language",
+    "hearing"
+   ],
+   "supervision": "home",
+   "guide": {
+    "objectives": {
+     "en": [
+      "Know common signs that need a check",
+      "Understand the difference between understanding and speaking",
+      "Know who can help"
+     ],
+     "ur": [
+      "ان عام علامات کو جاننا جن پر جانچ ضروری ہے",
+      "سمجھنے اور بولنے کا فرق جاننا",
+      "یہ جاننا کہ کون مدد کر سکتا ہے"
+     ]
+    },
+    "need": {
+     "en": [
+      "The app's screening results or notes about your child's communication, if you have them"
+     ],
+     "ur": [
+      "اگر آپ کے پاس ہوں تو ایپ کی جانچ کے نتائج یا بچے کی بات چیت کے بارے میں نوٹس"
+     ]
+    },
+    "steps": {
+     "en": [
+      "Think about understanding (receptive language): does your child respond to their name, simple words and instructions?",
+      "Think about expressing (expressive language): how does your child let you know what they want or feel?",
+      "Note what you see, with examples and ages, to share with a professional.",
+      "Ask your doctor for a hearing test, even if your child seems to hear some sounds.",
+      "Ask for a referral to a speech and language therapist or developmental paediatrician.",
+      "Keep using the communication ideas in this section while you wait; they help every child."
+     ],
+     "ur": [
+      "سمجھنے کے بارے میں سوچیں (ریسیپٹو لینگویج): کیا بچہ اپنے نام، سادہ الفاظ اور ہدایات پر ردِعمل دیتا ہے؟",
+      "اظہار کے بارے میں سوچیں (ایکسپریسو لینگویج): بچہ آپ کو کیسے بتاتا ہے کہ اسے کیا چاہیے یا وہ کیا محسوس کرتا ہے؟",
+      "جو دیکھیں اسے مثالوں اور عمروں کے ساتھ لکھ لیں، تاکہ ماہر کو بتا سکیں۔",
+      "ڈاکٹر سے سماعت کا ٹیسٹ کروائیں، چاہے بچہ کچھ آوازیں سنتا ہوا لگے۔",
+      "اسپیچ اور لینگویج تھراپسٹ یا ڈیولپمنٹل پیڈیاٹریشن کے پاس ریفرل مانگیں۔",
+      "انتظار کے دوران اس حصے کے بات چیت والے طریقے استعمال کرتے رہیں؛ یہ ہر بچے کی مدد کرتے ہیں۔"
+     ]
+    },
+    "observe": {
+     "en": [
+      "Signs worth a check: no babbling by 12 months, no pointing or waving by 12–15 months, few words by 18–24 months, not joining words by 2 years, or any loss of words or skills."
+     ],
+     "ur": [
+      "جن علامات پر جانچ کروانی چاہیے: 12 ماہ تک غوں غاں نہ کرنا، 12–15 ماہ تک اشارہ یا ہاتھ نہ ہلانا، 18–24 ماہ تک بہت کم الفاظ، 2 سال تک الفاظ نہ جوڑنا، یا کسی بھی لفظ یا مہارت کا کھو جانا۔"
+     ]
+    },
+    "adapt": {
+     "en": [
+      "In bilingual homes, count words in all languages together."
+     ],
+     "ur": [
+      "دو زبانوں والے گھروں میں سب زبانوں کے الفاظ مل کر گنیں۔"
+     ]
+    },
+    "seekHelp": {
+     "en": [
+      "Any loss of language or social skills at any age needs prompt medical attention."
+     ],
+     "ur": [
+      "کسی بھی عمر میں زبان یا سماجی مہارتوں کا کھو جانا فوری طبی توجہ مانگتا ہے۔"
+     ]
+    }
+   },
+   "safety": {
+    "en": "This guide is general information and cannot tell whether your child has a speech or language difficulty. Only a qualified professional can assess this.",
+    "ur": "یہ رہنمائی عمومی معلومات ہے اور یہ نہیں بتا سکتی کہ بچے کو بولنے یا زبان کی مشکل ہے یا نہیں۔ یہ صرف مستند ماہر ہی جانچ سکتا ہے۔"
+   },
+   "sources": [
+    {
+     "title": "Speech and Language Developmental Milestones",
+     "url": "https://www.nidcd.nih.gov/health/speech-and-language",
+     "organization": "NIDCD (US National Institutes of Health)"
+    },
+    {
+     "title": "CDC's Developmental Milestones",
+     "url": "https://www.cdc.gov/act-early/milestones/index.html",
+     "organization": "CDC"
+    },
+    {
+     "title": "Supporting Language Development in Young Children with Language Delay",
+     "url": "https://www.hanen.org/information-tips/language-delay",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "contentType": "original_summary",
+    "written": "2026-12-18",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-z1osxBVw0vA",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_hard",
+   "title": {
+    "en": "Helping children with transitions",
+    "ur": "بچوں کو ایک کام سے دوسرے کام پر جانے میں مدد"
+   },
+   "summary": {
+    "en": "A short explainer on why moving between activities is hard for many children, and simple ways adults can prepare them.",
+    "ur": "ایک مختصر وضاحت کہ بہت سے بچوں کے لیے ایک کام سے دوسرے کام پر جانا کیوں مشکل ہوتا ہے، اور بڑے انہیں کیسے تیار کر سکتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "routines"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-transitions"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "z1osxBVw0vA",
+    "url": "https://www.youtube.com/watch?v=z1osxBVw0vA",
+    "originalTitle": "How to Help Kids With Transitions | Child Mind Institute",
+    "channel": "Child Mind Institute",
+    "channelUrl": "https://www.youtube.com/@childmindinstitute",
+    "organization": "Child Mind Institute",
+    "credential": "US non-profit for children's mental health and learning differences",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "How to Help Kids With Transitions | Child Mind Institute",
+     "url": "https://www.youtube.com/watch?v=z1osxBVw0vA",
+     "organization": "Child Mind Institute"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Topic match for transitions; reputable children's mental health non-profit; short parent-facing format.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-IbtPS421MCg",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_hard",
+   "title": {
+    "en": "Helping children calm down",
+    "ur": "بچوں کو پُرسکون ہونے میں مدد"
+   },
+   "summary": {
+    "en": "Ideas for supporting a child who is upset, with the adult staying calm first.",
+    "ur": "پریشان بچے کو سہارا دینے کے طریقے، جن میں پہلے بڑے کا خود پُرسکون رہنا شامل ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-calm-support"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "IbtPS421MCg",
+    "url": "https://www.youtube.com/watch?v=IbtPS421MCg",
+    "originalTitle": "How to Help Children Calm Down | Child Mind Institute",
+    "channel": "Child Mind Institute",
+    "channelUrl": "https://www.youtube.com/@childmindinstitute",
+    "organization": "Child Mind Institute",
+    "credential": "US non-profit for children's mental health and learning differences",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "How to Help Children Calm Down | Child Mind Institute",
+     "url": "https://www.youtube.com/watch?v=IbtPS421MCg",
+     "organization": "Child Mind Institute"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Co-regulation topic; reputable source; non-punitive framing in title.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-QJ-KyP6QmGY",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_understand",
+   "title": {
+    "en": "When should I worry about tantrums?",
+    "ur": "غصے کے دوروں پر کب فکر کرنی چاہیے؟"
+   },
+   "summary": {
+    "en": "Which tantrums are a usual part of growing up, and which signs suggest asking a professional for advice.",
+    "ur": "کون سے غصے کے دورے بڑھنے کا عام حصہ ہیں، اور کون سی علامات ماہر سے مشورہ لینے کی طرف اشارہ کرتی ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-calm-support"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "QJ-KyP6QmGY",
+    "url": "https://www.youtube.com/watch?v=QJ-KyP6QmGY",
+    "originalTitle": "When Should I Worry About Temper Tantrums?",
+    "channel": "Child Mind Institute",
+    "channelUrl": "https://www.youtube.com/@childmindinstitute",
+    "organization": "Child Mind Institute",
+    "credential": "US non-profit for children's mental health and learning differences",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "When Should I Worry About Temper Tantrums?",
+     "url": "https://www.youtube.com/watch?v=QJ-KyP6QmGY",
+     "organization": "Child Mind Institute"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Helps parents know when to seek assessment; reputable source.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-OHYnTlz0CU4",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_routines",
+   "title": {
+    "en": "Encouraging good behaviour with positive attention",
+    "ur": "مثبت توجہ سے اچھے رویے کی حوصلہ افزائی"
+   },
+   "summary": {
+    "en": "How noticing and praising helpful behaviour can work better than focusing on what goes wrong.",
+    "ur": "مددگار رویے کو دیکھنا اور سراہنا غلطیوں پر توجہ دینے سے بہتر کیسے کام کر سکتا ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "routines"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-praise"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "OHYnTlz0CU4",
+    "url": "https://www.youtube.com/watch?v=OHYnTlz0CU4",
+    "originalTitle": "How do I promote good behavior in my children? I Child Mind Institute",
+    "channel": "Child Mind Institute",
+    "channelUrl": "https://www.youtube.com/@childmindinstitute",
+    "organization": "Child Mind Institute",
+    "credential": "US non-profit for children's mental health and learning differences",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "How do I promote good behavior in my children? I Child Mind Institute",
+     "url": "https://www.youtube.com/watch?v=OHYnTlz0CU4",
+     "organization": "Child Mind Institute"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Positive reinforcement topic, consistent with positive parenting evidence.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-v-SmQmmPMM0",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_understand",
+   "title": {
+    "en": "How worry can lead to meltdowns",
+    "ur": "فکر اور گھبراہٹ کیسے میلٹ ڈاؤن تک لے جا سکتی ہے"
+   },
+   "summary": {
+    "en": "An explanation of how anxiety can show up as difficult behaviour, so adults can respond with understanding.",
+    "ur": "وضاحت کہ گھبراہٹ کیسے مشکل رویے کی صورت میں ظاہر ہو سکتی ہے، تاکہ بڑے سمجھداری سے جواب دے سکیں۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-calm-support"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "v-SmQmmPMM0",
+    "url": "https://www.youtube.com/watch?v=v-SmQmmPMM0",
+    "originalTitle": "How does anxiety result in disruptive behavior like meltdowns or lashing out?",
+    "channel": "Child Mind Institute",
+    "channelUrl": "https://www.youtube.com/@childmindinstitute",
+    "organization": "Child Mind Institute",
+    "credential": "US non-profit for children's mental health and learning differences",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "How does anxiety result in disruptive behavior like meltdowns or lashing out?",
+     "url": "https://www.youtube.com/watch?v=v-SmQmmPMM0",
+     "organization": "Child Mind Institute"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Explains behaviour as communication of distress; reputable source.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-1l4Il65WyW8",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_understand",
+   "title": {
+    "en": "Behaviour happens for a reason",
+    "ur": "ہر رویے کی کوئی وجہ ہوتی ہے"
+   },
+   "summary": {
+    "en": "An introduction to positive behaviour support: looking for the need behind behaviour instead of punishing it. Made for carers and staff.",
+    "ur": "مثبت رویہ معاونت کا تعارف: سزا دینے کے بجائے رویے کے پیچھے چھپی ضرورت تلاش کرنا۔ دیکھ بھال کرنے والوں اور عملے کے لیے بنائی گئی۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "feelings",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-calm-support",
+    "bt-g-transitions"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "1l4Il65WyW8",
+    "url": "https://www.youtube.com/watch?v=1l4Il65WyW8",
+    "originalTitle": "Positive Behavioural Support: It happens for a reason!",
+    "channel": "NHS England Workforce, Training and Education",
+    "channelUrl": "https://www.youtube.com/@NHSE_WTE",
+    "organization": "NHS England",
+    "credential": "England's national health service (workforce, training and education)",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Positive Behavioural Support: It happens for a reason!",
+     "url": "https://www.youtube.com/watch?v=1l4Il65WyW8",
+     "organization": "NHS England Workforce, Training and Education"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Official NHS source on positive behaviour support; audience is carers and staff, so labelled as an introduction.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-m_5u8-QSh6A",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_connect",
+   "title": {
+    "en": "Serve and return: why back-and-forth play matters",
+    "ur": "\"سرو اینڈ ریٹرن\": آگے پیچھے کا کھیل کیوں اہم ہے"
+   },
+   "summary": {
+    "en": "How everyday back-and-forth moments between a child and an adult support early brain development.",
+    "ur": "بچے اور بڑے کے درمیان روزمرہ کے آگے پیچھے والے لمحات ابتدائی دماغی نشوونما میں کیسے مدد دیتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "play",
+    "communicate"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-follow-lead",
+    "st-g-watch-wait"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "m_5u8-QSh6A",
+    "url": "https://www.youtube.com/watch?v=m_5u8-QSh6A",
+    "originalTitle": "Serve & Return Interaction Shapes Brain Circuitry",
+    "channel": "Center on the Developing Child at Harvard University",
+    "channelUrl": "https://www.youtube.com/@HarvardCenter",
+    "organization": "Center on the Developing Child, Harvard University",
+    "credential": "University research centre on early childhood",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Serve & Return Interaction Shapes Brain Circuitry",
+     "url": "https://www.youtube.com/watch?v=m_5u8-QSh6A",
+     "organization": "Center on the Developing Child at Harvard University"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "University research centre; explains the evidence behind responsive interaction.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-0bsDqElNf58",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_routines",
+   "title": {
+    "en": "Routines help: a parent talks about routines",
+    "ur": "معمولات مدد کرتے ہیں: ایک والد معمولات کے بارے میں"
+   },
+   "summary": {
+    "en": "A short message for families about why predictable routines can help children, from Sesame Street's autism resources.",
+    "ur": "سیسمی اسٹریٹ کے آٹزم وسائل سے خاندانوں کے لیے ایک مختصر پیغام کہ معمولات بچوں کی مدد کیوں کر سکتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-visual-schedule"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "0bsDqElNf58",
+    "url": "https://www.youtube.com/watch?v=0bsDqElNf58",
+    "originalTitle": "Sesame Street: Louie Talks Routines | Parent PSA",
+    "channel": "Sesame Street",
+    "channelUrl": "https://www.youtube.com/@SesameStreet",
+    "organization": "Sesame Workshop (Sesame Street and Autism)",
+    "credential": "Non-profit educational organisation",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Sesame Street: Louie Talks Routines | Parent PSA",
+     "url": "https://www.youtube.com/watch?v=0bsDqElNf58",
+     "organization": "Sesame Street"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Neurodiversity-affirming family resource; routines topic.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-nnI3Lr4S81c",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_understand",
+   "title": {
+    "en": "Signs of autism, explained in Urdu",
+    "ur": "آٹزم کی علامات، اردو میں"
+   },
+   "summary": {
+    "en": "A paediatrician from Aga Khan University explains early signs of autism in Urdu and why early assessment helps.",
+    "ur": "آغا خان یونیورسٹی کی ایک ماہرِ اطفال اردو میں آٹزم کی ابتدائی علامات اور جلد جانچ کی اہمیت بتاتی ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "nnI3Lr4S81c",
+    "url": "https://www.youtube.com/watch?v=nnI3Lr4S81c",
+    "originalTitle": "Autism symptoms in Urdu: Dr Sidra Kaleem Jafri of AKU",
+    "channel": "AKU Paediatrics & Child Health",
+    "channelUrl": "https://www.youtube.com/@AKUPaediatrics",
+    "organization": "Aga Khan University (AKU), Karachi",
+    "credential": "Dr Sidra Kaleem Jafri, AKU Paediatrics & Child Health",
+    "audio": "ur",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Autism symptoms in Urdu: Dr Sidra Kaleem Jafri of AKU",
+     "url": "https://www.youtube.com/watch?v=nnI3Lr4S81c",
+     "organization": "AKU Paediatrics & Child Health"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Urdu audio (stated in title); leading Pakistani university hospital; supports early assessment.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-qTsrs5zmssI",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_understand",
+   "title": {
+    "en": "A caregiver's guide to autism diagnosis and support",
+    "ur": "آٹزم کی تشخیص اور مدد: دیکھ بھال کرنے والوں کے لیے رہنمائی"
+   },
+   "summary": {
+    "en": "An Urdu talk for families about getting an autism assessment and the kinds of support that can follow.",
+    "ur": "خاندانوں کے لیے اردو میں گفتگو کہ آٹزم کی جانچ کیسے ہوتی ہے اور اس کے بعد کس طرح کی مدد مل سکتی ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "qTsrs5zmssI",
+    "url": "https://www.youtube.com/watch?v=qTsrs5zmssI",
+    "originalTitle": "A Caregiver's Guide to Autism Diagnosis & Support with Dr. Mohammad Zubairi - (Urdu)",
+    "channel": "SAAAC Autism Centre",
+    "channelUrl": "https://www.youtube.com/@SAAACMedia",
+    "organization": "SAAAC Autism Centre, Karachi",
+    "credential": "Karachi autism centre; with Dr Mohammad Zubairi",
+    "audio": "ur",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "A Caregiver's Guide to Autism Diagnosis & Support with Dr. Mohammad Zubairi - (Urdu)",
+     "url": "https://www.youtube.com/watch?v=qTsrs5zmssI",
+     "organization": "SAAAC Autism Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Urdu audio (stated in title); Pakistani autism centre; caregiver-focused.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-OAX4UCR_TXw",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_understand",
+   "title": {
+    "en": "Talking about autism",
+    "ur": "آٹزم کے بارے میں بات"
+   },
+   "summary": {
+    "en": "An Urdu introduction for families about what autism is and how to talk about it.",
+    "ur": "خاندانوں کے لیے اردو میں تعارف کہ آٹزم کیا ہے اور اس کے بارے میں کیسے بات کی جائے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-follow-lead"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "OAX4UCR_TXw",
+    "url": "https://www.youtube.com/watch?v=OAX4UCR_TXw",
+    "originalTitle": "Talking About Autism (Urdu)",
+    "channel": "Autism Ontario",
+    "channelUrl": "https://www.youtube.com/@autismontario",
+    "organization": "Autism Ontario",
+    "credential": "Canadian autism charity; Urdu-language version of its family series",
+    "audio": "ur",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Talking About Autism (Urdu)",
+     "url": "https://www.youtube.com/watch?v=OAX4UCR_TXw",
+     "organization": "Autism Ontario"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Urdu audio (stated in title); established autism charity.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "bt-v-PBav9ulKpYs",
+   "type": "video",
+   "category": "bt",
+   "topic": "bt_carer",
+   "title": {
+    "en": "Parents share how family life changes",
+    "ur": "والدین بتاتے ہیں کہ گھریلو زندگی کیسے بدلتی ہے"
+   },
+   "summary": {
+    "en": "Pakistani parents of children with disabilities talk about adjusting family life. A reminder that you are not alone.",
+    "ur": "معذور بچوں کے پاکستانی والدین گھریلو زندگی میں آنے والی تبدیلیوں کے بارے میں بات کرتے ہیں۔ یاد دہانی کہ آپ اکیلے نہیں ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "bt-g-calm-support"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "PBav9ulKpYs",
+    "url": "https://www.youtube.com/watch?v=PBav9ulKpYs",
+    "originalTitle": "How Parents of Differently-abled children have to restructure their lives? - BBC URDU",
+    "channel": "BBC News اردو",
+    "channelUrl": "https://www.youtube.com/@bbcurdu",
+    "organization": "BBC News Urdu",
+    "credential": "Public broadcaster",
+    "audio": "ur",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "How Parents of Differently-abled children have to restructure their lives? - BBC URDU",
+     "url": "https://www.youtube.com/watch?v=PBav9ulKpYs",
+     "organization": "BBC News اردو"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Urdu audio; caregiver wellbeing and peer experience from Pakistan; reputable broadcaster. Not instructional.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-syv0qIRY9yE",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_hands",
+   "title": {
+    "en": "Fine motor games",
+    "ur": "ہاتھوں کی باریک مہارت کے کھیل"
+   },
+   "summary": {
+    "en": "An NHS children's occupational therapy team shows simple games that build hand and finger skills.",
+    "ur": "این ایچ ایس کی بچوں کی آکیوپیشنل تھراپی ٹیم ہاتھ اور انگلیوں کی مہارت بڑھانے والے سادہ کھیل دکھاتی ہے۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-hand-play"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "syv0qIRY9yE",
+    "url": "https://www.youtube.com/watch?v=syv0qIRY9yE",
+    "originalTitle": "Paediatric Occupational Therapy - Fine Motor Games",
+    "channel": "Herefordshire & Worcestershire Health and Care NHS (HWHCT_NHS)",
+    "channelUrl": "https://www.youtube.com/@HWHCT_NHS",
+    "organization": "Herefordshire & Worcestershire Health and Care NHS Trust",
+    "credential": "NHS children's occupational therapy service",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Paediatric Occupational Therapy - Fine Motor Games",
+     "url": "https://www.youtube.com/watch?v=syv0qIRY9yE",
+     "organization": "Herefordshire & Worcestershire Health and Care NHS (HWHCT_NHS)"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "NHS children's OT service; practical home activities.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-TKzncn78NOI",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_move",
+   "title": {
+    "en": "Warm-up ideas before sitting tasks",
+    "ur": "بیٹھ کر کام کرنے سے پہلے وارم اپ"
+   },
+   "summary": {
+    "en": "Short movement warm-ups an NHS occupational therapy team suggests before drawing or table activities.",
+    "ur": "ڈرائنگ یا میز پر کام سے پہلے مختصر حرکت والے وارم اپ، جو این ایچ ایس کی آکیوپیشنل تھراپی ٹیم تجویز کرتی ہے۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-movement"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "TKzncn78NOI",
+    "url": "https://www.youtube.com/watch?v=TKzncn78NOI",
+    "originalTitle": "Paediatric Occupational Therapy - Warm Up Ideas",
+    "channel": "Herefordshire & Worcestershire Health and Care NHS (HWHCT_NHS)",
+    "channelUrl": "https://www.youtube.com/@HWHCT_NHS",
+    "organization": "Herefordshire & Worcestershire Health and Care NHS Trust",
+    "credential": "NHS children's occupational therapy service",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Paediatric Occupational Therapy - Warm Up Ideas",
+     "url": "https://www.youtube.com/watch?v=TKzncn78NOI",
+     "organization": "Herefordshire & Worcestershire Health and Care NHS (HWHCT_NHS)"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "NHS children's OT service; movement and body awareness.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-4UblNBFeWW0",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_move",
+   "title": {
+    "en": "Gross motor warm-up exercises",
+    "ur": "بڑی حرکتوں والی وارم اپ ورزشیں"
+   },
+   "summary": {
+    "en": "Whole-body movement ideas from an NHS children's occupational therapy service.",
+    "ur": "این ایچ ایس کی بچوں کی آکیوپیشنل تھراپی سروس سے پورے جسم کی حرکت کے خیالات۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-movement"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "4UblNBFeWW0",
+    "url": "https://www.youtube.com/watch?v=4UblNBFeWW0",
+    "originalTitle": "Gross Motor Warm Up Exercises",
+    "channel": "NHS Tayside CYP Occupational Therapy Service",
+    "channelUrl": "https://www.youtube.com/@nhstaysidecypoccupationalt8830",
+    "organization": "NHS Tayside",
+    "credential": "NHS children and young people's occupational therapy service",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Gross Motor Warm Up Exercises",
+     "url": "https://www.youtube.com/watch?v=4UblNBFeWW0",
+     "organization": "NHS Tayside CYP Occupational Therapy Service"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "NHS children's OT service; gross motor and balance.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-lOfdtzqof5g",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "What children's occupational therapy is",
+    "ur": "بچوں کی آکیوپیشنل تھراپی کیا ہے"
+   },
+   "summary": {
+    "en": "A presentation for parents about how children's occupational therapy supports play, self-care and school skills.",
+    "ur": "والدین کے لیے پریزنٹیشن کہ بچوں کی آکیوپیشنل تھراپی کھیل، اپنی دیکھ بھال اور اسکول کی مہارتوں میں کیسے مدد کرتی ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-dressing-chaining"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "lOfdtzqof5g",
+    "url": "https://www.youtube.com/watch?v=lOfdtzqof5g",
+    "originalTitle": "Children's occupational therapy - presentation for parents",
+    "channel": "Belfast Health and Social Care Trust",
+    "channelUrl": "https://www.youtube.com/@BelfastTrust",
+    "organization": "Belfast Health and Social Care Trust",
+    "credential": "Public health and social care trust, Northern Ireland",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Children's occupational therapy - presentation for parents",
+     "url": "https://www.youtube.com/watch?v=lOfdtzqof5g",
+     "organization": "Belfast Health and Social Care Trust"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Public health service; parent-facing introduction to OT.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-bguxGo9lZ6o",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_hands",
+   "title": {
+    "en": "Play dough activities for hand skills",
+    "ur": "ہاتھوں کی مہارت کے لیے گندھے آٹے کے کھیل"
+   },
+   "summary": {
+    "en": "Squeezing, rolling and pinching dough to build hand strength, shown by an occupational therapist.",
+    "ur": "ہاتھوں کی طاقت بڑھانے کے لیے آٹے کو دبانا، بیلنا اور چٹکی سے پکڑنا، ایک آکیوپیشنل تھراپسٹ کی زبانی۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-hand-play"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "bguxGo9lZ6o",
+    "url": "https://www.youtube.com/watch?v=bguxGo9lZ6o",
+    "originalTitle": "GriffinOT Fine Motor Skills 1 Play dough activities",
+    "channel": "GriffinOT",
+    "channelUrl": "https://www.youtube.com/@GriffinOT",
+    "organization": "GriffinOT",
+    "credential": "Paediatric occupational therapy practice (Kim Griffin, occupational therapist)",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "GriffinOT Fine Motor Skills 1 Play dough activities",
+     "url": "https://www.youtube.com/watch?v=bguxGo9lZ6o",
+     "organization": "GriffinOT"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Occupational therapist creator; low-cost activity adaptable with atta dough at home.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-sLNxDrgwmLc",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "Backward chaining: teaching a skill step by step",
+    "ur": "بیک ورڈ چیننگ: قدم بہ قدم مہارت سکھانا"
+   },
+   "summary": {
+    "en": "An NHS children's occupational therapy video on teaching everyday tasks by letting the child finish the last step first.",
+    "ur": "این ایچ ایس کی بچوں کی آکیوپیشنل تھراپی ویڈیو، جس میں روزمرہ کام اس طرح سکھائے جاتے ہیں کہ بچہ پہلے آخری قدم مکمل کرے۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-dressing-chaining"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "sLNxDrgwmLc",
+    "url": "https://www.youtube.com/watch?v=sLNxDrgwmLc",
+    "originalTitle": "Children's Occupational Therapy - Backwards Chaining",
+    "channel": "OxfordHealth",
+    "channelUrl": "https://www.youtube.com/@OxfordHealth",
+    "organization": "Oxford Health NHS Foundation Trust",
+    "credential": "NHS children's occupational therapy",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Children's Occupational Therapy - Backwards Chaining",
+     "url": "https://www.youtube.com/watch?v=sLNxDrgwmLc",
+     "organization": "OxfordHealth"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "NHS OT service; matches the dressing guide technique.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-HaOgT9QPv2Y",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "Teaching handwashing step by step",
+    "ur": "قدم بہ قدم ہاتھ دھونا سکھانا"
+   },
+   "summary": {
+    "en": "A demonstration of breaking handwashing into small steps for a child, from an autism early intervention centre's home series.",
+    "ur": "آٹزم کے ابتدائی مداخلتی مرکز کی گھریلو سیریز سے ہاتھ دھونے کو بچے کے لیے چھوٹے قدموں میں بانٹنے کا عملی مظاہرہ۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-handwash-teeth"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "HaOgT9QPv2Y",
+    "url": "https://www.youtube.com/watch?v=HaOgT9QPv2Y",
+    "originalTitle": "Daily Living Skills: Teaching Children with Autism How to Wash Hands (1/8) | Autism at Home",
+    "channel": "Early Autism Project Malaysia",
+    "channelUrl": "https://www.youtube.com/@autismmalaysia",
+    "organization": "Early Autism Project Malaysia",
+    "credential": "Autism early intervention centre",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Daily Living Skills: Teaching Children with Autism How to Wash Hands (1/8) | Autism at Home",
+     "url": "https://www.youtube.com/watch?v=HaOgT9QPv2Y",
+     "organization": "Early Autism Project Malaysia"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Practical daily-living demonstration. Provider uses behavioural methods; flagged for clinical review of approach.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-Zfl6bclqBFg",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_hands",
+   "title": {
+    "en": "Scissor skills: tips for parents",
+    "ur": "قینچی چلانے کی مہارت: والدین کے لیے مشورے"
+   },
+   "summary": {
+    "en": "Tips on holding and using child-safe scissors, for children who are ready for cutting.",
+    "ur": "بچوں کی محفوظ قینچی پکڑنے اور استعمال کرنے کے مشورے، ان بچوں کے لیے جو کاٹنے کے لیے تیار ہوں۔"
+   },
+   "ages": [
+    "preschool",
+    "school"
+   ],
+   "level": "next",
+   "concerns": [
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-hand-play"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "Zfl6bclqBFg",
+    "url": "https://www.youtube.com/watch?v=Zfl6bclqBFg",
+    "originalTitle": "Cutting/scissor skills: tips and information (Sally McNamara- Occupational Therapist for Kids",
+    "channel": "Sally McNamara",
+    "channelUrl": "https://www.youtube.com/@sallymcnamara169",
+    "organization": "Sally McNamara",
+    "credential": "Occupational therapist (self-published)",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Cutting/scissor skills: tips and information (Sally McNamara- Occupational Therapist for Kids",
+     "url": "https://www.youtube.com/watch?v=Zfl6bclqBFg",
+     "organization": "Sally McNamara"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Occupational therapist creator; school-readiness skill. Requires adult supervision.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-ET8ufDBayYA",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_sensory",
+   "title": {
+    "en": "The sensory systems, explained",
+    "ur": "حسی نظام کی وضاحت"
+   },
+   "summary": {
+    "en": "A children's hospital occupational therapist explains the senses, including balance and body awareness, and how children differ.",
+    "ur": "بچوں کے اسپتال کی ایک آکیوپیشنل تھراپسٹ حواس کی وضاحت کرتی ہیں، بشمول توازن اور جسم کی سمجھ، اور یہ کہ بچے کیسے مختلف ہوتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "sensory"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-sensory-home"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "ET8ufDBayYA",
+    "url": "https://www.youtube.com/watch?v=ET8ufDBayYA",
+    "originalTitle": "Sensory Systems - Melina Rodriguez, CHOC Children's",
+    "channel": "Rady Children's Health - Orange County",
+    "channelUrl": "https://www.youtube.com/@radychildrens_oc",
+    "organization": "CHOC Children's (Rady Children's Health – Orange County)",
+    "credential": "Children's hospital; occupational therapist Melina Rodriguez",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Sensory Systems - Melina Rodriguez, CHOC Children's",
+     "url": "https://www.youtube.com/watch?v=ET8ufDBayYA",
+     "organization": "Rady Children's Health - Orange County"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Children's hospital source; explanatory rather than a treatment claim.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-IkVYYC3BGBE",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "Occupational therapy for autistic children",
+    "ur": "آٹسٹک بچوں کے لیے آکیوپیشنل تھراپی"
+   },
+   "summary": {
+    "en": "How occupational therapists help autistic children with play and self-care skills.",
+    "ur": "آکیوپیشنل تھراپسٹ آٹسٹک بچوں کو کھیل اور اپنی دیکھ بھال کی مہارتوں میں کیسے مدد دیتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "routines",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-dressing-chaining",
+    "ot-g-sensory-home"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "IkVYYC3BGBE",
+    "url": "https://www.youtube.com/watch?v=IkVYYC3BGBE",
+    "originalTitle": "Occupational therapy for autistic children: play and self-care skills",
+    "channel": "Raising Children Network",
+    "channelUrl": "https://www.youtube.com/@raisingchildren",
+    "organization": "Raising Children Network",
+    "credential": "Australian government-funded parenting resource",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Occupational therapy for autistic children: play and self-care skills",
+     "url": "https://www.youtube.com/watch?v=IkVYYC3BGBE",
+     "organization": "Raising Children Network"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Government-funded, evidence-reviewed parenting resource.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "ot-v-dsoRQlXQD9k",
+   "type": "video",
+   "category": "ot",
+   "topic": "ot_daily",
+   "title": {
+    "en": "Occupational therapy explained (Hindi)",
+    "ur": "آکیوپیشنل تھراپی کی وضاحت (ہندی)"
+   },
+   "summary": {
+    "en": "A Hindi explanation of what occupational therapy is and how it helps children; Hindi is close enough to Urdu for many families to follow.",
+    "ur": "ہندی میں وضاحت کہ آکیوپیشنل تھراپی کیا ہے اور بچوں کی کیسے مدد کرتی ہے؛ بہت سے اردو بولنے والے گھرانے اسے سمجھ سکتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "ot-g-sensory-home"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "dsoRQlXQD9k",
+    "url": "https://www.youtube.com/watch?v=dsoRQlXQD9k",
+    "originalTitle": "Occupational therapy explained -  ऑक्यूपेशनल थेरेपी -जानिये",
+    "channel": "Children First",
+    "channelUrl": "https://www.youtube.com/@ChildrenFirstIndia",
+    "organization": "Children First, New Delhi",
+    "credential": "Child and adolescent mental health and development service",
+    "audio": "hi-ur",
+    "audioConfidence": "medium",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Occupational therapy explained -  ऑक्यूपेशनल थेरेपी -जानिये",
+     "url": "https://www.youtube.com/watch?v=dsoRQlXQD9k",
+     "organization": "Children First"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "No suitable Urdu OT video found; Hindi audio from a child development service, labelled as Hindi.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-_QLX7Rp2brs",
+   "type": "video",
+   "category": "st",
+   "topic": "st_early",
+   "title": {
+    "en": "You are the key to your child's first words",
+    "ur": "بچے کے پہلے الفاظ کی کنجی آپ ہیں"
+   },
+   "summary": {
+    "en": "How parents' everyday interactions help children learn their first words.",
+    "ur": "والدین کی روزمرہ بات چیت بچوں کو پہلے الفاظ سیکھنے میں کیسے مدد دیتی ہے۔"
+   },
+   "ages": [
+    "toddler"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-watch-wait"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "_QLX7Rp2brs",
+    "url": "https://www.youtube.com/watch?v=_QLX7Rp2brs",
+    "originalTitle": "You Are the Key to Your Child’s First Words",
+    "channel": "The Hanen Centre",
+    "channelUrl": "https://www.youtube.com/@TheHanenCentre",
+    "organization": "The Hanen Centre",
+    "credential": "Canadian non-profit for parent-implemented language programmes",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "You Are the Key to Your Child’s First Words",
+     "url": "https://www.youtube.com/watch?v=_QLX7Rp2brs",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Hanen: leading parent-mediated language programme developer.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-Pz6sle4QxWQ",
+   "type": "video",
+   "category": "st",
+   "topic": "st_words",
+   "title": {
+    "en": "Understanding comes before first words",
+    "ur": "سمجھ پہلے الفاظ سے پہلے آتی ہے"
+   },
+   "summary": {
+    "en": "Why understanding words is an important step towards saying them, and how to support it.",
+    "ur": "الفاظ کو سمجھنا انہیں بولنے کی طرف اہم قدم کیوں ہے، اور اس میں مدد کیسے کی جائے۔"
+   },
+   "ages": [
+    "toddler"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-name-expand"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "Pz6sle4QxWQ",
+    "url": "https://www.youtube.com/watch?v=Pz6sle4QxWQ",
+    "originalTitle": "Understanding leads to first words",
+    "channel": "The Hanen Centre",
+    "channelUrl": "https://www.youtube.com/@TheHanenCentre",
+    "organization": "The Hanen Centre",
+    "credential": "Canadian non-profit for parent-implemented language programmes",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Understanding leads to first words",
+     "url": "https://www.youtube.com/watch?v=Pz6sle4QxWQ",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Hanen; receptive language topic.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-7VvBAgQKmso",
+   "type": "video",
+   "category": "st",
+   "topic": "st_early",
+   "title": {
+    "en": "Sounds and gestures: building blocks for first words",
+    "ur": "آوازیں اور اشارے: پہلے الفاظ کی بنیاد"
+   },
+   "summary": {
+    "en": "How sounds and gestures such as pointing and waving lead towards words.",
+    "ur": "آوازیں اور اشارے، جیسے انگلی سے اشارہ کرنا اور ہاتھ ہلانا، الفاظ کی طرف کیسے لے جاتے ہیں۔"
+   },
+   "ages": [
+    "toddler"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-watch-wait",
+    "st-g-choices"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "7VvBAgQKmso",
+    "url": "https://www.youtube.com/watch?v=7VvBAgQKmso",
+    "originalTitle": "Sounds and Gestures: Building Blocks for your Child’s First Words",
+    "channel": "The Hanen Centre",
+    "channelUrl": "https://www.youtube.com/@TheHanenCentre",
+    "organization": "The Hanen Centre",
+    "credential": "Canadian non-profit for parent-implemented language programmes",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Sounds and Gestures: Building Blocks for your Child’s First Words",
+     "url": "https://www.youtube.com/watch?v=7VvBAgQKmso",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Hanen; gestures and early communication.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-Gnd7joNP_gI",
+   "type": "video",
+   "category": "st",
+   "topic": "st_play",
+   "title": {
+    "en": "Encouraging talking with music",
+    "ur": "موسیقی کے ذریعے بولنے کی حوصلہ افزائی"
+   },
+   "summary": {
+    "en": "Using songs and music to give children chances to join in and communicate.",
+    "ur": "گیتوں اور موسیقی کے ذریعے بچوں کو شامل ہونے اور بات کرنے کے موقع دینا۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-books-songs"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "Gnd7joNP_gI",
+    "url": "https://www.youtube.com/watch?v=Gnd7joNP_gI",
+    "originalTitle": "Encouraging your Child to Talk with Music - Episode 1",
+    "channel": "The Hanen Centre",
+    "channelUrl": "https://www.youtube.com/@TheHanenCentre",
+    "organization": "The Hanen Centre",
+    "credential": "Canadian non-profit for parent-implemented language programmes",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Encouraging your Child to Talk with Music - Episode 1",
+     "url": "https://www.youtube.com/watch?v=Gnd7joNP_gI",
+     "organization": "The Hanen Centre"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Hanen; songs and rhymes topic.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-r3m8_YmTDDM",
+   "type": "video",
+   "category": "st",
+   "topic": "st_aac",
+   "title": {
+    "en": "What is AAC?",
+    "ur": "AAC کیا ہے؟"
+   },
+   "summary": {
+    "en": "A children's hospital explains augmentative and alternative communication: pictures, signs and devices that support or replace speech.",
+    "ur": "بچوں کا ایک اسپتال متبادل اور معاون بات چیت (AAC) کی وضاحت کرتا ہے: تصویریں، اشارے اور آلات جو بولنے میں مدد دیتے ہیں یا اس کی جگہ لیتے ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool",
+    "school"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-choice-board"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "r3m8_YmTDDM",
+    "url": "https://www.youtube.com/watch?v=r3m8_YmTDDM",
+    "originalTitle": "What is AAC? Augmentative and Alternative Communication",
+    "channel": "Cincinnati Children's",
+    "channelUrl": "https://www.youtube.com/@CincinnatiChildrens",
+    "organization": "Cincinnati Children's",
+    "credential": "Children's hospital",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "What is AAC? Augmentative and Alternative Communication",
+     "url": "https://www.youtube.com/watch?v=r3m8_YmTDDM",
+     "organization": "Cincinnati Children's"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Children's hospital; affirms communication without speech.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-S-OQXmjY53o",
+   "type": "video",
+   "category": "st",
+   "topic": "st_differences",
+   "title": {
+    "en": "Milestones matter",
+    "ur": "نشوونما کے سنگِ میل اہم ہیں"
+   },
+   "summary": {
+    "en": "Why tracking milestones helps families notice early when a child might need extra support.",
+    "ur": "سنگِ میل پر نظر رکھنا خاندانوں کو جلد یہ جاننے میں کیسے مدد دیتا ہے کہ بچے کو اضافی مدد کی ضرورت ہو سکتی ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "S-OQXmjY53o",
+    "url": "https://www.youtube.com/watch?v=S-OQXmjY53o",
+    "originalTitle": "Milestones Matter for Families!",
+    "channel": "Centers for Disease Control and Prevention (CDC)",
+    "channelUrl": "https://www.youtube.com/@CDC",
+    "organization": "CDC (US Centers for Disease Control and Prevention)",
+    "credential": "Public health agency, Learn the Signs. Act Early.",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Milestones Matter for Families!",
+     "url": "https://www.youtube.com/watch?v=S-OQXmjY53o",
+     "organization": "Centers for Disease Control and Prevention (CDC)"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Official CDC channel; early identification.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-rgmNSq02zR0",
+   "type": "video",
+   "category": "st",
+   "topic": "st_play",
+   "title": {
+    "en": "Chatterpillars: play ideas for talking",
+    "ur": "چیٹرپلرز: بولنے کے لیے کھیل کے خیالات"
+   },
+   "summary": {
+    "en": "An NHS speech and language therapy service introduces its parent sessions and simple ways to build talking through play.",
+    "ur": "این ایچ ایس کی اسپیچ اور لینگویج تھراپی سروس اپنے والدین کے سیشنز اور کھیل کے ذریعے بولنا بڑھانے کے آسان طریقے متعارف کراتی ہے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "play"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-books-songs",
+    "st-g-name-expand"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "rgmNSq02zR0",
+    "url": "https://www.youtube.com/watch?v=rgmNSq02zR0",
+    "originalTitle": "Chatterpillars parent information video",
+    "channel": "CLCH NHS Trust",
+    "channelUrl": "https://www.youtube.com/@CLCHNHSTrust",
+    "organization": "Central London Community Healthcare NHS Trust",
+    "credential": "NHS children's speech and language therapy",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Chatterpillars parent information video",
+     "url": "https://www.youtube.com/watch?v=rgmNSq02zR0",
+     "organization": "CLCH NHS Trust"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "NHS SLT service; parent-mediated play.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-us4FHdTMLi8",
+   "type": "video",
+   "category": "st",
+   "topic": "st_differences",
+   "title": {
+    "en": "Delayed, or learning two languages?",
+    "ur": "تاخیر ہے یا دو زبانیں سیکھ رہا ہے؟"
+   },
+   "summary": {
+    "en": "A speech therapist explains that learning two languages does not cause delay, and which signs still need a check.",
+    "ur": "ایک اسپیچ تھراپسٹ بتاتی ہیں کہ دو زبانیں سیکھنے سے تاخیر نہیں ہوتی، اور کن علامات پر پھر بھی جانچ کروانی چاہیے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help",
+    "st-g-name-expand"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "us4FHdTMLi8",
+    "url": "https://www.youtube.com/watch?v=us4FHdTMLi8",
+    "originalTitle": "Is My Toddler Delayed or Just Bilingual? (Speech Therapist Explains)",
+    "channel": "Raising Little Talkers",
+    "channelUrl": "https://www.youtube.com/@raisinglittletalkers",
+    "organization": "Raising Little Talkers",
+    "credential": "Speech-language therapist (self-published)",
+    "audio": "en",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Is My Toddler Delayed or Just Bilingual? (Speech Therapist Explains)",
+     "url": "https://www.youtube.com/watch?v=us4FHdTMLi8",
+     "organization": "Raising Little Talkers"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Relevant to multilingual Pakistani homes; SLP creator; consistent with ASHA and Hanen guidance.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-k9GeAwuu48k",
+   "type": "video",
+   "category": "st",
+   "topic": "st_differences",
+   "title": {
+    "en": "Delayed speech: causes and when to get help",
+    "ur": "بولنے میں تاخیر: وجوہات اور کب مدد لیں"
+   },
+   "summary": {
+    "en": "A Karachi paediatrician talks in Urdu about why some children start talking late and when to see a specialist.",
+    "ur": "کراچی کے ایک ماہرِ اطفال اردو میں بتاتے ہیں کہ کچھ بچے دیر سے کیوں بولتے ہیں اور ماہر کے پاس کب جانا چاہیے۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "k9GeAwuu48k",
+    "url": "https://www.youtube.com/watch?v=k9GeAwuu48k",
+    "originalTitle": "Delayed Speech in Kids: Causes, symptoms, and treatment - Dr. Ibrahim Yousuf - Aaj Pakistan",
+    "channel": "Aaj News",
+    "channelUrl": "https://www.youtube.com/@aajtvofficial",
+    "organization": "Aaj News (Aaj Pakistan)",
+    "credential": "TV health segment with Dr Ibrahim Yusuf, paediatrician, Karachi",
+    "audio": "ur",
+    "audioConfidence": "high",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Delayed Speech in Kids: Causes, symptoms, and treatment - Dr. Ibrahim Yousuf - Aaj Pakistan",
+     "url": "https://www.youtube.com/watch?v=k9GeAwuu48k",
+     "organization": "Aaj News"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Urdu audio; named paediatrician (oladoc profile); encourages assessment.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-gFxUcj9KfFc",
+   "type": "video",
+   "category": "st",
+   "topic": "st_differences",
+   "title": {
+    "en": "What is delayed speech?",
+    "ur": "بولنے میں تاخیر کیا ہے؟"
+   },
+   "summary": {
+    "en": "A Lahore speech and language pathologist explains delayed speech and its common causes, in Urdu/Hindi.",
+    "ur": "لاہور کی ایک اسپیچ اور لینگویج پیتھالوجسٹ اردو/ہندی میں بولنے میں تاخیر اور اس کی عام وجوہات بتاتی ہیں۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "communicate",
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help",
+    "st-g-watch-wait"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "gFxUcj9KfFc",
+    "url": "https://www.youtube.com/watch?v=gFxUcj9KfFc",
+    "originalTitle": "What is Delayed Speech Kya Hai In Urdu/Hindi | Delayed Speech Causes | Speech Problem In Kids",
+    "channel": "oladoc - Find The Best Doctors",
+    "channelUrl": "https://www.youtube.com/@oladoc-FindtheBestDoctors",
+    "organization": "oladoc",
+    "credential": "Ms Iqra Javed, speech and language pathologist (BS SLP), Lahore",
+    "audio": "hi-ur",
+    "audioConfidence": "medium",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "What is Delayed Speech Kya Hai In Urdu/Hindi | Delayed Speech Causes | Speech Problem In Kids",
+     "url": "https://www.youtube.com/watch?v=gFxUcj9KfFc",
+     "organization": "oladoc - Find The Best Doctors"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Urdu/Hindi audio per title; named Pakistani SLP; health platform channel.",
+    "translation": "draft_unreviewed"
+   }
+  },
+  {
+   "id": "st-v-13ZOxy8dbQA",
+   "type": "video",
+   "category": "st",
+   "topic": "st_differences",
+   "title": {
+    "en": "What speech therapy can look like",
+    "ur": "اسپیچ تھراپی کیسی ہوتی ہے"
+   },
+   "summary": {
+    "en": "A look at speech therapy for a three-year-old at Aga Khan University's child development centre.",
+    "ur": "آغا خان یونیورسٹی کے چائلڈ ڈیولپمنٹ سینٹر میں تین سال کے بچے کی اسپیچ تھراپی کی ایک جھلک۔"
+   },
+   "ages": [
+    "toddler",
+    "preschool"
+   ],
+   "level": "start",
+   "concerns": [
+    "help"
+   ],
+   "skills": [],
+   "related": [
+    "st-g-when-help"
+   ],
+   "video": {
+    "provider": "youtube",
+    "id": "13ZOxy8dbQA",
+    "url": "https://www.youtube.com/watch?v=13ZOxy8dbQA",
+    "originalTitle": "Speech therapy at Aga Khan University's CDRC | A three-year-old learns how to speak | AKU Paeds",
+    "channel": "AKU Paediatrics & Child Health",
+    "channelUrl": "https://www.youtube.com/@AKUPaediatrics",
+    "organization": "Aga Khan University (AKU), Karachi",
+    "credential": "AKU Child Development and Rehabilitation Centre",
+    "audio": "unconfirmed",
+    "audioConfidence": "low",
+    "embeddable": true
+   },
+   "sources": [
+    {
+     "title": "Speech therapy at Aga Khan University's CDRC | A three-year-old learns how to speak | AKU Paeds",
+     "url": "https://www.youtube.com/watch?v=13ZOxy8dbQA",
+     "organization": "AKU Paediatrics & Child Health"
+    }
+   ],
+   "review": {
+    "status": "pending_clinical_review",
+    "metadataVerified": "2026-12-18",
+    "selectedBecause": "Leading Pakistani centre; shows what professional therapy involves. Audio language not confirmed.",
+    "translation": "draft_unreviewed"
+   }
+  }
+ ]
+}

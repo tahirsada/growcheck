@@ -7,6 +7,9 @@
     <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" tools:node="remove" />
     <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" tools:node="remove" />
     <uses-permission android:name="android.permission.READ_MEDIA_AUDIO" tools:node="remove" />
+    <!-- Grow Together plays YouTube videos (privacy-enhanced embed) only after the parent
+         presses play. Screening never uses the network. -->
+    <uses-permission android:name="android.permission.INTERNET" />
     <application
         android:label="Grow Awareness"
         android:name="${applicationName}"
@@ -48,6 +51,11 @@
         <intent>
             <action android:name="android.intent.action.PROCESS_TEXT"/>
             <data android:mimeType="text/plain"/>
+        </intent>
+        <!-- "Open in YouTube" and source links open in the YouTube app or a browser. -->
+        <intent>
+            <action android:name="android.intent.action.VIEW" />
+            <data android:scheme="https" />
         </intent>
     </queries>
 </manifest>

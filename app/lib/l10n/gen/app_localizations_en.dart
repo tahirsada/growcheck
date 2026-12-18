@@ -74,7 +74,7 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get privacyBody =>
-      'Everything stays on this phone. Nothing is sent anywhere.';
+      'Screening answers stay on this phone and are never sent anywhere. Grow Together videos play from YouTube only when you press play.';
 
   @override
   String get disclaimerTitle => 'Important';
@@ -571,4 +571,313 @@ class AppLocalizationsEn extends AppLocalizations {
   @override
   String get progressSaved =>
       'Progress saved. You can continue any time from Home.';
+
+  @override
+  String get gtName => 'Grow Together';
+
+  @override
+  String get gtSubtitle => 'Therapy & learning for parents';
+
+  @override
+  String get gtHeroBody =>
+      'Short videos and step-by-step home activities for behaviour, everyday skills and communication.';
+
+  @override
+  String get gtSearchHint => 'Search lessons';
+
+  @override
+  String get gtHelpWith => 'What would you like help with?';
+
+  @override
+  String get gtExplore => 'Explore by area';
+
+  @override
+  String gtLessonCount(int videos, int guides) {
+    return '$videos videos · $guides guides';
+  }
+
+  @override
+  String get gtContinue => 'Continue watching';
+
+  @override
+  String gtResumeAt(String time) {
+    return 'Resume at $time';
+  }
+
+  @override
+  String get gtRecent => 'Recently viewed';
+
+  @override
+  String get gtSaved => 'Saved';
+
+  @override
+  String get gtMyLearning => 'My learning';
+
+  @override
+  String get gtChildAge => 'Your child\'s age';
+
+  @override
+  String get gtChildAgeHint =>
+      'Choose an age group to see suitable lessons first. It is not taken from screening results.';
+
+  @override
+  String get gtAgeAll => 'All ages';
+
+  @override
+  String get gtAgeToddler => '1–3 years';
+
+  @override
+  String get gtAgePreschool => '3–5 years';
+
+  @override
+  String get gtAgeSchool => '5–7+ years';
+
+  @override
+  String gtSuggestedFor(String age) {
+    return 'Suggested for $age';
+  }
+
+  @override
+  String get gtCatBt => 'Behaviour & connection';
+
+  @override
+  String get gtCatOt => 'Everyday skills & play';
+
+  @override
+  String get gtCatSt => 'Communication & language';
+
+  @override
+  String get gtCatBtClinical => 'Behaviour therapy (BT)';
+
+  @override
+  String get gtCatOtClinical => 'Occupational therapy (OT)';
+
+  @override
+  String get gtCatStClinical => 'Speech & language therapy (ST)';
+
+  @override
+  String get gtConcernCommunicate => 'Helping my child communicate';
+
+  @override
+  String get gtConcernRoutines => 'Daily routines and independence';
+
+  @override
+  String get gtConcernFeelings => 'Big feelings and hard moments';
+
+  @override
+  String get gtConcernSensory => 'Understanding sensory needs';
+
+  @override
+  String get gtConcernPlay => 'Learning through play';
+
+  @override
+  String get gtConcernHelp => 'Knowing when to get help';
+
+  @override
+  String get gtVideo => 'Video';
+
+  @override
+  String get gtGuide => 'Activity guide';
+
+  @override
+  String get gtVideos => 'Videos';
+
+  @override
+  String get gtGuides => 'Activity guides';
+
+  @override
+  String get gtAudioEn => 'English';
+
+  @override
+  String get gtAudioUr => 'Urdu';
+
+  @override
+  String get gtAudioHiUr => 'Hindi/Urdu';
+
+  @override
+  String get gtAudioUnconfirmed => 'Language not confirmed';
+
+  @override
+  String get gtSpokenIn => 'Spoken in';
+
+  @override
+  String get gtLessonText => 'Lesson text';
+
+  @override
+  String get gtLessonTextNote =>
+      'Lesson text is written in English and Urdu. Other languages are not available yet.';
+
+  @override
+  String get gtFilters => 'Filters';
+
+  @override
+  String get gtClear => 'Clear';
+
+  @override
+  String get gtAll => 'All';
+
+  @override
+  String get gtArea => 'Area';
+
+  @override
+  String get gtType => 'Type';
+
+  @override
+  String get gtAudio => 'Video language';
+
+  @override
+  String get gtAge => 'Age';
+
+  @override
+  String get gtHelpTopic => 'Help with';
+
+  @override
+  String get gtSavedOnly => 'Saved only';
+
+  @override
+  String gtResults(int count) {
+    return '$count lessons';
+  }
+
+  @override
+  String get gtNoResults => 'No lessons found';
+
+  @override
+  String get gtNoResultsBody => 'Try another word, or clear some filters.';
+
+  @override
+  String get gtSave => 'Save';
+
+  @override
+  String get gtUnsave => 'Remove from saved';
+
+  @override
+  String get gtMarkDone => 'Mark as done';
+
+  @override
+  String get gtDone => 'Done';
+
+  @override
+  String get gtOpenYoutube => 'Open in YouTube';
+
+  @override
+  String get gtPlay => 'Play video';
+
+  @override
+  String get gtPlayNote =>
+      'Plays from YouTube. Nothing is loaded until you press play.';
+
+  @override
+  String get gtOffline => 'You seem to be offline';
+
+  @override
+  String get gtOfflineBody =>
+      'Videos need the internet. Written activity guides work without it.';
+
+  @override
+  String get gtRetry => 'Try again';
+
+  @override
+  String get gtCantPlay => 'This video can\'t play here';
+
+  @override
+  String get gtCantPlayBody =>
+      'You can still watch it in the YouTube app or your browser.';
+
+  @override
+  String get gtAboutVideo => 'About this video';
+
+  @override
+  String get gtMadeBy => 'Made by';
+
+  @override
+  String get gtOriginalTitle => 'Original title';
+
+  @override
+  String get gtSafety => 'Safety';
+
+  @override
+  String get gtAtHome => 'Parents can try this at home';
+
+  @override
+  String get gtSources => 'Sources & attribution';
+
+  @override
+  String get gtAttributionVideo =>
+      'Summary written by Grow Awareness. The video and its content belong to its creator.';
+
+  @override
+  String get gtAttributionGuide =>
+      'Written in our own words, based on the sources below.';
+
+  @override
+  String get gtReviewPending => 'Not yet reviewed by a clinician';
+
+  @override
+  String get gtReviewBody =>
+      'General information, not a treatment plan. Follow the advice of your child\'s doctor or therapist.';
+
+  @override
+  String get gtDisclaimerTitle => 'Please note';
+
+  @override
+  String get gtDisclaimerBody =>
+      'Grow Together supports learning at home. It does not diagnose and does not replace assessment or therapy by a qualified professional. Stop any activity that upsets your child.';
+
+  @override
+  String get gtRelated => 'Related lessons';
+
+  @override
+  String get gtProgress => 'Your progress';
+
+  @override
+  String gtDoneOf(int done, int total) {
+    return '$done of $total done';
+  }
+
+  @override
+  String get gtEmptySaved => 'Nothing saved yet';
+
+  @override
+  String get gtEmptySavedBody =>
+      'Tap the bookmark on a lesson to keep it here.';
+
+  @override
+  String get gtEmptyLearning => 'Your learning will show here';
+
+  @override
+  String get gtEmptyLearningBody =>
+      'Open any lesson to start. Everything is kept only on this phone.';
+
+  @override
+  String get gtLoadError => 'Lessons could not be loaded';
+
+  @override
+  String get gtLoadErrorBody =>
+      'Please try again. If it keeps happening, update the app.';
+
+  @override
+  String get gtStartHere => 'Start here';
+
+  @override
+  String get gtHomeCardBody =>
+      'Videos and home activities for behaviour, everyday skills and communication.';
+
+  @override
+  String get gtExternalLink => 'Opens outside the app';
+
+  @override
+  String get gtLinkFailed => 'Couldn\'t open the link';
+
+  @override
+  String get gtNext => 'Next level';
+
+  @override
+  String get gtBeginner => 'Good place to start';
+
+  @override
+  String get gtLevel => 'Level';
+
+  @override
+  String get gtClearLearning => 'Clear learning progress';
 }

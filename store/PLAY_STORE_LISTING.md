@@ -54,6 +54,7 @@ WHAT YOU CAN DO
 • Follow progress over time: keep a history for each child and see how results change from one check to the next.
 • Pick up where you left off: unfinished check-ins are saved, so you can continue any time.
 • Learn with confidence: kind, clear information about autism, neurodiversity and child development, with links to trusted sources.
+• Grow Together, a therapy and learning centre for parents: step-by-step home activities and selected videos (in Urdu and English) on behaviour and connection, everyday skills and play, and communication and language. General information only; it does not replace a therapist.
 
 7 LANGUAGES
 
@@ -62,8 +63,8 @@ English, اردو (Urdu), العربية (Arabic), हिन्दी (Hindi), �
 PRIVATE BY DESIGN
 
 • No account and no sign-in.
-• Works fully offline.
-• Everything you enter stays on your phone. Nothing is sent anywhere.
+• Screening works fully offline. Everything you enter stays on your phone. Nothing is sent anywhere.
+• Grow Together videos play from YouTube only when you press play; written activity guides work offline.
 • No ads, no tracking.
 • Delete one result with a swipe, or all data from Settings.
 
@@ -86,13 +87,13 @@ Grow Awareness does not replace a professional assessment. If you are worried ab
 ### What's new / release notes (max 500)
 
 ```
-• New app icon and a calmer, refreshed design
-• Smooth animations (turn them off with Reduce motion in Settings)
-• The questionnaire now moves to the next question for you
-• "Next" takes you straight to any question you missed
-• Swipe a result in History to delete it
-• Your progress is saved if you leave part-way
+• New: Grow Together, a learning centre for parents. Home activity guides and selected videos on behaviour, everyday skills and communication, in Urdu and English
+• Search, save lessons and pick up videos where you stopped
+• Answer buttons now fit better on every screen size
+• Screening still works fully offline; videos play only when you press play
 ```
+
+Version 1.3.0 notes: about 330 characters. Earlier notes for 1.2.0 (new icon, animations, auto-advance, swipe to delete, saved progress) can be dropped. Do not call the learning content clinically reviewed until approval 1 in `docs/LEARNING_CENTER.md` is done.
 
 ### Graphics (files in this folder)
 
@@ -146,7 +147,7 @@ In **Main store listing → Manage translations → Add your own translation tex
 آپ کی معلومات محفوظ
 
 • کوئی اکاؤنٹ یا سائن اِن نہیں۔
-• مکمل طور پر انٹرنیٹ کے بغیر چلتی ہے۔
+• اسکریننگ مکمل طور پر انٹرنیٹ کے بغیر چلتی ہے۔ مل کر بڑھیں کی ویڈیوز صرف چلانے پر یوٹیوب سے چلتی ہیں۔
 • آپ کی ساری معلومات صرف آپ کے فون میں رہتی ہیں۔ کچھ بھی کہیں نہیں بھیجا جاتا۔
 • کوئی اشتہار نہیں، کوئی ٹریکنگ نہیں۔
 • کسی نتیجے کو سوائپ کر کے مٹائیں، یا سیٹنگز سے سارا ڈیٹا۔
@@ -223,13 +224,18 @@ Do **not** tick any age group under 13. That would put the app under the Familie
 
 ### Data safety
 
+Version 1.3.0 adds Grow Together, which embeds YouTube videos (YouTube's official IFrame player, privacy-enhanced mode) and so adds the INTERNET permission. The app itself still collects nothing: screening data, learning progress and settings stay on the phone, and the app sends no request until the parent presses **Play**, **Open in YouTube** or a source link.
+
+Google's guidance says data collected by third-party code inside your app counts as collection by your app. When a video plays, YouTube (Google) receives the device's IP address and may collect playback and device information under Google's own privacy policy. **Decide with care, and re-check Google's current guidance when you submit.** The conservative answer, recommended here:
+
 | Question | Answer |
 | --- | --- |
-| Does your app collect or share any of the required user data types? | **No** |
-| Is all of the user data collected by your app encrypted in transit? | Not asked once you answer No |
-| Do you provide a way for users to request that their data is deleted? | Not asked once you answer No |
+| Does your app collect or share any of the required user data types? | **Yes** |
+| Data types | **App activity → App interactions** (video playback) and **Device or other IDs**, collected by the embedded YouTube player. Not shared by the app. Purpose: **App functionality**. Collection is **optional** (only when the user plays a video). |
+| Is all of the user data collected by your app encrypted in transit? | **Yes** (HTTPS) |
+| Do you provide a way for users to request that their data is deleted? | Data the app stores is deleted in Settings or by uninstalling. YouTube's data is handled by Google; link to https://policies.google.com/privacy in the privacy policy. |
 
-Why "No" is correct: Google counts data as "collected" only when it leaves the device. Grow Awareness stores names, dates of birth and answers only on the phone, has no internet permission and sends nothing. A PDF the user chooses to share through Android's share sheet is user-initiated and does not count as collection by the app.
+Screening names, dates of birth and answers are still never collected: they never leave the phone.
 
 ### Health apps declaration
 

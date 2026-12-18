@@ -6,6 +6,7 @@ import 'app_state.dart';
 import 'design/components.dart';
 import 'design/theme.dart';
 import 'design/tokens.dart';
+import 'learning/screens_learn.dart';
 import 'questionnaire.dart';
 import 'scoring.dart';
 import 'storage.dart';
@@ -706,23 +707,26 @@ class _HomeTab extends StatelessWidget {
               children: [for (var i = 0; i < steps.length; i++) _TimelineStep(index: i + 1, icon: steps[i].$1, text: steps[i].$2, last: i == steps.length - 1)],
             ),
           ),
-          // Learn teaser
-          SectionHeader(l.learn),
+          // Grow Together
+          SectionHeader(l.gtName),
           SurfaceCard(
+            key: const Key('home_grow_together'),
             color: AppColors.accentSoft,
             borderColor: const Color(0xFFF2DFC2),
             onTap: () => onTab(2),
             child: Row(
               children: [
-                const IconBadge(Icons.auto_stories_rounded, color: AppColors.accentText, background: Color(0xFFF6E3C4), size: 48),
-                const SizedBox(width: Space.lg),
+                const Illustration('learn_hub', height: 76),
+                const SizedBox(width: Space.md),
                 Expanded(
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(l.aboutAutism, style: t.cardTitle),
+                      Text(l.gtSubtitle, style: t.cardTitle),
                       const SizedBox(height: Space.xxs),
-                      Text(l.learnTeaserBody, style: t.caption.copyWith(color: AppColors.text)),
+                      Text(l.gtHomeCardBody, style: t.caption.copyWith(color: AppColors.text)),
+                      const SizedBox(height: Space.xs),
+                      const Wrap(spacing: Space.xs, runSpacing: Space.xs, children: [_AreaTag('BT'), _AreaTag('OT'), _AreaTag('ST')]),
                     ],
                   ),
                 ),
@@ -740,6 +744,17 @@ class _HomeTab extends StatelessWidget {
       ),
     );
   }
+}
+
+class _AreaTag extends StatelessWidget {
+  final String text;
+  const _AreaTag(this.text);
+  @override
+  Widget build(BuildContext context) => Container(
+        padding: const EdgeInsets.symmetric(horizontal: Space.sm, vertical: 1),
+        decoration: BoxDecoration(color: const Color(0xFFF6E3C4), borderRadius: BorderRadius.circular(Radii.sm)),
+        child: Text(text, style: const TextStyle(fontFamily: 'NotoSans', fontSize: 11.5, fontWeight: FontWeight.w700, color: AppColors.accentText, height: 1.4)),
+      );
 }
 
 class _TimelineStep extends StatelessWidget {
@@ -899,87 +914,12 @@ class RecordTile extends StatelessWidget {
 
 // ───────────────────────────────── Learn ──────────────────────────────────
 
-class AboutScreen extends StatelessWidget {
-  const AboutScreen({super.key});
-  @override
-  Widget build(BuildContext context) {
-    final s = AppScope.of(context);
-    final l = AppLocalizations.of(context);
-    final tr = s.tr;
-    final t = context.type;
-    final cards = s.questionnaire.about;
-    return Scaffold(
-      appBar: AppBar(title: Text(l.learn)),
-      body: ListView(
-        padding: const EdgeInsets.fromLTRB(Space.page, Space.xs, Space.page, Space.xxl),
-        children: stagger([
-          Container(
-            decoration: BoxDecoration(color: AppColors.mint, borderRadius: BorderRadius.circular(Radii.xl)),
-            padding: const EdgeInsets.fromLTRB(Space.xl, Space.lg, Space.xl, Space.xl),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
-              children: [
-                const Center(child: FloatingArt(amplitude: 4, child: Illustration('onboard_understand', height: 150))),
-                const SizedBox(height: Space.md),
-                Semantics(header: true, child: Text(l.aboutAutism, style: t.title)),
-                const SizedBox(height: Space.xs),
-                Text(l.learnTeaserBody, style: t.body),
-              ],
-            ),
-          ),
-          const SizedBox(height: Space.lg),
-          for (var i = 0; i < cards.length; i++) ...[
-            SurfaceCard(
-              padding: const EdgeInsets.all(Space.xl - 4),
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Row(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Container(
-                        width: 4,
-                        height: 22,
-                        margin: const EdgeInsetsDirectional.only(end: Space.md, top: 4),
-                        decoration: BoxDecoration(color: i.isEven ? AppColors.sage : AppColors.accent, borderRadius: BorderRadius.circular(2)),
-                      ),
-                      Expanded(
-                        child: Text(tr(cards[i].title), style: t.cardTitle.copyWith(color: AppColors.deep, fontSize: 17.5)),
-                      ),
-                    ],
-                  ),
-                  const SizedBox(height: Space.sm),
-                  Text(tr(cards[i].body), style: t.body),
-                  if (cards[i].sources.isNotEmpty) ...[
-                    const SizedBox(height: Space.md),
-                    const Divider(),
-                    const SizedBox(height: Space.sm),
-                    Text(l.sourcesLabel, style: t.label),
-                    for (final src in cards[i].sources) SourceLink(src),
-                  ],
-                ],
-              ),
-            ),
-            const SizedBox(height: Space.md),
-          ],
-          const SizedBox(height: Space.sm),
-          Center(
-            child: Text(
-              'Grow Awareness · ${s.questionnaire.version}',
-              style: const TextStyle(fontFamily: 'NotoSans', fontSize: 11.5, color: AppColors.textMuted),
-            ),
-          ),
-          const SizedBox(height: Space.lg),
-          const _CreditsFooter(),
-        ]),
-      ),
-    );
-  }
-}
+/// The Learn tab is the Grow Together hub (the autism articles live inside it).
+typedef AboutScreen = LearnHubScreen;
 
 /// Credits shown at the bottom of Learn. Always this exact English text, left-to-right, in every language.
-class _CreditsFooter extends StatelessWidget {
-  const _CreditsFooter();
+class CreditsFooter extends StatelessWidget {
+  const CreditsFooter({super.key});
   static const lines = ['Under supervision of Dr. Azra', 'App is Created By: Muhammad Jawad (ECE Specialist/ Educationalist)', '', 'Karachi Medical Complex'];
   @override
   Widget build(BuildContext context) {
@@ -1110,6 +1050,7 @@ class SettingsScreen extends StatelessWidget {
                   );
                   if (ok == true) {
                     await s.repo.clear();
+                    await s.learning.clear();
                     s.refresh();
                   }
                 },

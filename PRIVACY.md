@@ -9,7 +9,8 @@ Grow Awareness ("the app") is a developmental screening aid for parents and care
 - The app does **not** collect, upload, sell or share any personal data.
 - Everything you enter stays **on your own device**.
 - The app has **no account, no sign-in, no ads, no analytics and no tracking**.
-- The app does not use the internet.
+- Screening never uses the internet.
+- The only time the app goes online is when **you** press play on a Grow Together video, or open a video or source link. Then YouTube or the website you open receives a request from your device (see below).
 
 ## What you enter and where it is kept
 
@@ -20,6 +21,19 @@ To run a screening, you may enter:
 - your answers to the questionnaire.
 
 This information, your results and your settings (language, text size, motion) are saved only in the app's private storage on your device. They are never sent to us or to anyone else.
+
+## Grow Together videos (YouTube)
+
+Grow Together, the learning centre, shows selected educational videos that are hosted on YouTube. They play in YouTube's official embedded player in its privacy-enhanced mode (youtube-nocookie.com).
+
+- Nothing is loaded from YouTube until you press **Play**. Lesson lists show local pictures, not YouTube thumbnails.
+- When you press Play, your device connects to YouTube (Google). YouTube receives your device's IP address and may collect information about the device and the playback under [Google's privacy policy](https://policies.google.com/privacy). We do not receive this information.
+- **Open in YouTube** opens the video in the YouTube app or your browser, and source links open the source's website. What happens there is governed by those services' own policies.
+- The app never sends YouTube your screening answers, your child's details or your learning progress.
+
+## Learning progress
+
+Saved lessons, finished lessons, recently opened lessons, where you paused a video, the age group you chose for suggestions and the lesson text language are kept only on your device. They are not taken from, or added to, screening results. **Settings → Delete all saved data** removes them too.
 
 ## PDF reports
 
@@ -33,7 +47,7 @@ When you choose to download a report, the app creates a PDF on your device (on A
 
 ## Permissions
 
-The app does not ask for access to your contacts, location, camera, microphone, photos or files.
+The app does not ask for access to your contacts, location, camera, microphone, photos or files. On Android it declares internet access, which is used only for the videos and links described above.
 
 ## Children
 

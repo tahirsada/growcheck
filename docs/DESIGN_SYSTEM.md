@@ -74,3 +74,24 @@ cd app && node tool/svg2png.js design/illustrations/hero.svg assets/illustration
 ```
 
 The font licence is in `app/design/fonts/`.
+
+## Grow Together
+
+Each learning area has its own colour, soft background, border and icon (`categoryLooks` in `lib/src/learning/screens_learn.dart`). They are only for wayfinding and are never used for screening results.
+
+| Area | Foreground | Soft background | Border | Icon | Illustration |
+| --- | --- | --- | --- | --- | --- |
+| BT · Behaviour & connection | `#65529E` | `#F0ECF8` | `#DDD5EF` | `favorite_rounded` | `learn_bt` (picture schedule) |
+| OT · Everyday skills & play | `#8A5A1C` (`accentText`) | `#FBF1E2` (`accentSoft`) | `#F2DFC2` | `back_hand_rounded` | `learn_ot` (stacking blocks) |
+| ST · Communication & language | `#276A8A` | `#E5F1F6` | `#CDE3EC` | `forum_rounded` | `learn_st` (speech bubbles) |
+
+The hub uses `learn_hub` (a parent reading with a child). Illustration sources are in `app/design/illustrations/learn_*.svg`.
+
+Components:
+
+- `CategoryCard`: area card with a short badge, name, clinical name, counts and a progress bar.
+- `LessonCard`: type icon tile, title in the lesson language, a meta line (type · audio language · age range), a done tick and a save toggle.
+- `LessonVideoPanel`: a local poster, Play, the offline message with Try again, and the "can't play here" fallback.
+- `ContentScope`: draws lesson text in its own script and direction.
+
+Neighbouring age groups are shown as one range: "1–5 years", not "1–3 years · 3–5 years".

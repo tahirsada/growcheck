@@ -2,6 +2,8 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:shared_preferences/shared_preferences.dart';
+import 'learning/catalog.dart';
+import 'learning/progress.dart';
 import 'questionnaire.dart';
 import 'scoring.dart';
 import 'storage.dart';
@@ -41,7 +43,29 @@ class AppState extends ChangeNotifier {
   final Questionnaire questionnaire;
   final HistoryRepository repo;
   final Map<String, ContentTranslator> _tr = {};
-  AppState(this.prefs, this.questionnaire) : repo = HistoryRepository(prefs);
+  AppState(this.prefs, this.questionnaire) : repo = HistoryRepository(prefs) {
+    learning = LearningProgress(prefs, notifyListeners);
+  }
+
+  /// Grow Together progress (saved, finished, recently opened), kept on this device.
+  late final LearningProgress learning;
+
+  /// The learning catalog, loaded on first use so the screening never waits for it.
+  LearningCatalog? catalog;
+  Future<LearningCatalog>? _catalogLoad;
+  Future<LearningCatalog> loadCatalog() {
+    if (catalog != null) return Future.value(catalog);
+    return _catalogLoad ??= LearningCatalog.load().then((c) {
+      catalog = c;
+      return c;
+    }).catchError((Object e) {
+      _catalogLoad = null; // allow a retry
+      throw e;
+    });
+  }
+
+  /// Language lesson text is shown in ('en' or 'ur').
+  String get lessonLanguage => learning.textLanguage(languageCode);
 
   static Future<AppState> load() async {
     final prefs = await SharedPreferences.getInstance();

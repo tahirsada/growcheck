@@ -74,7 +74,7 @@ class AppLocalizationsPa extends AppLocalizations {
 
   @override
   String get privacyBody =>
-      'سب کجھ ایس فون تے ای رہندا اے۔ کجھ وی کدھرے نئیں گھلیا جاندا۔';
+      'سکریننگ دے جواب ایسے فون تے رہندے نیں تے کتے نہیں بھیجے جاندے۔ \"رل کے ودھو\" دیاں ویڈیوز صرف چلاؤن تے یوٹیوب توں چلدیاں نیں۔';
 
   @override
   String get disclaimerTitle => 'اہم';
@@ -570,4 +570,312 @@ class AppLocalizationsPa extends AppLocalizations {
   @override
   String get progressSaved =>
       'پیش رفت محفوظ ہو گئی۔ تسیں گھر توں کسے ویلے وی جاری رکھ سکدے او۔';
+
+  @override
+  String get gtName => 'رل کے ودھو';
+
+  @override
+  String get gtSubtitle => 'ماپیاں لئی تھراپی تے سکھنا';
+
+  @override
+  String get gtHeroBody =>
+      'رویے، روزانہ دیاں مہارتاں تے گل بات لئی نکیاں ویڈیوز تے گھر وچ قدم بہ قدم سرگرمیاں۔';
+
+  @override
+  String get gtSearchHint => 'سبق لبھو';
+
+  @override
+  String get gtHelpWith => 'تہانوں کس گل وچ مدد چاہیدی اے؟';
+
+  @override
+  String get gtExplore => 'شعبے دے حساب نال ویکھو';
+
+  @override
+  String gtLessonCount(int videos, int guides) {
+    return '$videos ویڈیوز · $guides رہنما';
+  }
+
+  @override
+  String get gtContinue => 'ویکھنا جاری رکھو';
+
+  @override
+  String gtResumeAt(String time) {
+    return '$time توں فیر شروع کرو';
+  }
+
+  @override
+  String get gtRecent => 'حالیہ ویکھے گئے';
+
+  @override
+  String get gtSaved => 'محفوظ';
+
+  @override
+  String get gtMyLearning => 'میری پیش رفت';
+
+  @override
+  String get gtChildAge => 'تہاڈے بچے دی عمر';
+
+  @override
+  String get gtChildAgeHint =>
+      'مناسب سبق پہلاں ویکھن لئی عمر دا گروپ چنو۔ ایہ سکریننگ دے نتیجیاں توں نہیں لیا جاندا۔';
+
+  @override
+  String get gtAgeAll => 'ساریاں عمراں';
+
+  @override
+  String get gtAgeToddler => '1–3 سال';
+
+  @override
+  String get gtAgePreschool => '3–5 سال';
+
+  @override
+  String get gtAgeSchool => '5–7+ سال';
+
+  @override
+  String gtSuggestedFor(String age) {
+    return '$age لئی تجویز کیتے گئے';
+  }
+
+  @override
+  String get gtCatBt => 'رویہ تے تعلق';
+
+  @override
+  String get gtCatOt => 'روزانہ مہارتاں تے کھیڈ';
+
+  @override
+  String get gtCatSt => 'گل بات تے زبان';
+
+  @override
+  String get gtCatBtClinical => 'بیہیویئر تھراپی (BT)';
+
+  @override
+  String get gtCatOtClinical => 'آکیوپیشنل تھراپی (OT)';
+
+  @override
+  String get gtCatStClinical => 'اسپیچ تے لینگویج تھراپی (ST)';
+
+  @override
+  String get gtConcernCommunicate => 'بچے نوں گل بات وچ مدد';
+
+  @override
+  String get gtConcernRoutines => 'روزانہ معمول تے خود انحصاری';
+
+  @override
+  String get gtConcernFeelings => 'تیز جذبات تے اوکھے پل';
+
+  @override
+  String get gtConcernSensory => 'حسی لوڑاں نوں سمجھنا';
+
+  @override
+  String get gtConcernPlay => 'کھیڈ راہیں سکھنا';
+
+  @override
+  String get gtConcernHelp => 'کدوں مدد لینی چاہیدی اے';
+
+  @override
+  String get gtVideo => 'ویڈیو';
+
+  @override
+  String get gtGuide => 'سرگرمی رہنما';
+
+  @override
+  String get gtVideos => 'ویڈیوز';
+
+  @override
+  String get gtGuides => 'سرگرمی رہنما';
+
+  @override
+  String get gtAudioEn => 'انگریزی';
+
+  @override
+  String get gtAudioUr => 'اردو';
+
+  @override
+  String get gtAudioHiUr => 'ہندی/اردو';
+
+  @override
+  String get gtAudioUnconfirmed => 'زبان دی تصدیق نہیں ہوئی';
+
+  @override
+  String get gtSpokenIn => 'بولی گئی زبان';
+
+  @override
+  String get gtLessonText => 'سبق دی لکھت';
+
+  @override
+  String get gtLessonTextNote =>
+      'سبق انگریزی تے اردو وچ لکھے گئے نیں۔ دوجیاں زباناں حالے موجود نہیں۔';
+
+  @override
+  String get gtFilters => 'فلٹر';
+
+  @override
+  String get gtClear => 'صاف کرو';
+
+  @override
+  String get gtAll => 'سارے';
+
+  @override
+  String get gtArea => 'شعبہ';
+
+  @override
+  String get gtType => 'قسم';
+
+  @override
+  String get gtAudio => 'ویڈیو دی زبان';
+
+  @override
+  String get gtAge => 'عمر';
+
+  @override
+  String get gtHelpTopic => 'مدد کس وچ';
+
+  @override
+  String get gtSavedOnly => 'صرف محفوظ';
+
+  @override
+  String gtResults(int count) {
+    return '$count سبق';
+  }
+
+  @override
+  String get gtNoResults => 'کوئی سبق نہیں لبھیا';
+
+  @override
+  String get gtNoResultsBody => 'کوئی ہور لفظ ورتو، یا کجھ فلٹر ہٹا دیو۔';
+
+  @override
+  String get gtSave => 'محفوظ کرو';
+
+  @override
+  String get gtUnsave => 'محفوظ توں ہٹاؤ';
+
+  @override
+  String get gtMarkDone => 'مکمل کرو';
+
+  @override
+  String get gtDone => 'مکمل';
+
+  @override
+  String get gtOpenYoutube => 'یوٹیوب وچ کھولو';
+
+  @override
+  String get gtPlay => 'ویڈیو چلاؤ';
+
+  @override
+  String get gtPlayNote =>
+      'یوٹیوب توں چلدی اے۔ چلاؤن توں پہلاں کجھ لوڈ نہیں ہوندا۔';
+
+  @override
+  String get gtOffline => 'لگدا اے تسیں آف لائن او';
+
+  @override
+  String get gtOfflineBody =>
+      'ویڈیوز لئی انٹرنیٹ ضروری اے۔ لکھے ہوئے رہنما اوہدے بغیر وی چلدے نیں۔';
+
+  @override
+  String get gtRetry => 'فیر کوشش کرو';
+
+  @override
+  String get gtCantPlay => 'ایہ ویڈیو ایتھے نہیں چل سکدی';
+
+  @override
+  String get gtCantPlayBody =>
+      'تسیں اینوں یوٹیوب ایپ یا براؤزر وچ ویکھ سکدے او۔';
+
+  @override
+  String get gtAboutVideo => 'ایس ویڈیو بارے';
+
+  @override
+  String get gtMadeBy => 'بنان والا';
+
+  @override
+  String get gtOriginalTitle => 'اصل سرناواں';
+
+  @override
+  String get gtSafety => 'حفاظت';
+
+  @override
+  String get gtAtHome => 'ماپے ایہ گھر وچ ورت سکدے نیں';
+
+  @override
+  String get gtSources => 'ذریعے تے حوالہ';
+
+  @override
+  String get gtAttributionVideo =>
+      'خلاصہ Grow Awareness نے لکھیا اے۔ ویڈیو تے اوہدا مواد بنان والے دا اے۔';
+
+  @override
+  String get gtAttributionGuide =>
+      'تھلے دتے ذریعیاں دی بنیاد تے اپنے لفظاں وچ لکھیا گیا۔';
+
+  @override
+  String get gtReviewPending => 'حالے کسے ماہر معالج نے جائزہ نہیں لیا';
+
+  @override
+  String get gtReviewBody =>
+      'ایہ عام معلومات نیں، علاج دا منصوبہ نہیں۔ اپنے بچے دے ڈاکٹر یا تھراپسٹ دی صلاح منو۔';
+
+  @override
+  String get gtDisclaimerTitle => 'مہربانی کر کے دھیان دیو';
+
+  @override
+  String get gtDisclaimerBody =>
+      '\"رل کے ودھو\" گھر وچ سکھن وچ مدد دیندا اے۔ ایہ تشخیص نہیں کردا تے ماہر دی جانچ یا تھراپی دی تھاں نہیں لیندا۔ جیہڑی سرگرمی بچے نوں پریشان کرے اوہ روک دیو۔';
+
+  @override
+  String get gtRelated => 'جڑے ہوئے سبق';
+
+  @override
+  String get gtProgress => 'تہاڈی پیش رفت';
+
+  @override
+  String gtDoneOf(int done, int total) {
+    return '$total وچوں $done مکمل';
+  }
+
+  @override
+  String get gtEmptySaved => 'حالے کجھ محفوظ نہیں';
+
+  @override
+  String get gtEmptySavedBody => 'کسے سبق نوں ایتھے رکھن لئی بک مارک دباؤ۔';
+
+  @override
+  String get gtEmptyLearning => 'تہاڈی پیش رفت ایتھے نظر آوے گی';
+
+  @override
+  String get gtEmptyLearningBody =>
+      'شروع کرن لئی کوئی سبق کھولو۔ سب کجھ صرف ایسے فون تے رہندا اے۔';
+
+  @override
+  String get gtLoadError => 'سبق لوڈ نہیں ہو سکے';
+
+  @override
+  String get gtLoadErrorBody =>
+      'فیر کوشش کرو۔ جے وار وار ہووے تے ایپ اپڈیٹ کرو۔';
+
+  @override
+  String get gtStartHere => 'ایتھوں شروع کرو';
+
+  @override
+  String get gtHomeCardBody =>
+      'رویے، روزانہ مہارتاں تے گل بات لئی ویڈیوز تے گھریلو سرگرمیاں۔';
+
+  @override
+  String get gtExternalLink => 'ایپ توں باہر کھلدا اے';
+
+  @override
+  String get gtLinkFailed => 'لنک نہیں کھل سکیا';
+
+  @override
+  String get gtNext => 'اگلا درجہ';
+
+  @override
+  String get gtBeginner => 'شروع لئی چنگا';
+
+  @override
+  String get gtLevel => 'درجہ';
+
+  @override
+  String get gtClearLearning => 'سکھن دی پیش رفت صاف کرو';
 }

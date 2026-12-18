@@ -74,7 +74,7 @@ class AppLocalizationsPs extends AppLocalizations {
 
   @override
   String get privacyBody =>
-      'هر څه په دې تلیفون کې پاتې کیږي. هیڅ شی چیرته نه لیږل کیږي.';
+      'د ازموینې ځوابونه په همدې تلیفون کې پاتې کیږي او چېرته نه لیږل کیږي. د «یوځای وده» ویډیوګانې یوازې د چلولو پر مهال له یوټیوب نه چلیږي.';
 
   @override
   String get disclaimerTitle => 'مهم';
@@ -568,4 +568,311 @@ class AppLocalizationsPs extends AppLocalizations {
   @override
   String get progressSaved =>
       'پرمختګ خوندي شو. تاسو هر وخت له کور څخه دوام ورکولی شئ.';
+
+  @override
+  String get gtName => 'یوځای وده';
+
+  @override
+  String get gtSubtitle => 'د مور او پلار لپاره درملنه او زده کړه';
+
+  @override
+  String get gtHeroBody =>
+      'د چلند، ورځنیو مهارتونو او خبرو اترو لپاره لنډې ویډیوګانې او په کور کې ګام په ګام فعالیتونه.';
+
+  @override
+  String get gtSearchHint => 'لوستونه ولټوئ';
+
+  @override
+  String get gtHelpWith => 'تاسو په څه کې مرسته غواړئ؟';
+
+  @override
+  String get gtExplore => 'د برخې له مخې وګورئ';
+
+  @override
+  String gtLessonCount(int videos, int guides) {
+    return '$videos ویډیوګانې · $guides لارښودونه';
+  }
+
+  @override
+  String get gtContinue => 'لیدل جاري وساتئ';
+
+  @override
+  String gtResumeAt(String time) {
+    return 'له $time څخه بیا پیل';
+  }
+
+  @override
+  String get gtRecent => 'وروستي لیدل شوي';
+
+  @override
+  String get gtSaved => 'خوندي شوي';
+
+  @override
+  String get gtMyLearning => 'زما زده کړه';
+
+  @override
+  String get gtChildAge => 'ستاسو د ماشوم عمر';
+
+  @override
+  String get gtChildAgeHint =>
+      'د مناسبو لوستونو د لومړي لیدو لپاره د عمر ډله وټاکئ. دا د ازموینې له پایلو نه اخیستل کیږي.';
+
+  @override
+  String get gtAgeAll => 'ټول عمرونه';
+
+  @override
+  String get gtAgeToddler => '1–3 کاله';
+
+  @override
+  String get gtAgePreschool => '3–5 کاله';
+
+  @override
+  String get gtAgeSchool => '5–7+ کاله';
+
+  @override
+  String gtSuggestedFor(String age) {
+    return 'د $age لپاره وړاندیز شوي';
+  }
+
+  @override
+  String get gtCatBt => 'چلند او اړیکه';
+
+  @override
+  String get gtCatOt => 'ورځني مهارتونه او لوبې';
+
+  @override
+  String get gtCatSt => 'خبرې اترې او ژبه';
+
+  @override
+  String get gtCatBtClinical => 'چلندي درملنه (BT)';
+
+  @override
+  String get gtCatOtClinical => 'مسلکي درملنه (OT)';
+
+  @override
+  String get gtCatStClinical => 'د وینا او ژبې درملنه (ST)';
+
+  @override
+  String get gtConcernCommunicate => 'له ماشوم سره په خبرو کې مرسته';
+
+  @override
+  String get gtConcernRoutines => 'ورځنی معمول او خپلواکي';
+
+  @override
+  String get gtConcernFeelings => 'قوي احساسات او سخت شیبې';
+
+  @override
+  String get gtConcernSensory => 'حسي اړتیاوې پوهېدل';
+
+  @override
+  String get gtConcernPlay => 'د لوبو له لارې زده کړه';
+
+  @override
+  String get gtConcernHelp => 'کله مرسته وغواړو';
+
+  @override
+  String get gtVideo => 'ویډیو';
+
+  @override
+  String get gtGuide => 'د فعالیت لارښود';
+
+  @override
+  String get gtVideos => 'ویډیوګانې';
+
+  @override
+  String get gtGuides => 'د فعالیت لارښودونه';
+
+  @override
+  String get gtAudioEn => 'انګلیسي';
+
+  @override
+  String get gtAudioUr => 'اردو';
+
+  @override
+  String get gtAudioHiUr => 'هندي/اردو';
+
+  @override
+  String get gtAudioUnconfirmed => 'ژبه تایید شوې نه ده';
+
+  @override
+  String get gtSpokenIn => 'ویل شوې ژبه';
+
+  @override
+  String get gtLessonText => 'د لوست متن';
+
+  @override
+  String get gtLessonTextNote =>
+      'د لوستونو متن په انګلیسي او اردو کې دی. نورې ژبې لا شتون نه لري.';
+
+  @override
+  String get gtFilters => 'فلټرونه';
+
+  @override
+  String get gtClear => 'پاک کړئ';
+
+  @override
+  String get gtAll => 'ټول';
+
+  @override
+  String get gtArea => 'برخه';
+
+  @override
+  String get gtType => 'ډول';
+
+  @override
+  String get gtAudio => 'د ویډیو ژبه';
+
+  @override
+  String get gtAge => 'عمر';
+
+  @override
+  String get gtHelpTopic => 'مرسته په';
+
+  @override
+  String get gtSavedOnly => 'یوازې خوندي شوي';
+
+  @override
+  String gtResults(int count) {
+    return '$count لوستونه';
+  }
+
+  @override
+  String get gtNoResults => 'هیڅ لوست ونه موندل شو';
+
+  @override
+  String get gtNoResultsBody => 'بله کلمه وازمویئ، یا ځینې فلټرونه لرې کړئ.';
+
+  @override
+  String get gtSave => 'خوندي کړئ';
+
+  @override
+  String get gtUnsave => 'له خوندي شویو لرې کړئ';
+
+  @override
+  String get gtMarkDone => 'بشپړ په نښه کړئ';
+
+  @override
+  String get gtDone => 'بشپړ';
+
+  @override
+  String get gtOpenYoutube => 'په یوټیوب کې پرانیزئ';
+
+  @override
+  String get gtPlay => 'ویډیو وچلوئ';
+
+  @override
+  String get gtPlayNote =>
+      'له یوټیوب نه چلیږي. تر هغه چې وچلوئ هیڅ نه پورته کیږي.';
+
+  @override
+  String get gtOffline => 'داسې ښکاري چې تاسو آفلاین یاست';
+
+  @override
+  String get gtOfflineBody =>
+      'ویډیوګانو ته انټرنیټ اړین دی. لیکلي لارښودونه پرته له هغه کار کوي.';
+
+  @override
+  String get gtRetry => 'بیا هڅه وکړئ';
+
+  @override
+  String get gtCantPlay => 'دا ویډیو دلته نه شي چلېدای';
+
+  @override
+  String get gtCantPlayBody =>
+      'تاسو یې لا هم په یوټیوب ایپ یا براوزر کې لیدلی شئ.';
+
+  @override
+  String get gtAboutVideo => 'د دې ویډیو په اړه';
+
+  @override
+  String get gtMadeBy => 'جوړونکی';
+
+  @override
+  String get gtOriginalTitle => 'اصلي سرلیک';
+
+  @override
+  String get gtSafety => 'خوندیتوب';
+
+  @override
+  String get gtAtHome => 'مور او پلار دا په کور کې ازمویلی شي';
+
+  @override
+  String get gtSources => 'سرچینې او منسوبول';
+
+  @override
+  String get gtAttributionVideo =>
+      'لنډیز د Grow Awareness لخوا لیکل شوی. ویډیو او منځپانګه یې د جوړونکي ده.';
+
+  @override
+  String get gtAttributionGuide =>
+      'د لاندې سرچینو پر بنسټ زموږ په خپلو ټکو لیکل شوی.';
+
+  @override
+  String get gtReviewPending => 'لا د کلینیکي متخصص لخوا نه دی کتل شوی';
+
+  @override
+  String get gtReviewBody =>
+      'دا عمومي معلومات دي، د درملنې پلان نه. د خپل ماشوم د ډاکټر یا معالج مشوره ومنئ.';
+
+  @override
+  String get gtDisclaimerTitle => 'مهرباني وکړئ پام وکړئ';
+
+  @override
+  String get gtDisclaimerBody =>
+      '«یوځای وده» په کور کې زده کړې ته مرسته کوي. دا تشخیص نه کوي او د وړ متخصص د ارزونې یا درملنې ځای نه نیسي. هر هغه فعالیت ودروئ چې ماشوم مو خفه کوي.';
+
+  @override
+  String get gtRelated => 'اړوند لوستونه';
+
+  @override
+  String get gtProgress => 'ستاسو پرمختګ';
+
+  @override
+  String gtDoneOf(int done, int total) {
+    return 'له $total څخه $done بشپړ';
+  }
+
+  @override
+  String get gtEmptySaved => 'لا هیڅ خوندي شوی نه دی';
+
+  @override
+  String get gtEmptySavedBody => 'د لوست د دلته ساتلو لپاره نښه کېکاږئ.';
+
+  @override
+  String get gtEmptyLearning => 'ستاسو زده کړه به دلته ښکاره شي';
+
+  @override
+  String get gtEmptyLearningBody =>
+      'د پیل لپاره هر لوست پرانیزئ. هر څه یوازې په دې تلیفون کې ساتل کیږي.';
+
+  @override
+  String get gtLoadError => 'لوستونه پورته نه شول';
+
+  @override
+  String get gtLoadErrorBody => 'بیا هڅه وکړئ. که تکرار شي، ایپ تازه کړئ.';
+
+  @override
+  String get gtStartHere => 'له دې ځایه پیل کړئ';
+
+  @override
+  String get gtHomeCardBody =>
+      'د چلند، ورځنیو مهارتونو او خبرو لپاره ویډیوګانې او کورني فعالیتونه.';
+
+  @override
+  String get gtExternalLink => 'له ایپ بهر پرانیستل کیږي';
+
+  @override
+  String get gtLinkFailed => 'لینک پرانیستل نه شو';
+
+  @override
+  String get gtNext => 'بله کچه';
+
+  @override
+  String get gtBeginner => 'د پیل لپاره ښه';
+
+  @override
+  String get gtLevel => 'کچه';
+
+  @override
+  String get gtClearLearning => 'د زده کړې پرمختګ پاک کړئ';
 }
