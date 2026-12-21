@@ -50,4 +50,4 @@ To the maximum extent permitted by law, GrowAwareness and its developer are not 
 
 ## 9. Contact
 
-Questions about these terms: **[support email]**
+Questions about these terms: **jawad@globalshopaholics.com**
